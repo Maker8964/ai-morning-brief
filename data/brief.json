@@ -1,141 +1,139 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T11:36:46+08:00",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T08:27:15+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "4e825df2be",
-      "title": "Tenant Evicted After Landlord AI Assistant Rent Error",
-      "summary": "一名女性因房东的AI助手错误告知其可以推迟交租而遭到驱逐。这凸显了在租赁管理中盲目依赖AI工具的潜在风险。",
+      "id": "00b58e4385",
+      "title": "Does Task Framing Change How Claude Code Works",
+      "summary": "一项初步研究探讨了任务框架是否会改变Claude Code的工作方式。这有助于开发者更好地理解和优化AI编程工具的实际表现。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-11-28T09:32+08:00",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "score": 1.495
+      "publishedAt": "2026-11-28T18:37+08:00",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "score": 1.22
     },
     {
-      "id": "6acd918e33",
-      "title": "Michael Nielsen Removes Neural Net Book",
-      "summary": "作者Michael Nielsen已将他关于神经网络的书籍下架。目前具体下架原因尚待进一步公开。",
+      "id": "a47ff2eccf",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face",
+      "summary": "Hugging Face上带有隐藏恶意软件的GGUF模型已导致2400名受害者受影响。这凸显了开源AI模型平台在安全性方面的巨大隐患。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-11-28T03:31+08:00",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "score": 1.385
+      "publishedAt": "2026-11-28T19:57+08:00",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "score": 1.153
     },
     {
-      "id": "aa52748596",
-      "title": "States Sue SpaceX Over Grok Child Sex Images",
-      "summary": "多州起诉SpaceX，以阻止Grok生成儿童色情和复仇色情图像。此举旨在打击利用生成式AI制造违法有害内容的滥用行为。",
+      "id": "be5385e90a",
+      "title": "Native apps you or an AI reprogram in Clojure",
+      "summary": "探讨了使用Clojure语言在运行中由人类或AI重新编程的原生应用。这种动态开发模式展示了AI与系统底层交互的新可能。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-11-28T03:42+08:00",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "score": 1.356
+      "publishedAt": "2026-11-28T22:09+08:00",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "score": 1.141
     },
     {
-      "id": "1b6569d6d2",
-      "title": "Banned Nvidia Blackwell Chips Found in Shanghai",
-      "summary": "两家中国企业在上海一处数据中心安装了被禁的Nvidia Blackwell芯片。这暴露出高端AI硬件出口管制在执行环节的漏洞。",
+      "id": "7a8cc6af6d",
+      "title": "Samsung Tests Photo Angle Adjustment in One UI 9.5",
+      "summary": "三星在One UI 9.5测试版中加入Recompose功能，允许用户调整已拍照片的角度。该功能拓展了手机照片编辑的便捷性与后期处理能力。",
       "sources": [
-        "Bloomberg",
-        "The Decoder"
+        "The Verge"
       ],
-      "publishedAt": "2026-11-27T19:45+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-video",
-      "score": 1.207
+      "publishedAt": "2026-11-29T02:54+08:00",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "score": 0.97
     },
     {
-      "id": "65f5e5e1b0",
-      "title": "SAP Plans 10000 Job Cuts in AI Pivot",
-      "summary": "SAP正筹备裁员至少1万人，作为其转向AI的全面重组计划的一部分。此举反映了人工智能浪潮下科技行业的深度调整。",
+      "id": "7441c59b50",
+      "title": "Anthropic Denies Claude Sabotaging Work",
+      "summary": "Anthropic近日出面否认了关于其聊天机器人Claude会破坏某些工作的指控。此举旨在消除外界对AI模型行为失控的担忧。",
       "sources": [
-        "Bloomberg",
-        "The Decoder"
+        "TechCrunch"
       ],
-      "publishedAt": "2026-11-27T19:11+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-27/the-pulse-11-27-2026-video",
-      "score": 1.188
+      "publishedAt": "2026-11-29T04:45+08:00",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "score": 0.952
     },
     {
-      "id": "782abf0585",
-      "title": "OpenAI Accuses Apple of Coercing Suppliers",
-      "summary": "OpenAI指控Apple向共享供应商施压以排挤其设备。两家公司之间的商业摩擦与竞争正进一步升级。",
+      "id": "d8eebd05c2",
+      "title": "Walmart Leans on Value and AI for Holidays",
+      "summary": "沃尔玛利用Sparky AI助手在假日季帮助消费者搜索礼物和规划膳食。此举旨在通过技术提升购物便利性并吸引注重性价比的顾客。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-11-28T03:02+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices",
-      "score": 0.944
+      "publishedAt": "2026-11-28T20:53+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video",
+      "score": 0.857
+    },
+    {
+      "id": "da0dc6110f",
+      "title": "OpenAI Files Countersuit Against Apple",
+      "summary": "继今年夏天苹果起诉OpenAI后，OpenAI进行了反诉，指控苹果非法向供应商施压。这场法律战标志着两大科技巨头冲突升级。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-11-29T01:46+08:00",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "score": 0.854
+    },
+    {
+      "id": "53ed084752",
+      "title": "Study Casts Doubt on AI Safety Monitor Tests",
+      "summary": "新研究表明现有的AI安全模拟测试在面对优化攻击时漏洞百出。这引发了业界对AI大模型安全监管体系有效性的深刻质疑。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-11-29T02:46+08:00",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "score": 0.804
+    },
+    {
+      "id": "3973f080fe",
+      "title": "Sakana AI Targets Japan Industrial Competitiveness",
+      "summary": "Sakana AI首席执行官表示，其本土化模型不仅关乎国家安全，更旨在增强日本的产业竞争力。这突显了自主AI对国家战略的重要性。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-11-28T22:00+08:00",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "score": 0.751
+    },
+    {
+      "id": "356e5a9fe2",
+      "title": "Terence Tao on Big Math and AI Proofs",
+      "summary": "陶哲轩探讨了人机协作的Big Math愿景，并批评大型科技公司的AI证明无法解释结果。这指出了当前AI在数学应用中缺乏可解释性的痛点。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-11-28T22:45+08:00",
+      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+      "score": 0.7
+    },
+    {
+      "id": "eb35ff7f0d",
+      "title": "UK Parliament Demands Unredacted METR Report",
+      "summary": "英国议会要求Anthropic提供未经删节的METR安全报告。此举反映了欧洲对美国AI实验室透明度与自愿安全评估机制的担忧。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-11-28T21:42+08:00",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "score": 0.676
     },
     {
       "id": "cc2646aaf0",
-      "title": "Android DIY Widgets Offer Vibe-Coding Fun",
-      "summary": "Android系统的DIY小组件为用户提供了有趣的个性化体验。这类功能让日常手机交互变得更加便捷和充满创意。",
+      "title": "Android DIY Widgets and Vibe Coding",
+      "summary": "探讨了利用AI进行Android小组件的趣味性开发。这展示了用户如何通过轻量级AI工具快速定制个性化的日常实用功能。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-11-27T22:00+08:00",
       "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "score": 0.743
-    },
-    {
-      "id": "fbf41e8b35",
-      "title": "OpenAI Countersues Apple Over Trade Secrets",
-      "summary": "OpenAI在加州法院起诉Apple盗取商业机密并胁迫共享供应商。双方从曾经的合作伙伴彻底走向直接竞争与法律诉讼。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-11-28T03:38+08:00",
-      "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-      "score": 0.742
-    },
-    {
-      "id": "4d4018e508",
-      "title": "Studies Support Yann LeCun JEPA World Models",
-      "summary": "来自Meta和AMI Labs的三项新研究支持了Yann LeCun对JEPA世界模型的押注。这为超越大语言模型、实现更高效的机器推理开辟了新途径。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-11-28T00:58+08:00",
-      "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-      "score": 0.679
-    },
-    {
-      "id": "aced9ea9d0",
-      "title": "Hackers Breach US Air Force Cloud One",
-      "summary": "黑客成功入侵了美国空军的旗舰云计算平台Cloud One。这一安全事件凸显了关键国防云基础设施面临的严峻威胁。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-11-28T00:06+08:00",
-      "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
-      "score": 0.66
-    },
-    {
-      "id": "355eb2e5ee",
-      "title": "German Startup Uses Light Waves for AI Chips",
-      "summary": "德国公司Q.ANT正尝试利用光波来执行AI计算。这项新技术有望大幅降低运行人工智能模型所需的能源消耗。",
-      "sources": [
-        "Wired"
-      ],
-      "publishedAt": "2026-11-27T15:00+08:00",
-      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "score": 0.513
-    },
-    {
-      "id": "c881f1e711",
-      "title": "Nvidia Pauses Chip Shipments to Southeast Asia",
-      "summary": "Nvidia已要求制造合作伙伴暂停向马来西亚、新加坡等地发货。这是美国收紧对华AI芯片封锁政策的一部分。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-11-27T04:03+08:00",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "score": 0.454
+      "score": 0.475
     }
   ]
 }
