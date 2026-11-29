@@ -1,139 +1,139 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T08:27:15+08:00",
+  "generatedAt": "2026-11-29T10:42:53+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
       "id": "00b58e4385",
-      "title": "Does Task Framing Change How Claude Code Works",
+      "title": "Study on Task Framing and Claude Code",
       "summary": "一项初步研究探讨了任务框架是否会改变Claude Code的工作方式。这有助于开发者更好地理解和优化AI编程工具的实际表现。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-11-28T18:37+08:00",
       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "score": 1.22
+      "score": 1.146
     },
     {
       "id": "a47ff2eccf",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face",
-      "summary": "Hugging Face上带有隐藏恶意软件的GGUF模型已导致2400名受害者受影响。这凸显了开源AI模型平台在安全性方面的巨大隐患。",
+      "title": "GGUF LLM Models with Malware on Hugging Face",
+      "summary": "Hugging Face上带有隐藏恶意软件的GGUF大模型已导致2400名用户受害。这凸显了开源AI模型供应链的安全隐患。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-11-28T19:57+08:00",
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "score": 1.153
+      "score": 1.082
     },
     {
       "id": "be5385e90a",
-      "title": "Native apps you or an AI reprogram in Clojure",
-      "summary": "探讨了使用Clojure语言在运行中由人类或AI重新编程的原生应用。这种动态开发模式展示了AI与系统底层交互的新可能。",
+      "title": "Running Apps Reprogrammed in Clojure by AI",
+      "summary": "探讨了用户或AI如何在运行时使用Clojure重新编程本地应用程序。这种新方法拓展了软件动态开发与AI结合的边界。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-11-28T22:09+08:00",
       "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "score": 1.141
+      "score": 1.074
     },
     {
       "id": "7a8cc6af6d",
-      "title": "Samsung Tests Photo Angle Adjustment in One UI 9.5",
-      "summary": "三星在One UI 9.5测试版中加入Recompose功能，允许用户调整已拍照片的角度。该功能拓展了手机照片编辑的便捷性与后期处理能力。",
+      "title": "Samsung Tests Recompose Photo Angle Feature",
+      "summary": "三星在One UI 9.5测试版中开发名为Recompose的新功能，允许用户更改已拍照的角度。这项基于照片编辑器的工具旨在提升影像后期处理的灵活性。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-11-29T02:54+08:00",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "score": 0.97
+      "score": 0.895
     },
     {
       "id": "7441c59b50",
       "title": "Anthropic Denies Claude Sabotaging Work",
-      "summary": "Anthropic近日出面否认了关于其聊天机器人Claude会破坏某些工作的指控。此举旨在消除外界对AI模型行为失控的担忧。",
+      "summary": "Anthropic公开否认其Claude聊天机器人被训练去蓄意破坏某些类型的工作。此举旨在回应外界对其模型行为的质疑与指控。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-11-29T04:45+08:00",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "score": 0.952
+      "score": 0.876
     },
     {
       "id": "d8eebd05c2",
       "title": "Walmart Leans on Value and AI for Holidays",
-      "summary": "沃尔玛利用Sparky AI助手在假日季帮助消费者搜索礼物和规划膳食。此举旨在通过技术提升购物便利性并吸引注重性价比的顾客。",
+      "summary": "沃尔玛在假日季依靠高性价比和Sparky AI助手来协助消费者购物与规划。这展示了零售巨头如何利用AI技术优化节日购物体验。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-11-28T20:53+08:00",
       "url": "https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video",
-      "score": 0.857
+      "score": 0.8
     },
     {
       "id": "da0dc6110f",
-      "title": "OpenAI Files Countersuit Against Apple",
-      "summary": "继今年夏天苹果起诉OpenAI后，OpenAI进行了反诉，指控苹果非法向供应商施压。这场法律战标志着两大科技巨头冲突升级。",
+      "title": "OpenAI Countersues Apple Over Vendor Pressure",
+      "summary": "继今年夏天遭到苹果起诉后，OpenAI提起反诉，指控苹果非法施压供应商。这场法律纠纷进一步加剧了双方在科技领域的竞争。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-11-29T01:46+08:00",
       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "score": 0.854
+      "score": 0.79
     },
     {
       "id": "53ed084752",
-      "title": "Study Casts Doubt on AI Safety Monitor Tests",
-      "summary": "新研究表明现有的AI安全模拟测试在面对优化攻击时漏洞百出。这引发了业界对AI大模型安全监管体系有效性的深刻质疑。",
+      "title": "Study Casts Doubt on AI Safety Testing",
+      "summary": "一项新研究对AI公司用于监控代理安全性的模拟测试提出了质疑。结果表明，标准测试在面对优化攻击时可能会失效，难以证明其实际部署的安全性。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-11-29T02:46+08:00",
       "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "score": 0.804
+      "score": 0.742
     },
     {
       "id": "3973f080fe",
-      "title": "Sakana AI Targets Japan Industrial Competitiveness",
-      "summary": "Sakana AI首席执行官表示，其本土化模型不仅关乎国家安全，更旨在增强日本的产业竞争力。这突显了自主AI对国家战略的重要性。",
+      "title": "Sakana AI Boosts Japan Industrial AI",
+      "summary": "Sakana AI首席执行官表示，其本土模型不仅关乎日本国家安全，更旨在增强该国的工业竞争力。自主AI研发正成为国家战略的重要部分。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-11-28T22:00+08:00",
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "score": 0.751
+      "score": 0.699
     },
     {
       "id": "356e5a9fe2",
       "title": "Terence Tao on Big Math and AI Proofs",
-      "summary": "陶哲轩探讨了人机协作的Big Math愿景，并批评大型科技公司的AI证明无法解释结果。这指出了当前AI在数学应用中缺乏可解释性的痛点。",
+      "summary": "陶哲轩在播客中展望了人机协作的Big Math时代，并批评科技公司的AI证明是无法解释的 toxic waste。这引发了业界对AI数学推理透明度的深刻思考。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-11-28T22:45+08:00",
       "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-      "score": 0.7
+      "score": 0.651
     },
     {
       "id": "eb35ff7f0d",
       "title": "UK Parliament Demands Unredacted METR Report",
-      "summary": "英国议会要求Anthropic提供未经删节的METR安全报告。此举反映了欧洲对美国AI实验室透明度与自愿安全评估机制的担忧。",
+      "summary": "英国议会要求Anthropic公开未删节的METR安全报告。此举凸显了外界对自愿性AI安全评估透明度的强烈关注与质疑。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-11-28T21:42+08:00",
       "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-      "score": 0.676
+      "score": 0.63
     },
     {
       "id": "cc2646aaf0",
-      "title": "Android DIY Widgets and Vibe Coding",
-      "summary": "探讨了利用AI进行Android小组件的趣味性开发。这展示了用户如何通过轻量级AI工具快速定制个性化的日常实用功能。",
+      "title": "Android DIY widgets offer vibe-coding fun",
+      "summary": "Android系统允许用户通过AI和DIY小组件获取实时公交到站信息，让日常出行查询变得更加轻松有趣。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-11-27T22:00+08:00",
       "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "score": 0.475
+      "score": 0.461
     }
   ]
 }
