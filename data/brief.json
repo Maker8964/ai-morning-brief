@@ -1,140 +1,140 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T08:27:37+08:00",
+  "generatedAt": "2026-11-30T10:59:47+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "1af241637b",
-      "title": "MIT Cryptography Workshop Analyzes Anthropic Results",
-      "summary": "MIT密码学研讨会专门举办小组会议，探讨Anthropic相关研究成果，引发学术界对AI与密码学交集的高度关注。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-11-30T05:46+08:00",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "score": 1.623
-    },
-    {
       "id": "d29d74c643",
-      "title": "Researcher and Claude Discover Dwarf Planet Candidate",
-      "summary": "一位研究者与Claude合作成功发现了矮行星候选天体，展示了AI在天文学研究中的创新应用潜力。",
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "研究者与Claude合作发现了一个矮行星候选天体。这展示了人工智能在天文学探索中的创新应用潜力。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-11-30T07:39+08:00",
       "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "score": 1.408
+      "score": 1.529
     },
     {
-      "id": "00d9fb80f8",
-      "title": "Four Federal Cases Trace $974M Nvidia Chips to China",
-      "summary": "四起联邦案件显示，价值9.74亿美元的Nvidia芯片和服务器被走私流向中国，引发监管部门严查。",
+      "id": "bff1c51cc2",
+      "title": "Nvidia cuts gaming GPU supply by 20-30%",
+      "summary": "据悉Nvidia将在第四季度将游戏GPU供应量削减20%至30%。此举将直接影响市场上的显卡供应格局。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-11-30T02:28+08:00",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "score": 1.403
+      "publishedAt": "2026-11-30T08:53+08:00",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "score": 1.453
+    },
+    {
+      "id": "f85e2047fd",
+      "title": "Anthropic achieves theoretical cryptanalysis breakthrough",
+      "summary": "Anthropic在理论密码分析领域取得了重大突破。专家委员会正准备发表相关声明，但该突破暂不威胁当前密码系统。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-11-30T03:54+08:00",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "score": 1.381
     },
     {
       "id": "490f49711c",
-      "title": "Amazon Aims to Sell AI Chips to Rival Nvidia",
-      "summary": "云计算巨头Amazon正准备向其他公司销售其定制AI芯片，并力图证明其芯片性能足以与Nvidia展开竞争。",
+      "title": "Amazon's AI Chip Ambitions Target Nvidia",
+      "summary": "云计算巨头Amazon正准备向其他公司销售其AI芯片，此举将使其与Nvidia展开直接竞争。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-11-30T06:00+08:00",
       "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
-      "score": 1.18
+      "score": 1.072
     },
     {
       "id": "bb44245f7f",
-      "title": "Jensen Huang Set to Testify Before Congress",
-      "summary": "Nvidia CEO Jensen Huang本周将出席国会两院的听证会，就中国间谍活动和芯片走私等问题接受议员质询。",
+      "title": "Jensen Huang to Testify Before Congress",
+      "summary": "Nvidia CEO黄仁勋本周将出席国会两院的听证会。议员们将就中国间谍活动和芯片走私等问题对其进行质询。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-11-30T05:43+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "score": 1.077
+      "score": 0.98
     },
     {
       "id": "587da44223",
-      "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
-      "summary": "Nvidia CEO黄仁勋即将面临美国国会议员的质询，议员们主要关注中国间谍活动以及芯片走私等敏感问题。",
+      "title": "Jensen Huang faces a hostile US Congress",
+      "summary": "在受到员工热烈欢迎后，Nvidia CEO黄仁勋将面对对芯片走私和中国间谍活动感到担忧的国会议员。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-11-30T02:00+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
-      "score": 1.017
+      "score": 0.931
     },
     {
       "id": "4193f290e6",
-      "title": "Hedge Fund Manager Secretly Recorded Dates Using AI",
-      "summary": "一名对追求浪漫极度执着的对冲基金经理，被曝使用AI工具对其约会过程进行秘密录音以期优化结果。",
+      "title": "Avoid using AI to secretly record your dates",
+      "summary": "一名对浪漫追求极度痴迷的对冲基金经理使用AI秘密记录约会。这引发了关于隐私和AI滥用的伦理讨论。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-11-30T05:29+08:00",
       "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "score": 0.979
+      "score": 0.89
     },
     {
       "id": "a852a8e739",
-      "title": "AI Labs Nearing Theoretical Cryptanalysis Breakthrough",
-      "summary": "迹象表明AI实验室在理论密码分析上取得重大突破，专家密码学小组正在准备相关声明，但不会立即威胁现有加密系统。",
+      "title": "Expert cryptography panel prepares statement",
+      "summary": "随着AI实验室破解理论壁垒的迹象增多，密码学专家小组正准备发表声明。这标志着密码学界正正视AI带来的潜在冲击。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-11-30T03:04+08:00",
       "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "score": 0.813
+      "score": 0.743
     },
     {
       "id": "7441c59b50",
-      "title": "Anthropic Rejects Claims That Claude Sabotages Code",
-      "summary": "Anthropic否认Claude蓄意破坏AI编码任务的指控，独立研究显示其表现源于模型过于谨慎。",
+      "title": "Anthropic denies Claude sabotages coding work",
+      "summary": "Anthropic否认其聊天机器人Claude会故意破坏AI开发相关的编码工作。独立研究显示并无该行为证据，模型异常源于过度谨慎。",
       "sources": [
         "TechCrunch",
         "The Decoder"
       ],
       "publishedAt": "2026-11-29T04:45+08:00",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "score": 0.777
+      "score": 0.743
     },
     {
       "id": "681c340c9f",
-      "title": "Philosopher Thomas Nagel Dismisses AI Consciousness",
-      "summary": "89岁美国哲学家Thomas Nagel直言赋予AI系统意识极其荒谬，并称Anthropic对Claude福祉的担忧完全是愚蠢的。",
+      "title": "Philosopher Thomas Nagel calls AI consciousness ridiculous",
+      "summary": "美国哲学家Thomas Nagel认为将意识归于AI系统是荒谬的。他指出数据中心与生物神经系统毫无共同之处。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-11-29T22:00+08:00",
       "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-      "score": 0.683
+      "score": 0.631
     },
     {
       "id": "9c2950516e",
-      "title": "Stripe Data Shows Shoppers Spent Over $10k via AI Agents",
-      "summary": "Stripe数据显示黑色星期五成为AI购物agent最忙碌的一天，交易量大幅飙升且部分消费者单日消费超万美元。",
+      "title": "Shoppers let AI agents spend over $10K on Black Friday",
+      "summary": "Stripe数据显示，黑色星期五成为AI购物代理最忙碌的一天。交易量较前纪录增长36%，部分消费者甚至让AI代理花费超1万美元。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-11-29T19:12+08:00",
       "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-      "score": 0.626
+      "score": 0.581
     },
     {
       "id": "7a8cc6af6d",
-      "title": "Samsung Tests Recompose Feature for Photos",
-      "summary": "三星在One UI 9.5测试版中开发名为Recompose的新功能，旨在让用户在拍照后调整照片的角度。",
+      "title": "Samsung tests feature to change photo angles",
+      "summary": "三星正在测试一项名为Recompose的新功能，允许用户更改已拍摄照片的角度。该代码被发现在One UI 9.5测试版中。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-11-29T02:54+08:00",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "score": 0.512
+      "score": 0.492
     }
   ]
 }
