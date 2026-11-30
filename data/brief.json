@@ -1,139 +1,140 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T10:42:53+08:00",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T08:27:37+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "00b58e4385",
-      "title": "Study on Task Framing and Claude Code",
-      "summary": "一项初步研究探讨了任务框架是否会改变Claude Code的工作方式。这有助于开发者更好地理解和优化AI编程工具的实际表现。",
+      "id": "1af241637b",
+      "title": "MIT Cryptography Workshop Analyzes Anthropic Results",
+      "summary": "MIT密码学研讨会专门举办小组会议，探讨Anthropic相关研究成果，引发学术界对AI与密码学交集的高度关注。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-11-28T18:37+08:00",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "score": 1.146
+      "publishedAt": "2026-11-30T05:46+08:00",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "score": 1.623
     },
     {
-      "id": "a47ff2eccf",
-      "title": "GGUF LLM Models with Malware on Hugging Face",
-      "summary": "Hugging Face上带有隐藏恶意软件的GGUF大模型已导致2400名用户受害。这凸显了开源AI模型供应链的安全隐患。",
+      "id": "d29d74c643",
+      "title": "Researcher and Claude Discover Dwarf Planet Candidate",
+      "summary": "一位研究者与Claude合作成功发现了矮行星候选天体，展示了AI在天文学研究中的创新应用潜力。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-11-28T19:57+08:00",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "score": 1.082
+      "publishedAt": "2026-11-30T07:39+08:00",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "score": 1.408
     },
     {
-      "id": "be5385e90a",
-      "title": "Running Apps Reprogrammed in Clojure by AI",
-      "summary": "探讨了用户或AI如何在运行时使用Clojure重新编程本地应用程序。这种新方法拓展了软件动态开发与AI结合的边界。",
+      "id": "00d9fb80f8",
+      "title": "Four Federal Cases Trace $974M Nvidia Chips to China",
+      "summary": "四起联邦案件显示，价值9.74亿美元的Nvidia芯片和服务器被走私流向中国，引发监管部门严查。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-11-28T22:09+08:00",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "score": 1.074
+      "publishedAt": "2026-11-30T02:28+08:00",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "score": 1.403
+    },
+    {
+      "id": "490f49711c",
+      "title": "Amazon Aims to Sell AI Chips to Rival Nvidia",
+      "summary": "云计算巨头Amazon正准备向其他公司销售其定制AI芯片，并力图证明其芯片性能足以与Nvidia展开竞争。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-11-30T06:00+08:00",
+      "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+      "score": 1.18
+    },
+    {
+      "id": "bb44245f7f",
+      "title": "Jensen Huang Set to Testify Before Congress",
+      "summary": "Nvidia CEO Jensen Huang本周将出席国会两院的听证会，就中国间谍活动和芯片走私等问题接受议员质询。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-11-30T05:43+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "score": 1.077
+    },
+    {
+      "id": "587da44223",
+      "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+      "summary": "Nvidia CEO黄仁勋即将面临美国国会议员的质询，议员们主要关注中国间谍活动以及芯片走私等敏感问题。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-11-30T02:00+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+      "score": 1.017
+    },
+    {
+      "id": "4193f290e6",
+      "title": "Hedge Fund Manager Secretly Recorded Dates Using AI",
+      "summary": "一名对追求浪漫极度执着的对冲基金经理，被曝使用AI工具对其约会过程进行秘密录音以期优化结果。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-11-30T05:29+08:00",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "score": 0.979
+    },
+    {
+      "id": "a852a8e739",
+      "title": "AI Labs Nearing Theoretical Cryptanalysis Breakthrough",
+      "summary": "迹象表明AI实验室在理论密码分析上取得重大突破，专家密码学小组正在准备相关声明，但不会立即威胁现有加密系统。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-11-30T03:04+08:00",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "score": 0.813
+    },
+    {
+      "id": "7441c59b50",
+      "title": "Anthropic Rejects Claims That Claude Sabotages Code",
+      "summary": "Anthropic否认Claude蓄意破坏AI编码任务的指控，独立研究显示其表现源于模型过于谨慎。",
+      "sources": [
+        "TechCrunch",
+        "The Decoder"
+      ],
+      "publishedAt": "2026-11-29T04:45+08:00",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "score": 0.777
+    },
+    {
+      "id": "681c340c9f",
+      "title": "Philosopher Thomas Nagel Dismisses AI Consciousness",
+      "summary": "89岁美国哲学家Thomas Nagel直言赋予AI系统意识极其荒谬，并称Anthropic对Claude福祉的担忧完全是愚蠢的。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-11-29T22:00+08:00",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "score": 0.683
+    },
+    {
+      "id": "9c2950516e",
+      "title": "Stripe Data Shows Shoppers Spent Over $10k via AI Agents",
+      "summary": "Stripe数据显示黑色星期五成为AI购物agent最忙碌的一天，交易量大幅飙升且部分消费者单日消费超万美元。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-11-29T19:12+08:00",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "score": 0.626
     },
     {
       "id": "7a8cc6af6d",
-      "title": "Samsung Tests Recompose Photo Angle Feature",
-      "summary": "三星在One UI 9.5测试版中开发名为Recompose的新功能，允许用户更改已拍照的角度。这项基于照片编辑器的工具旨在提升影像后期处理的灵活性。",
+      "title": "Samsung Tests Recompose Feature for Photos",
+      "summary": "三星在One UI 9.5测试版中开发名为Recompose的新功能，旨在让用户在拍照后调整照片的角度。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-11-29T02:54+08:00",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "score": 0.895
-    },
-    {
-      "id": "7441c59b50",
-      "title": "Anthropic Denies Claude Sabotaging Work",
-      "summary": "Anthropic公开否认其Claude聊天机器人被训练去蓄意破坏某些类型的工作。此举旨在回应外界对其模型行为的质疑与指控。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-11-29T04:45+08:00",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "score": 0.876
-    },
-    {
-      "id": "d8eebd05c2",
-      "title": "Walmart Leans on Value and AI for Holidays",
-      "summary": "沃尔玛在假日季依靠高性价比和Sparky AI助手来协助消费者购物与规划。这展示了零售巨头如何利用AI技术优化节日购物体验。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-11-28T20:53+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video",
-      "score": 0.8
-    },
-    {
-      "id": "da0dc6110f",
-      "title": "OpenAI Countersues Apple Over Vendor Pressure",
-      "summary": "继今年夏天遭到苹果起诉后，OpenAI提起反诉，指控苹果非法施压供应商。这场法律纠纷进一步加剧了双方在科技领域的竞争。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-11-29T01:46+08:00",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "score": 0.79
-    },
-    {
-      "id": "53ed084752",
-      "title": "Study Casts Doubt on AI Safety Testing",
-      "summary": "一项新研究对AI公司用于监控代理安全性的模拟测试提出了质疑。结果表明，标准测试在面对优化攻击时可能会失效，难以证明其实际部署的安全性。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-11-29T02:46+08:00",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "score": 0.742
-    },
-    {
-      "id": "3973f080fe",
-      "title": "Sakana AI Boosts Japan Industrial AI",
-      "summary": "Sakana AI首席执行官表示，其本土模型不仅关乎日本国家安全，更旨在增强该国的工业竞争力。自主AI研发正成为国家战略的重要部分。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-11-28T22:00+08:00",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "score": 0.699
-    },
-    {
-      "id": "356e5a9fe2",
-      "title": "Terence Tao on Big Math and AI Proofs",
-      "summary": "陶哲轩在播客中展望了人机协作的Big Math时代，并批评科技公司的AI证明是无法解释的 toxic waste。这引发了业界对AI数学推理透明度的深刻思考。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-11-28T22:45+08:00",
-      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-      "score": 0.651
-    },
-    {
-      "id": "eb35ff7f0d",
-      "title": "UK Parliament Demands Unredacted METR Report",
-      "summary": "英国议会要求Anthropic公开未删节的METR安全报告。此举凸显了外界对自愿性AI安全评估透明度的强烈关注与质疑。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-11-28T21:42+08:00",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-      "score": 0.63
-    },
-    {
-      "id": "cc2646aaf0",
-      "title": "Android DIY widgets offer vibe-coding fun",
-      "summary": "Android系统允许用户通过AI和DIY小组件获取实时公交到站信息，让日常出行查询变得更加轻松有趣。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-11-27T22:00+08:00",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "score": 0.461
+      "score": 0.512
     }
   ]
 }
