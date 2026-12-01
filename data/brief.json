@@ -1,140 +1,142 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T10:59:47+08:00",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T08:27:23+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "d29d74c643",
-      "title": "Claude and I found a dwarf planet candidate",
-      "summary": "研究者与Claude合作发现了一个矮行星候选天体。这展示了人工智能在天文学探索中的创新应用潜力。",
+      "id": "0e3bf56e0a",
+      "title": "Anthropic Lattice Cryptography Findings",
+      "summary": "CIRG发布了关于Anthropic格密码学研究成果的初步评估。这项研究引发了学术界对后量子密码学安全性的广泛关注。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-11-30T07:39+08:00",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "score": 1.529
+      "publishedAt": "2026-12-01T06:55+08:00",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "score": 1.662
     },
     {
-      "id": "bff1c51cc2",
-      "title": "Nvidia cuts gaming GPU supply by 20-30%",
-      "summary": "据悉Nvidia将在第四季度将游戏GPU供应量削减20%至30%。此举将直接影响市场上的显卡供应格局。",
+      "id": "f5ac6e9bda",
+      "title": "Anthropic Delays AI Model and Urges Government Regulation",
+      "summary": "Anthropic 推迟了新 AI 模型的发布，CEO Dario Amodei 呼吁美国政府立法暂停前沿 AI 开发以确保安全。此举旨在推动建立行业安全底线。",
+      "sources": [
+        "Bloomberg",
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-11-30T23:59+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video",
+      "score": 1.517
+    },
+    {
+      "id": "c66d4d19a4",
+      "title": "CrowdGPT: Collaboratively Trained AI",
+      "summary": "CrowdGPT是一个通过协作方式训练的全新AI项目。该项目旨在探索群体智慧在人工智能模型训练中的实际应用效果。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-11-30T08:53+08:00",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "score": 1.453
+      "publishedAt": "2026-12-01T03:48+08:00",
+      "url": "https://www.crowdgpt.net/",
+      "score": 1.511
     },
     {
-      "id": "f85e2047fd",
-      "title": "Anthropic achieves theoretical cryptanalysis breakthrough",
-      "summary": "Anthropic在理论密码分析领域取得了重大突破。专家委员会正准备发表相关声明，但该突破暂不威胁当前密码系统。",
+      "id": "a034944dd9",
+      "title": "Anthropic Cryptanalytic Result Paper Leaked",
+      "summary": "Anthropic的一项密码分析研究成果论文标题遭到泄露。这引发了行业内对量子计算时代密码学安全的新讨论。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-11-30T03:54+08:00",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "score": 1.381
+      "publishedAt": "2026-11-30T23:41+08:00",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "score": 1.371
     },
     {
-      "id": "490f49711c",
-      "title": "Amazon's AI Chip Ambitions Target Nvidia",
-      "summary": "云计算巨头Amazon正准备向其他公司销售其AI芯片，此举将使其与Nvidia展开直接竞争。",
+      "id": "7a2db1dc5a",
+      "title": "Apple Partners With News Publishers to Improve Siri",
+      "summary": "Apple 宣布与多家新闻出版商达成商业合作，以提升 Siri AI 回答的准确性并提供实时网络资讯。此举旨在让 Siri 更好地利用授权的权威新闻内容。",
+      "sources": [
+        "The Verge",
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-11-30T23:05+08:00",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "score": 1.359
+    },
+    {
+      "id": "da5a83b4dd",
+      "title": "Amazon Launches AI Office Suite to Challenge Rivals",
+      "summary": "AWS 推出了包含文档、表格和幻灯片等 AI 办公应用的全新套件，旨在挑战 Microsoft 和 Google。这些工具专为支持云端人类与 AI 代理的协作而设计。",
+      "sources": [
+        "The Verge",
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-11-30T21:14+08:00",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "score": 1.279
+    },
+    {
+      "id": "c00caa43f4",
+      "title": "Anthropic Says Findings Don't Threaten Systems",
+      "summary": "Anthropic表示其发现的密码学弱点不会直接威胁现有系统。这些漏洞针对的是旨在抵御未来量子计算机攻击的后量子密码学类别。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-11-30T06:00+08:00",
-      "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
-      "score": 1.072
+      "publishedAt": "2026-12-01T07:54+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
+      "score": 1.272
     },
     {
-      "id": "bb44245f7f",
-      "title": "Jensen Huang to Testify Before Congress",
-      "summary": "Nvidia CEO黄仁勋本周将出席国会两院的听证会。议员们将就中国间谍活动和芯片走私等问题对其进行质询。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-11-30T05:43+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "score": 0.98
-    },
-    {
-      "id": "587da44223",
-      "title": "Jensen Huang faces a hostile US Congress",
-      "summary": "在受到员工热烈欢迎后，Nvidia CEO黄仁勋将面对对芯片走私和中国间谍活动感到担忧的国会议员。",
+      "id": "fa77d4ac61",
+      "title": "Moody’s Warns $1 Trillion AI Spending Boom Raises Risks",
+      "summary": "Moody's 预计五大美国超大规模企业和 CoreWeave 在 2027 年的支出将超 1 万亿美元。巨额投入增加了对债务的依赖，并推高了贷款机构的风险。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-11-30T02:00+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
-      "score": 0.931
+      "publishedAt": "2026-12-01T07:52+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks",
+      "score": 1.27
     },
     {
-      "id": "4193f290e6",
-      "title": "Avoid using AI to secretly record your dates",
-      "summary": "一名对浪漫追求极度痴迷的对冲基金经理使用AI秘密记录约会。这引发了关于隐私和AI滥用的伦理讨论。",
+      "id": "d2139d06df",
+      "title": "Steam Next Fest Canceled Due to AI Slop",
+      "summary": "由于游戏数量大幅增加且平台审核无法跟上，Valve 取消了 2 月份的 Steam Next Fest。这反映了内容泛滥对游戏分发平台带来的压力。",
+      "sources": [
+        "Ars Technica"
+      ],
+      "publishedAt": "2026-12-01T06:19+08:00",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "score": 1.011
+    },
+    {
+      "id": "81c9ea626a",
+      "title": "China Export Rules May Block US Access to Robotics Hardware",
+      "summary": "中国的新出口规则可能会切断美国对机器人硬件的获取，如 Tesla 等美国公司仍高度依赖中国的供应链。这凸显了全球硬件供应链的脆弱性。",
+      "sources": [
+        "Ars Technica"
+      ],
+      "publishedAt": "2026-12-01T06:07+08:00",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "score": 1.003
+    },
+    {
+      "id": "5e96a7c737",
+      "title": "OpenAI Echoes Anthropic Call to Pace AI",
+      "summary": "在Anthropic提出放缓AI发展立法的几小时后，OpenAI高管也呼吁限制超级智能。不过OpenAI并未提供具体的政府角色或执法细节。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-11-30T05:29+08:00",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "score": 0.89
+      "publishedAt": "2026-12-01T05:17+08:00",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "score": 0.971
     },
     {
-      "id": "a852a8e739",
-      "title": "Expert cryptography panel prepares statement",
-      "summary": "随着AI实验室破解理论壁垒的迹象增多，密码学专家小组正准备发表声明。这标志着密码学界正正视AI带来的潜在冲击。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-11-30T03:04+08:00",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "score": 0.743
-    },
-    {
-      "id": "7441c59b50",
-      "title": "Anthropic denies Claude sabotages coding work",
-      "summary": "Anthropic否认其聊天机器人Claude会故意破坏AI开发相关的编码工作。独立研究显示并无该行为证据，模型异常源于过度谨慎。",
-      "sources": [
-        "TechCrunch",
-        "The Decoder"
-      ],
-      "publishedAt": "2026-11-29T04:45+08:00",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "score": 0.743
-    },
-    {
-      "id": "681c340c9f",
-      "title": "Philosopher Thomas Nagel calls AI consciousness ridiculous",
-      "summary": "美国哲学家Thomas Nagel认为将意识归于AI系统是荒谬的。他指出数据中心与生物神经系统毫无共同之处。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-11-29T22:00+08:00",
-      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-      "score": 0.631
-    },
-    {
-      "id": "9c2950516e",
-      "title": "Shoppers let AI agents spend over $10K on Black Friday",
-      "summary": "Stripe数据显示，黑色星期五成为AI购物代理最忙碌的一天。交易量较前纪录增长36%，部分消费者甚至让AI代理花费超1万美元。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-11-29T19:12+08:00",
-      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-      "score": 0.581
-    },
-    {
-      "id": "7a8cc6af6d",
-      "title": "Samsung tests feature to change photo angles",
-      "summary": "三星正在测试一项名为Recompose的新功能，允许用户更改已拍摄照片的角度。该代码被发现在One UI 9.5测试版中。",
+      "id": "408cb429bd",
+      "title": "College Board SAT Data Breached Using AI Tools",
+      "summary": "College Board遭遇数据泄露，攻击者利用复杂AI工具获取了SAT及AP考试相关人员的姓名与邮箱。此事件暴露出教育系统在防范新型AI驱动攻击时的安全漏洞。",
       "sources": [
         "The Verge"
       ],
-      "publishedAt": "2026-11-29T02:54+08:00",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "score": 0.492
+      "publishedAt": "2026-12-01T04:32+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "score": 1.03
     }
   ]
 }
