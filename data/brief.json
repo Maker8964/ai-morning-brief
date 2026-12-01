@@ -1,142 +1,140 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T08:27:23+08:00",
+  "generatedAt": "2026-12-01T18:16:17+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
+      "id": "00d0ad161b",
+      "title": "Hetzner Inference API",
+      "summary": "Hetzner推出了全新的Inference API服务。此举为开发者提供了更为便捷的AI推理能力支持。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-01T16:51+08:00",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "score": 1.583
+    },
+    {
+      "id": "c048700c3e",
+      "title": "Gemini Ban Scope Expands",
+      "summary": "有迹象表明针对Gemini的封禁措施可能不仅限于Gemini本身。这引发了外界对相关服务影响范围的担忧。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-01T16:57+08:00",
+      "url": "https://flaviocopes.com/google-ai-account-bans/",
+      "score": 1.373
+    },
+    {
+      "id": "a634e05b68",
+      "title": "Nvidia To Tout Space Computers At Expo",
+      "summary": "Nvidia计划在华盛顿博览会上展示太空数据中心计算机等AI进展。此举旨在将市场焦点重新引回其技术创新本身。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-01T18:00+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo",
+      "score": 1.286
+    },
+    {
       "id": "0e3bf56e0a",
-      "title": "Anthropic Lattice Cryptography Findings",
-      "summary": "CIRG发布了关于Anthropic格密码学研究成果的初步评估。这项研究引发了学术界对后量子密码学安全性的广泛关注。",
+      "title": "Assessment on Lattice Cryptography",
+      "summary": "业界对Anthropic关于格密码学的研究成果进行了初步评估。这项研究有助于了解人工智能对现代密码学安全性的影响。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-01T06:55+08:00",
-      "url": "https://cirg.org/statements/1/?dedupe",
-      "score": 1.662
+      "url": "https://cirg.org/statements/1/",
+      "score": 1.285
     },
     {
-      "id": "f5ac6e9bda",
-      "title": "Anthropic Delays AI Model and Urges Government Regulation",
-      "summary": "Anthropic 推迟了新 AI 模型的发布，CEO Dario Amodei 呼吁美国政府立法暂停前沿 AI 开发以确保安全。此举旨在推动建立行业安全底线。",
+      "id": "22208cf367",
+      "title": "Nomura CEO Says AI Increases Decisions",
+      "summary": "野村控股CEO奥田健太郎表示，人工智能将深刻变革金融机构，让管理者的决策过程变得更加困难。",
       "sources": [
-        "Bloomberg",
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-01T15:12+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/nomura-ceo-says-ai-will-make-his-job-harder-increase-decisions",
+      "score": 1.152
+    },
+    {
+      "id": "190ceb6d68",
+      "title": "ClearScore Rolls Out AI Agents",
+      "summary": "英国金融科技公司ClearScore正测试推出AI代理，以帮助用户更轻松地查找和申请信贷产品。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-01T15:00+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-s-clearscore-to-roll-out-ai-agents-to-help-users-tap-credit",
+      "score": 1.143
+    },
+    {
+      "id": "e9327b8cb1",
+      "title": "Soket Secures 27M for AI Model",
+      "summary": "Soket AI在印度领投下完成27米美元融资。该公司计划在2027年打造万亿参数的AI大模型。",
+      "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-11-30T23:59+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video",
-      "score": 1.517
-    },
-    {
-      "id": "c66d4d19a4",
-      "title": "CrowdGPT: Collaboratively Trained AI",
-      "summary": "CrowdGPT是一个通过协作方式训练的全新AI项目。该项目旨在探索群体智慧在人工智能模型训练中的实际应用效果。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-01T03:48+08:00",
-      "url": "https://www.crowdgpt.net/",
-      "score": 1.511
-    },
-    {
-      "id": "a034944dd9",
-      "title": "Anthropic Cryptanalytic Result Paper Leaked",
-      "summary": "Anthropic的一项密码分析研究成果论文标题遭到泄露。这引发了行业内对量子计算时代密码学安全的新讨论。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-11-30T23:41+08:00",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "score": 1.371
+      "publishedAt": "2026-12-01T16:30+08:00",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "score": 1.025
     },
     {
       "id": "7a2db1dc5a",
-      "title": "Apple Partners With News Publishers to Improve Siri",
-      "summary": "Apple 宣布与多家新闻出版商达成商业合作，以提升 Siri AI 回答的准确性并提供实时网络资讯。此举旨在让 Siri 更好地利用授权的权威新闻内容。",
+      "title": "Apple Partners With News Publishers",
+      "summary": "Apple与多家新闻出版商达成商业合作，通过授权实时报道来提升Siri的AI回答准确性与时效性。",
       "sources": [
         "The Verge",
         "TechCrunch"
       ],
       "publishedAt": "2026-11-30T23:05+08:00",
       "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "score": 1.359
+      "score": 1.02
     },
     {
-      "id": "da5a83b4dd",
-      "title": "Amazon Launches AI Office Suite to Challenge Rivals",
-      "summary": "AWS 推出了包含文档、表格和幻灯片等 AI 办公应用的全新套件，旨在挑战 Microsoft 和 Google。这些工具专为支持云端人类与 AI 代理的协作而设计。",
-      "sources": [
-        "The Verge",
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-11-30T21:14+08:00",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "score": 1.279
-    },
-    {
-      "id": "c00caa43f4",
-      "title": "Anthropic Says Findings Don't Threaten Systems",
-      "summary": "Anthropic表示其发现的密码学弱点不会直接威胁现有系统。这些漏洞针对的是旨在抵御未来量子计算机攻击的后量子密码学类别。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-01T07:54+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
-      "score": 1.272
-    },
-    {
-      "id": "fa77d4ac61",
-      "title": "Moody’s Warns $1 Trillion AI Spending Boom Raises Risks",
-      "summary": "Moody's 预计五大美国超大规模企业和 CoreWeave 在 2027 年的支出将超 1 万亿美元。巨额投入增加了对债务的依赖，并推高了贷款机构的风险。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-01T07:52+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks",
-      "score": 1.27
-    },
-    {
-      "id": "d2139d06df",
-      "title": "Steam Next Fest Canceled Due to AI Slop",
-      "summary": "由于游戏数量大幅增加且平台审核无法跟上，Valve 取消了 2 月份的 Steam Next Fest。这反映了内容泛滥对游戏分发平台带来的压力。",
-      "sources": [
-        "Ars Technica"
-      ],
-      "publishedAt": "2026-12-01T06:19+08:00",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "score": 1.011
-    },
-    {
-      "id": "81c9ea626a",
-      "title": "China Export Rules May Block US Access to Robotics Hardware",
-      "summary": "中国的新出口规则可能会切断美国对机器人硬件的获取，如 Tesla 等美国公司仍高度依赖中国的供应链。这凸显了全球硬件供应链的脆弱性。",
-      "sources": [
-        "Ars Technica"
-      ],
-      "publishedAt": "2026-12-01T06:07+08:00",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "score": 1.003
-    },
-    {
-      "id": "5e96a7c737",
-      "title": "OpenAI Echoes Anthropic Call to Pace AI",
-      "summary": "在Anthropic提出放缓AI发展立法的几小时后，OpenAI高管也呼吁限制超级智能。不过OpenAI并未提供具体的政府角色或执法细节。",
+      "id": "b374de6fe3",
+      "title": "Aries Global Lands 500M Funding",
+      "summary": "AI收购初创公司Aries Global获得General Catalyst提供的5亿美元非稀释资金。该公司计划利用这笔资金收购并用AI改造更多成熟软件公司。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-01T05:17+08:00",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "score": 0.971
+      "publishedAt": "2026-12-01T16:00+08:00",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "score": 1.005
+    },
+    {
+      "id": "7bc72847fe",
+      "title": "Anthropic Lattice Cryptography Findings",
+      "summary": "Anthropic表示其AI尚未打破当前的加密标准。此前业内专家曾对人工智能在密码学领域的进展展开评估。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-01T07:06+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "score": 0.801
     },
     {
       "id": "408cb429bd",
-      "title": "College Board SAT Data Breached Using AI Tools",
-      "summary": "College Board遭遇数据泄露，攻击者利用复杂AI工具获取了SAT及AP考试相关人员的姓名与邮箱。此事件暴露出教育系统在防范新型AI驱动攻击时的安全漏洞。",
+      "title": "College Board SAT Data Breach",
+      "summary": "美国大学理事会称其SAT和AP考试的相关测试人员数据遭到泄露。攻击者在入侵系统时可能借助了复杂的AI工具。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-01T04:32+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "score": 1.03
+      "score": 0.74
+    },
+    {
+      "id": "d2139d06df",
+      "title": "Valve Cancels Steam Next Fest",
+      "summary": "由于平台审核流程无法应对激增的AI垃圾游戏，Valve取消了2月份的Steam新品节。此举突显了AI生成内容对游戏分发平台的冲击。",
+      "sources": [
+        "Ars Technica"
+      ],
+      "publishedAt": "2026-12-01T06:19+08:00",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "score": 0.716
     }
   ]
 }
