@@ -1,140 +1,141 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T08:27:20+08:00",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T01:05:26+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "61444d911f",
-      "title": "Claude vs GPT Prompt Cache",
-      "summary": "Claude推出了5分钟提示词缓存，对比GPT的30分钟缓存，展现出不同的成本与性能权衡。",
+      "id": "56b58e6d41",
+      "title": "OpenAI Expands Dots Agent to More Users",
+      "summary": "OpenAI将常驻AI助手Dots推向更多ChatGPT用户，并将其下放至每月20美元的Plus层级。此举旨在争夺快速增长的主动式数字助手市场份额。",
+      "sources": [
+        "Bloomberg",
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-02T22:30+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users",
+      "score": 1.878
+    },
+    {
+      "id": "13a779a921",
+      "title": "Objections to AI",
+      "summary": "本文探讨了外界对人工智能技术的各种反对意见与争议，反映出当前社会对AI发展的不安与审慎思考。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-02T00:27+08:00",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "score": 1.361
+      "publishedAt": "2026-12-02T22:34+08:00",
+      "url": "https://eugenrochko.com/robots",
+      "score": 1.677
     },
     {
-      "id": "5973850265",
-      "title": "Nvidia Chip Export Oversight",
-      "summary": "Nvidia面临芯片出口监管调查，Jensen Huang向国会作证称未向已知会转运中国的客户出售受限芯片。",
+      "id": "5124a3a671",
+      "title": "GameMaker adopts Godot's AI policy",
+      "summary": "GameMaker宣布采纳Godot的AI政策，旨在建立行业一致性规则，规范游戏开发中的AI使用。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-02T22:48+08:00",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "score": 1.546
+    },
+    {
+      "id": "18bf94fcba",
+      "title": "AI Prepping for the Medium Term",
+      "summary": "文章分析了人工智能技术在应对中期发展时的筹备工作，展现了行业对未来趋势的前瞻性规划。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-03T00:04+08:00",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "score": 1.483
+    },
+    {
+      "id": "9dad386634",
+      "title": "Nvidia CEO Testifies on China Chip Diversion",
+      "summary": "Nvidia CEO黄仁勋在闭门听证会上承认AI芯片被转移至中国，打破了多年的否认。这一言论引发了投资界对AI交易放缓的担忧。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-02T07:37+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-chip-probe-puts-export-control-oversight-in-focus-video",
-      "score": 1.257
+      "publishedAt": "2026-12-03T00:43+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/investor-concern-over-tapering-of-ai-trade-video",
+      "score": 1.281
     },
     {
-      "id": "44ab224cbf",
-      "title": "AI Investors Demand Returns by 2027",
-      "summary": "分析指出，到2027年AI投资者将要求企业证明投资回报率，并更具选择性地评估技术部署效果。",
+      "id": "fe2af53345",
+      "title": "Tech Giants Face Lawsuits Over Data Center Noise",
+      "summary": "由于AI热潮导致的数据中心噪音严重干扰居民，Amazon、Meta和xAI等科技巨头正面临相关诉讼。这凸显了基础设施扩张带来的环境挑战。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-02T07:33+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/pinto-ai-investors-will-demand-proof-of-returns-in-2027-video",
-      "score": 1.254
+      "publishedAt": "2026-12-03T00:30+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-meta-elon-musk-s-xai-face-lawsuits-over-data-center-noise-issues",
+      "score": 1.27
     },
     {
-      "id": "f9fd4d355b",
-      "title": "Nvidia and Political Risks Threaten AI Rally",
-      "summary": "Nvidia及相关政治风险正对美股AI板块的上涨行情构成潜在威胁。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-02T07:31+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/the-close-12-1-2026-video",
-      "score": 1.253
-    },
-    {
-      "id": "f75c45bc30",
-      "title": "Amazon Releases Ergo AI Model",
-      "summary": "Amazon发布开源权重模型Ergo，旨在对标中国顶尖AI模型，但对高收入转售商实施了使用限制。",
-      "sources": [
-        "Wired",
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-02T01:35+08:00",
-      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "score": 1.233
-    },
-    {
-      "id": "a732dcd963",
-      "title": "Claude App for Apple Watch",
-      "summary": "全新的Apple Watch版Claude应用上线，允许用户通过简单的语音指令与聊天机器人互动。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-02T07:25+08:00",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "score": 1.055
-    },
-    {
-      "id": "574d73863e",
-      "title": "OpenAI and AWS Expand Partnership",
-      "summary": "OpenAI与AWS在re:Invent上扩大合作，旨在帮助企业强化网络防御并将AI落地生产。",
-      "sources": [
-        "OpenAI"
-      ],
-      "publishedAt": "2026-12-02T00:30+08:00",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "score": 1.039
-    },
-    {
-      "id": "32f300015a",
-      "title": "CellGemma Accelerates Cancer Research",
-      "summary": "DeepMind推出CellGemma模型，用于预测细胞反应以加速癌症研究。",
-      "sources": [
-        "DeepMind"
-      ],
-      "publishedAt": "2026-12-02T01:01+08:00",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "score": 0.983
-    },
-    {
-      "id": "6c1f442dff",
-      "title": "Google Antigravity for Scientific Data",
-      "summary": "Google推出Antigravity科学文献定制工具，实现精准的数据整理与引用验证。",
-      "sources": [
-        "DeepMind"
-      ],
-      "publishedAt": "2026-12-02T00:58+08:00",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "score": 0.981
-    },
-    {
-      "id": "94a93f551a",
-      "title": "Character.AI Plans User Data Sale",
-      "summary": "破产的Character.AI计划以1000万美元向匿名竞标者出售用户数据，引发多州总检察长反对。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-02T05:21+08:00",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "score": 0.974
-    },
-    {
-      "id": "38c6f5b031",
-      "title": "Meta Launches Muse Charm AI Gadget",
-      "summary": "Meta推出售价299美元的Muse Charm微型AI设备，外观类似电子宠物并于本周上市。",
+      "id": "5601e9efd4",
+      "title": "Instagram Bans Unlabeled Realistic AI Content",
+      "summary": "Meta宣布禁止未明确标记的逼真AI内容出现在Instagram和Facebook的推荐中。新规旨在帮助用户防范Feed流中的AI虚假信息。",
       "sources": [
         "The Verge"
       ],
-      "publishedAt": "2026-12-02T01:34+08:00",
-      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "score": 0.924
+      "publishedAt": "2026-12-03T00:00+08:00",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "score": 1.149
     },
     {
-      "id": "72e9c02413",
-      "title": "AI Data Startup Eon Raises 250M",
-      "summary": "AI数据初创公司Eon在新一轮融资中筹集2.5亿美元，估值达到70亿美元。",
+      "id": "046a8de9f5",
+      "title": "AI software factories still need human help",
+      "summary": "Sonar CEO Tariq Shaukat表示，在可预见的未来，编码代理仍需人类提供准确信息与上下文支持。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-02T03:38+08:00",
-      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-      "score": 0.913
+      "publishedAt": "2026-12-03T01:02+08:00",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "score": 1.097
+    },
+    {
+      "id": "7c89af78b5",
+      "title": "Nvidia CEO Jensen Huangs hearing in a word Yikes",
+      "summary": "Nvidia CEO黄仁勋在闭门听证会中承认向中国分流芯片，并称JD Vance曾施压董事会让他复职。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-03T00:55+08:00",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "score": 1.093
+    },
+    {
+      "id": "0308e87640",
+      "title": "OpenAI drops the cost of Dots by $80",
+      "summary": "OpenAI将Dots AI代理下放到每月20美元的Plus层级，并向欧洲经济区开放，大幅降低了使用门槛。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-02T22:30+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "score": 1.083
+    },
+    {
+      "id": "36a210309c",
+      "title": "Instagram cracks down on undisclosed AI content",
+      "summary": "Instagram将严厉打击未明确标注的逼真AI生成内容，要求所有易被误认为真实相片的内容必须进行AI披露。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-03T00:00+08:00",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "score": 1.053
+    },
+    {
+      "id": "574d73863e",
+      "title": "OpenAI and Anthropic Expand AWS Partnerships",
+      "summary": "OpenAI与Anthropic在AWS re:Invent上宣布扩大与AWS的合作，推出新工具以加速企业级AI应用并加强网络安全。此举旨在满足企业对数据安全与AI落地的需求。",
+      "sources": [
+        "OpenAI",
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-02T00:30+08:00",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "score": 1.051
     }
   ]
 }
