@@ -1,141 +1,139 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T01:05:26+08:00",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:14:37+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "56b58e6d41",
-      "title": "OpenAI Expands Dots Agent to More Users",
-      "summary": "OpenAI将常驻AI助手Dots推向更多ChatGPT用户，并将其下放至每月20美元的Plus层级。此举旨在争夺快速增长的主动式数字助手市场份额。",
-      "sources": [
-        "Bloomberg",
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-02T22:30+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users",
-      "score": 1.878
-    },
-    {
-      "id": "13a779a921",
-      "title": "Objections to AI",
-      "summary": "本文探讨了外界对人工智能技术的各种反对意见与争议，反映出当前社会对AI发展的不安与审慎思考。",
+      "id": "68bf163bba",
+      "title": "DeepSeek-v4.1-Flash on RTX 4090",
+      "summary": "未修改的 748B DeepSeek-v4.1-Flash 模型成功在单张 RTX 4090 上运行，展示了极高的硬件部署潜力。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-02T22:34+08:00",
-      "url": "https://eugenrochko.com/robots",
-      "score": 1.677
+      "publishedAt": "2026-12-04T04:30+08:00",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "score": 1.369
     },
     {
-      "id": "5124a3a671",
-      "title": "GameMaker adopts Godot's AI policy",
-      "summary": "GameMaker宣布采纳Godot的AI政策，旨在建立行业一致性规则，规范游戏开发中的AI使用。",
+      "id": "5a4c2b6e8e",
+      "title": "Transferring Human Thoughts into Qwen",
+      "summary": "这项研究探索了如何将人类的思维过程直接转移到 Qwen 模型中，为理解和优化大模型开辟了新途径。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-02T22:48+08:00",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "score": 1.546
+      "publishedAt": "2026-12-03T21:20+08:00",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "score": 1.304
     },
     {
-      "id": "18bf94fcba",
-      "title": "AI Prepping for the Medium Term",
-      "summary": "文章分析了人工智能技术在应对中期发展时的筹备工作，展现了行业对未来趋势的前瞻性规划。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-03T00:04+08:00",
-      "url": "https://anil.recoil.org/notes/ai-prepping",
-      "score": 1.483
-    },
-    {
-      "id": "9dad386634",
-      "title": "Nvidia CEO Testifies on China Chip Diversion",
-      "summary": "Nvidia CEO黄仁勋在闭门听证会上承认AI芯片被转移至中国，打破了多年的否认。这一言论引发了投资界对AI交易放缓的担忧。",
+      "id": "e363f098db",
+      "title": "Anthropic CEO Defends AI Safety Strategy",
+      "summary": "Anthropic首席执行官公开回应了公众对其安全策略的质疑，承认外界对该公司的“登顶竞赛”战略存在怀疑。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-03T00:43+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/investor-concern-over-tapering-of-ai-trade-video",
-      "score": 1.281
+      "publishedAt": "2026-12-04T05:09+08:00",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/anthropic-ceo-defends-approach-to-ai-safety-amid-criticism",
+      "score": 1.295
     },
     {
-      "id": "fe2af53345",
-      "title": "Tech Giants Face Lawsuits Over Data Center Noise",
-      "summary": "由于AI热潮导致的数据中心噪音严重干扰居民，Amazon、Meta和xAI等科技巨头正面临相关诉讼。这凸显了基础设施扩张带来的环境挑战。",
+      "id": "e6feb77fd1",
+      "title": "Mistral Crash Dynamics",
+      "summary": "深入探讨 Mistral 模型的崩溃动态特性，揭示了该系统在极端条件下的表现与潜在风险。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-03T22:02+08:00",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "score": 1.267
+    },
+    {
+      "id": "7f505ab368",
+      "title": "Bitcoin Plunges on AI and Quantum Fears",
+      "summary": "由于美国政府警告AI与量子技术可能破坏数字安全，比特币价格跌至两年来的最低点。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-03T00:30+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-meta-elon-musk-s-xai-face-lawsuits-over-data-center-noise-issues",
-      "score": 1.27
+      "publishedAt": "2026-12-04T04:13+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-ai-quantum-concerns-video",
+      "score": 1.248
     },
     {
-      "id": "5601e9efd4",
-      "title": "Instagram Bans Unlabeled Realistic AI Content",
-      "summary": "Meta宣布禁止未明确标记的逼真AI内容出现在Instagram和Facebook的推荐中。新规旨在帮助用户防范Feed流中的AI虚假信息。",
+      "id": "7dcb51bb04",
+      "title": "Trump Crypto and AI Goals Collide",
+      "summary": "特朗普将美国打造成加密货币之都的雄心，正在华尔街与维持其全球人工智能领先地位的目标产生冲突。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-04T04:08+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-big-bets-on-crypto-and-ai-are-colliding-on-wall-street",
+      "score": 1.244
+    },
+    {
+      "id": "cf4c73d793",
+      "title": "Intuit and OpenAI Build NightFalcon",
+      "summary": "Intuit联合OpenAI推出NightFalcon，结合业务背景与网络能力以自动化安全调查并指导修复。",
+      "sources": [
+        "OpenAI"
+      ],
+      "publishedAt": "2026-12-03T22:00+08:00",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "score": 1.065
+    },
+    {
+      "id": "36c7f1e7a2",
+      "title": "Gemini API Mid-Conversation Updates",
+      "summary": "Google 推出了 Gemini API 的对话中指令和工具更改预览功能，让开发者能更灵活地实时调整交互。",
+      "sources": [
+        "Google"
+      ],
+      "publishedAt": "2026-12-04T02:00+08:00",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "score": 1.056
+    },
+    {
+      "id": "e4a60f5197",
+      "title": "Google Announces Pillowfort AI Game Tool",
+      "summary": "Google推出基于Gemini 4模型的实验性AI游戏制作工具Pillowfort，旨在实现人类与AI的共同创作。",
       "sources": [
         "The Verge"
       ],
-      "publishedAt": "2026-12-03T00:00+08:00",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "score": 1.149
+      "publishedAt": "2026-12-04T02:00+08:00",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "score": 1.056
     },
     {
-      "id": "046a8de9f5",
-      "title": "AI software factories still need human help",
-      "summary": "Sonar CEO Tariq Shaukat表示，在可预见的未来，编码代理仍需人类提供准确信息与上下文支持。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-03T01:02+08:00",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "score": 1.097
-    },
-    {
-      "id": "7c89af78b5",
-      "title": "Nvidia CEO Jensen Huangs hearing in a word Yikes",
-      "summary": "Nvidia CEO黄仁勋在闭门听证会中承认向中国分流芯片，并称JD Vance曾施压董事会让他复职。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-03T00:55+08:00",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "score": 1.093
-    },
-    {
-      "id": "0308e87640",
-      "title": "OpenAI drops the cost of Dots by $80",
-      "summary": "OpenAI将Dots AI代理下放到每月20美元的Plus层级，并向欧洲经济区开放，大幅降低了使用门槛。",
+      "id": "41f654663d",
+      "title": "AI Shopping Agent Failed on Black Friday",
+      "summary": "尽管各大科技公司推出了能代购的消费级 AI 机器人，但在黑色星期五的实际测试中表现不佳，未能完成购物承诺。",
       "sources": [
         "The Verge"
       ],
-      "publishedAt": "2026-12-02T22:30+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "score": 1.083
+      "publishedAt": "2026-12-04T01:42+08:00",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "score": 1.045
     },
     {
-      "id": "36a210309c",
-      "title": "Instagram cracks down on undisclosed AI content",
-      "summary": "Instagram将严厉打击未明确标注的逼真AI生成内容，要求所有易被误认为真实相片的内容必须进行AI披露。",
+      "id": "28ab320617",
+      "title": "Jensen Huang Blames Supply Leakages",
+      "summary": "Nvidia CEO黄仁勋在参议院听证会上表示，如果客户转售芯片，公司将无法可靠追踪芯片去向。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-03T00:00+08:00",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "score": 1.053
+      "publishedAt": "2026-12-04T03:52+08:00",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "score": 1.041
     },
     {
-      "id": "574d73863e",
-      "title": "OpenAI and Anthropic Expand AWS Partnerships",
-      "summary": "OpenAI与Anthropic在AWS re:Invent上宣布扩大与AWS的合作，推出新工具以加速企业级AI应用并加强网络安全。此举旨在满足企业对数据安全与AI落地的需求。",
+      "id": "b3f92c4d7b",
+      "title": "LinkedIn still has a ton of AI posts",
+      "summary": "根据GPTZero的数据，尽管LinkedIn推出了限制政策，平台上被检测为完全由AI撰写的帖子比例仍从3月份的约30%上升至7月份的42%。",
       "sources": [
-        "OpenAI",
-        "Bloomberg"
+        "The Verge"
       ],
-      "publishedAt": "2026-12-02T00:30+08:00",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "score": 1.051
+      "publishedAt": "2026-12-04T01:30+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "score": 1.037
     }
   ]
 }
