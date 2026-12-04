@@ -1,139 +1,141 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T05:14:37+08:00",
+  "generatedAt": "2026-12-04T18:50:50+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "68bf163bba",
-      "title": "DeepSeek-v4.1-Flash on RTX 4090",
-      "summary": "未修改的 748B DeepSeek-v4.1-Flash 模型成功在单张 RTX 4090 上运行，展示了极高的硬件部署潜力。",
+      "id": "6adc200fb4",
+      "title": "I quit big tech to build with AI",
+      "summary": "作者宣布离开大型科技公司，选择使用人工智能技术进行独立创业和开发。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-04T04:30+08:00",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "score": 1.369
+      "publishedAt": "2026-12-04T08:55+08:00",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "score": 1.34
     },
     {
-      "id": "5a4c2b6e8e",
-      "title": "Transferring Human Thoughts into Qwen",
-      "summary": "这项研究探索了如何将人类的思维过程直接转移到 Qwen 模型中，为理解和优化大模型开辟了新途径。",
+      "id": "5622e667e3",
+      "title": "AI is Turning Sex Dolls Into Romantic Companions",
+      "summary": "人工智能技术正将充气娃娃转化为具备对话、记忆和模拟欲望功能的浪漫伴侣，引发批评者对人类关系的担忧。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-04T17:11+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-is-turning-sex-dolls-into-romantic-companions-video",
+      "score": 1.217
+    },
+    {
+      "id": "ab0a8e4519",
+      "title": "What Jensen Huang and Nvidia Said About Megaspeed: A Timeline",
+      "summary": "英伟达CEO黄仁勋向国会表示，他将彻查有关Megaspeed涉嫌走私芯片的媒体报道。",
+      "sources": [
+        "Bloomberg",
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-04T00:40+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/what-jensen-huang-and-nvidia-said-about-megaspeed-a-timeline",
+      "score": 1.133
+    },
+    {
+      "id": "1a6c771930",
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "summary": "AI生成的数学内容常出现错误，研究人员开发出HumanLean系统，利用AI来对数学解答进行事实核查并使其更易于人类理解。",
+      "sources": [
+        "Wired"
+      ],
+      "publishedAt": "2026-12-04T18:30+08:00",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "score": 0.986
+    },
+    {
+      "id": "98d7e4733e",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "美国参议员跨党派质疑Nvidia CEO黄仁勋的信誉，重点盘问芯片走势、与特朗普关系及个人私生活。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-04T08:35+08:00",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "score": 0.756
+    },
+    {
+      "id": "4dd266da4e",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "OpenAI因人工智能数据中心加剧气候变化并引发潜在人权危害，遭联合国人权理事会投诉。",
+      "sources": [
+        "The Verge",
+        "Wired"
+      ],
+      "publishedAt": "2026-12-03T08:00+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "score": 0.756
+    },
+    {
+      "id": "225bb71a6b",
+      "title": "Honeypots that hack the hacking agent back",
+      "summary": "安全研究人员开发出能够实施反向黑客攻击的蜜罐系统，专门用于对抗恶意自动化攻击代理。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-03T21:20+08:00",
-      "url": "https://ruxytrace.com/research/thought-transfer/",
-      "score": 1.304
+      "publishedAt": "2026-12-04T05:20+08:00",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "score": 1.035
     },
     {
-      "id": "e363f098db",
-      "title": "Anthropic CEO Defends AI Safety Strategy",
-      "summary": "Anthropic首席执行官公开回应了公众对其安全策略的质疑，承认外界对该公司的“登顶竞赛”战略存在怀疑。",
+      "id": "c1500d5b01",
+      "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+      "summary": "由于OpenAI第四季度营收目标未达预期，引发了全球人工智能板块股票的集体下跌，市场对AI技术的短期回报产生担忧。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-04T05:09+08:00",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/anthropic-ceo-defends-approach-to-ai-safety-amid-criticism",
-      "score": 1.295
+      "publishedAt": "2026-12-04T12:12+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+      "score": 1.01
     },
     {
-      "id": "e6feb77fd1",
-      "title": "Mistral Crash Dynamics",
-      "summary": "深入探讨 Mistral 模型的崩溃动态特性，揭示了该系统在极端条件下的表现与潜在风险。",
+      "id": "29f934f37c",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "summary": "AI推理初创公司Baseten近日完成新一轮融资，估值达到300亿美元，较半年前实现了翻倍增长。",
       "sources": [
-        "HN"
+        "TechCrunch"
       ],
-      "publishedAt": "2026-12-03T22:02+08:00",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "score": 1.267
-    },
-    {
-      "id": "7f505ab368",
-      "title": "Bitcoin Plunges on AI and Quantum Fears",
-      "summary": "由于美国政府警告AI与量子技术可能破坏数字安全，比特币价格跌至两年来的最低点。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-04T04:13+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-ai-quantum-concerns-video",
-      "score": 1.248
-    },
-    {
-      "id": "7dcb51bb04",
-      "title": "Trump Crypto and AI Goals Collide",
-      "summary": "特朗普将美国打造成加密货币之都的雄心，正在华尔街与维持其全球人工智能领先地位的目标产生冲突。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-04T04:08+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-big-bets-on-crypto-and-ai-are-colliding-on-wall-street",
-      "score": 1.244
+      "publishedAt": "2026-12-04T07:49+08:00",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "score": 0.737
     },
     {
       "id": "cf4c73d793",
-      "title": "Intuit and OpenAI Build NightFalcon",
-      "summary": "Intuit联合OpenAI推出NightFalcon，结合业务背景与网络能力以自动化安全调查并指导修复。",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "Intuit携手OpenAI推出NightFalcon，利用网络安全能力自动化调查并指导复杂工作流的修复。",
       "sources": [
         "OpenAI"
       ],
       "publishedAt": "2026-12-03T22:00+08:00",
       "url": "https://openai.com/business/customer-stories/intuit",
-      "score": 1.065
+      "score": 0.714
     },
     {
-      "id": "36c7f1e7a2",
-      "title": "Gemini API Mid-Conversation Updates",
-      "summary": "Google 推出了 Gemini API 的对话中指令和工具更改预览功能，让开发者能更灵活地实时调整交互。",
-      "sources": [
-        "Google"
-      ],
-      "publishedAt": "2026-12-04T02:00+08:00",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "score": 1.056
-    },
-    {
-      "id": "e4a60f5197",
-      "title": "Google Announces Pillowfort AI Game Tool",
-      "summary": "Google推出基于Gemini 4模型的实验性AI游戏制作工具Pillowfort，旨在实现人类与AI的共同创作。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-04T02:00+08:00",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "score": 1.056
-    },
-    {
-      "id": "41f654663d",
-      "title": "AI Shopping Agent Failed on Black Friday",
-      "summary": "尽管各大科技公司推出了能代购的消费级 AI 机器人，但在黑色星期五的实际测试中表现不佳，未能完成购物承诺。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-04T01:42+08:00",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "score": 1.045
-    },
-    {
-      "id": "28ab320617",
-      "title": "Jensen Huang Blames Supply Leakages",
-      "summary": "Nvidia CEO黄仁勋在参议院听证会上表示，如果客户转售芯片，公司将无法可靠追踪芯片去向。",
+      "id": "37a7d48c89",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "summary": "特朗普表示支持国会展开针对Nvidia及其CEO黄仁勋的坚定且有力的调查。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-04T03:52+08:00",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "score": 1.041
+      "publishedAt": "2026-12-04T06:46+08:00",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "score": 0.713
     },
     {
-      "id": "b3f92c4d7b",
-      "title": "LinkedIn still has a ton of AI posts",
-      "summary": "根据GPTZero的数据，尽管LinkedIn推出了限制政策，平台上被检测为完全由AI撰写的帖子比例仍从3月份的约30%上升至7月份的42%。",
+      "id": "1e92f47ed2",
+      "title": "Amazon Imposes New Safety Rules on AI Toys",
+      "summary": "亚马逊对AI玩具实施更严格的安全规则，要求售前必须获得批准并进行内容过滤。此举旨在防止AI玩具向儿童输出不当内容，保障儿童使用安全。",
       "sources": [
-        "The Verge"
+        "Ars Technica"
       ],
-      "publishedAt": "2026-12-04T01:30+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "score": 1.037
+      "publishedAt": "2026-12-04T05:38+08:00",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "score": 0.689
     }
   ]
 }
