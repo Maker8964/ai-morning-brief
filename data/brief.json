@@ -1,139 +1,140 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T08:27:12+08:00",
+  "generatedAt": "2026-12-05T11:11:18+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
+      "id": "2ced144ca3",
+      "title": "OpenAI Dot Makes Unprompted Discovery",
+      "summary": "用户称其使用的OpenAI Dot在未经提示的情况下自主作出了一项发现，展现出人工智能的新潜力。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-05T08:32+08:00",
+      "url": "https://echo.ls/dots-cwc/",
+      "score": 1.61
+    },
+    {
+      "id": "adf0b0fa9e",
+      "title": "OpenAI Disproves Smooth Poincaré Conjecture",
+      "summary": "OpenAI数学论文显示其成功推翻了平滑四维庞加莱猜想，并涉及奇异四维球面研究。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-05T09:08+08:00",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "score": 1.495
+    },
+    {
       "id": "0b74c05646",
       "title": "Nvidia Delays Quarterly Report",
-      "summary": "Nvidia由于内部控制存在重大缺陷推迟发布季度报告，这引发了市场的广泛关注与担忧。",
+      "summary": "Nvidia因内部控制存在重大缺陷而推迟发布季度财报，公司在新SEC文件中指出管理层问题。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-05T06:12+08:00",
       "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "score": 1.472
+      "score": 1.407
     },
     {
-      "id": "28b623dd60",
-      "title": "AI May Have Rediscovered NSA Crypto Attack",
-      "summary": "人工智能是否重新发现了美国国家安全局自2015年以来就掌握的加密攻击？这引发了技术界对AI安全能力的讨论。",
+      "id": "6d1ddde689",
+      "title": "Jensen Huang Details Nvidia Dealmaking",
+      "summary": "黄仁勋透露Nvidia每年评估50至100笔投资，且他本人通常亲自参与交易决策过程。",
       "sources": [
-        "HN"
+        "Bloomberg"
       ],
-      "publishedAt": "2026-12-05T00:00+08:00",
-      "url": "https://an.dywa.ng/ecc.html",
-      "score": 1.425
-    },
-    {
-      "id": "977b13d55e",
-      "title": "Claude Vulnerable to Old Jailbreaks",
-      "summary": "Claude模型仍然容易受到旧的越狱漏洞攻击，这凸显出大模型在安全防御上的持续挑战。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-05T02:03+08:00",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "score": 1.419
+      "publishedAt": "2026-12-05T09:49+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
+      "score": 1.231
     },
     {
       "id": "63bd56c0d1",
       "title": "Nvidia Plunges on Market Selloff",
-      "summary": "由于疲软的就业报告引发市场抛售，Nvidia股价出现暴跌，加剧了投资者的紧张情绪。",
+      "summary": "受疲软的就业报告引发的市场抛售影响，Nvidia股价出现暴跌。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-05T07:11+08:00",
       "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-close-12-4-2026-video",
-      "score": 1.236
+      "score": 1.112
     },
     {
       "id": "67d4b1c695",
-      "title": "Jensen Huang to Brief House Panel",
-      "summary": "Nvidia CEO黄仁勋同意下周向众议院情报委员会作证，此前他承认与疑似中国间谍有染。",
+      "title": "Nvidia CEO to Brief House Committee",
+      "summary": "Nvidia CEO黄仁勋同意下周向众议院情报委员会简报，此前美议员就其涉华问题施压。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-05T06:41+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
-      "score": 1.212
+      "score": 1.092
     },
     {
-      "id": "bb3f808ad5",
-      "title": "Nvidia Board Probes Huang and Puri",
-      "summary": "Nvidia董事会正对CEO黄仁勋及前销售主管Jay Puri展开独立调查，起因是黄仁勋承认与疑似中国间谍有染。",
+      "id": "1df613d9bd",
+      "title": "Nvidia Blames Top Management In Delayed SEC Filing",
+      "summary": "Nvidia 在提交给 SEC 的延迟财报文件中指出公司高层管理存在问题，黄仁勋正面临调查。这凸显了该公司内部治理面临的潜在风险。",
       "sources": [
-        "Bloomberg"
+        "TechCrunch"
       ],
-      "publishedAt": "2026-12-05T06:25+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
-      "score": 1.199
+      "publishedAt": "2026-12-05T09:29+08:00",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "score": 1.028
     },
     {
       "id": "c41741ad76",
       "title": "OpenAI Annualized Revenue Hits 50B",
-      "summary": "据报道OpenAI的年化收入维持在500亿美元左右，其季度收入虽然停滞但广告收入可能有所改善。",
+      "summary": "报道称OpenAI的年化收入在500亿美元左右，尽管本季度营收停滞并面临新模型计费问题。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-05T08:14+08:00",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "score": 1.091
+      "score": 0.98
     },
     {
       "id": "9d20888656",
-      "title": "OpenAI Offers Discounts for California Public Agencies",
-      "summary": "OpenAI宣布为加州符合条件的公共机构提供ChatGPT Enterprise优惠，免除每月平台费用并提供五十年使用折扣。此举旨在扩大公共服务领域的人工智能普及与应用。",
+      "title": "California Expands AI Access",
+      "summary": "符合条件的加州公共机构可免平台费使用ChatGPT Enterprise并享受半价。",
       "sources": [
         "OpenAI"
       ],
       "publishedAt": "2026-12-05T00:00+08:00",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "score": 1.021
+      "score": 0.934
     },
     {
       "id": "de80ce686b",
-      "title": "OpenAI Restricting Evaluators",
-      "summary": "据高管透露，OpenAI在其实验室托管独立评估员的试点项目正面临限制和抱怨。",
+      "title": "OpenAI Restricts Independent Evaluators",
+      "summary": "Apollo Research高管称OpenAI正在限制其实验室中的独立评估人员，引发投诉。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-05T05:02+08:00",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "score": 0.962
+      "score": 0.87
     },
     {
       "id": "75242ab176",
-      "title": "Robo-soldier Startup Imploding",
-      "summary": "一家机器人士兵初创公司在解雇联合创始人及拖欠工资后面临崩溃，其CEO被诉讼指控为连续诈骗犯。",
+      "title": "Robo-Soldier Startup Imploding",
+      "summary": "一家机器人士兵初创公司因联合创始人被解雇及错过发薪而陷入崩溃，面临欺诈指控。",
       "sources": [
         "Ars Technica"
       ],
       "publishedAt": "2026-12-05T04:37+08:00",
       "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "score": 0.947
+      "score": 0.857
     },
     {
-      "id": "8a585589d4",
-      "title": "Ars Live on AI Benefits",
-      "summary": "Ars Technica将与曾参与制定AI权利法案的Alondra Nelson探讨如何确保AI造福社会。",
+      "id": "c9a187e133",
+      "title": "Trump Sticking by Jensen Huang",
+      "summary": "特朗普表示在听证会后认为Nvidia CEO黄仁勋无犯罪行为，暂时力挺这位芯片公司高管。",
       "sources": [
-        "Ars Technica"
-      ],
-      "publishedAt": "2026-12-05T03:48+08:00",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "score": 0.919
-    },
-    {
-      "id": "7bbc7bca5d",
-      "title": "Jensen Huang Testimony Expands Mess",
-      "summary": "Jensen Huang在国会山的作证本意是平息芯片走私传闻，却反而让Nvidia的危机进一步扩大。",
-      "sources": [
+        "The Verge",
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-05T02:52+08:00",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "score": 0.888
+      "publishedAt": "2026-12-04T06:46+08:00",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "score": 0.836
     }
   ]
 }
