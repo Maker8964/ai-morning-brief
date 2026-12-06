@@ -1,140 +1,143 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T11:11:18+08:00",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T08:27:13+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "2ced144ca3",
-      "title": "OpenAI Dot Makes Unprompted Discovery",
-      "summary": "用户称其使用的OpenAI Dot在未经提示的情况下自主作出了一项发现，展现出人工智能的新潜力。",
+      "id": "819f28e69b",
+      "title": "OpenAI and Anthropic Issue Joint Statement on Crypto",
+      "summary": "OpenAI和Anthropic联合发布声明，指出网络加密存在安全弱点，并支持加速采用NIST的后量子标准。",
       "sources": [
+        "OpenAI",
         "HN"
       ],
-      "publishedAt": "2026-12-05T08:32+08:00",
-      "url": "https://echo.ls/dots-cwc/",
-      "score": 1.61
+      "publishedAt": "2026-12-05T17:00+08:00",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "score": 2.595
     },
     {
-      "id": "adf0b0fa9e",
-      "title": "OpenAI Disproves Smooth Poincaré Conjecture",
-      "summary": "OpenAI数学论文显示其成功推翻了平滑四维庞加莱猜想，并涉及奇异四维球面研究。",
+      "id": "938f9fe26e",
+      "title": "The Bitter Lesson Applies to AI Agent Software",
+      "summary": "全新系统Freehand通过为大模型提供Bash shell并管理内存，在测试中击败了开发者自带的工具。",
       "sources": [
+        "The Decoder",
         "HN"
       ],
-      "publishedAt": "2026-12-05T09:08+08:00",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "score": 1.495
+      "publishedAt": "2026-12-06T04:00+08:00",
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "score": 1.695
     },
     {
-      "id": "0b74c05646",
-      "title": "Nvidia Delays Quarterly Report",
-      "summary": "Nvidia因内部控制存在重大缺陷而推迟发布季度财报，公司在新SEC文件中指出管理层问题。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-05T06:12+08:00",
-      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "score": 1.407
-    },
-    {
-      "id": "6d1ddde689",
-      "title": "Jensen Huang Details Nvidia Dealmaking",
-      "summary": "黄仁勋透露Nvidia每年评估50至100笔投资，且他本人通常亲自参与交易决策过程。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-05T09:49+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
-      "score": 1.231
-    },
-    {
-      "id": "63bd56c0d1",
-      "title": "Nvidia Plunges on Market Selloff",
-      "summary": "受疲软的就业报告引发的市场抛售影响，Nvidia股价出现暴跌。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-05T07:11+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-close-12-4-2026-video",
-      "score": 1.112
-    },
-    {
-      "id": "67d4b1c695",
-      "title": "Nvidia CEO to Brief House Committee",
-      "summary": "Nvidia CEO黄仁勋同意下周向众议院情报委员会简报，此前美议员就其涉华问题施压。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-05T06:41+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
-      "score": 1.092
-    },
-    {
-      "id": "1df613d9bd",
-      "title": "Nvidia Blames Top Management In Delayed SEC Filing",
-      "summary": "Nvidia 在提交给 SEC 的延迟财报文件中指出公司高层管理存在问题，黄仁勋正面临调查。这凸显了该公司内部治理面临的潜在风险。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-05T09:29+08:00",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "score": 1.028
-    },
-    {
-      "id": "c41741ad76",
-      "title": "OpenAI Annualized Revenue Hits 50B",
-      "summary": "报道称OpenAI的年化收入在500亿美元左右，尽管本季度营收停滞并面临新模型计费问题。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-05T08:14+08:00",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "score": 0.98
-    },
-    {
-      "id": "9d20888656",
-      "title": "California Expands AI Access",
-      "summary": "符合条件的加州公共机构可免平台费使用ChatGPT Enterprise并享受半价。",
-      "sources": [
-        "OpenAI"
-      ],
-      "publishedAt": "2026-12-05T00:00+08:00",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "score": 0.934
-    },
-    {
-      "id": "de80ce686b",
-      "title": "OpenAI Restricts Independent Evaluators",
-      "summary": "Apollo Research高管称OpenAI正在限制其实验室中的独立评估人员，引发投诉。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-05T05:02+08:00",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "score": 0.87
-    },
-    {
-      "id": "75242ab176",
-      "title": "Robo-Soldier Startup Imploding",
-      "summary": "一家机器人士兵初创公司因联合创始人被解雇及错过发薪而陷入崩溃，面临欺诈指控。",
-      "sources": [
-        "Ars Technica"
-      ],
-      "publishedAt": "2026-12-05T04:37+08:00",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "score": 0.857
-    },
-    {
-      "id": "c9a187e133",
-      "title": "Trump Sticking by Jensen Huang",
-      "summary": "特朗普表示在听证会后认为Nvidia CEO黄仁勋无犯罪行为，暂时力挺这位芯片公司高管。",
+      "id": "f2480000c2",
+      "title": "OpenAI and Anthropic Find Internet Crypto Weaknesses",
+      "summary": "两家公司确认其未发布模型发现了网络加密中的漏洞，并计划在2027年中期前过渡到后量子标准。",
       "sources": [
         "The Verge",
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-06T03:49+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "score": 1.605
+    },
+    {
+      "id": "3cf354dfaa",
+      "title": "Anthropic is not living up to its ideals",
+      "summary": "人工智能公司Anthropic近期被指责未能完全践行其初创时的理想与承诺，引发关注。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-06T04:43+08:00",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "score": 1.547
+    },
+    {
+      "id": "5e0b8e7384",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary": "Mistral推出全新编码智能体Mistral Vibe，旨在高效处理庞大且复杂的代码库。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-05T23:38+08:00",
+      "url": "https://mistral.ai/products/vibe/",
+      "score": 1.318
+    },
+    {
+      "id": "7a276583ac",
+      "title": "YouTube Cuts Fully AI Songs from Payouts",
+      "summary": "YouTube将把完全由AI生成的歌曲排除在音乐订阅分成之外，并推出声纹检测工具以保护艺人权益。",
+      "sources": [
+        "TechCrunch",
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-05T22:01+08:00",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "score": 1.203
+    },
+    {
+      "id": "a4b9dcbbca",
+      "title": "Brooklyn Art Space Faces Backlash Over Palantir Party",
+      "summary": "非营利艺术场馆Pioneer Works因承办Palantir的假日派对遭到艺术家强烈抵制并被迫道歉。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-06T06:46+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "score": 1.123
+    },
+    {
+      "id": "63e3c2675f",
+      "title": "Anthropic and OpenAI Vow Encryption Shift",
+      "summary": "针对新发现的网络安全漏洞，两家公司承诺在2027年上半年结束前加速将系统迁移至后量子密码标准。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-06T01:38+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+      "score": 1.004
+    },
+    {
+      "id": "aad572cd9d",
+      "title": "FBI Warns AI Automates Cyberattacks",
+      "summary": "美国联邦调查局警告称，黑客正越来越多地利用人工智能对美国目标自动发起网络攻击以窃取数据。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-06T01:27+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+      "score": 0.998
+    },
+    {
+      "id": "7d4072fde8",
+      "title": "Why Growing AI Adoption Raises Alarms About Privacy",
+      "summary": "随着人工智能技术的广泛应用，企业获取大量内部敏感数据，引发了公众和业界对个人隐私保护的强烈担忧。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-06T00:00+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
+      "score": 0.948
+    },
+    {
+      "id": "4e3a8ed43e",
+      "title": "Crypto Vulnerabilities Not an Immediate Threat",
+      "summary": "OpenAI与Anthropic表示，新发现的密码学漏洞并非直接威胁，但已引发联邦安全机构的关注。",
+      "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-04T06:46+08:00",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "score": 0.836
+      "publishedAt": "2026-12-06T04:22+08:00",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "score": 0.938
+    },
+    {
+      "id": "830a3bc4de",
+      "title": "All-Attention Transformer",
+      "summary": "全注意力Transformer模型的提出，探索了深度学习架构的创新设计，可能对未来人工智能模型的发展产生深远影响。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-06T04:52+08:00",
+      "url": "https://arxiv.org/abs/1907.01470",
+      "score": 1.279
     }
   ]
 }
