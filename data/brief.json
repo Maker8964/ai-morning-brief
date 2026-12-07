@@ -1,143 +1,143 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T08:27:17+08:00",
+  "generatedAt": "2026-12-07T10:55:43+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "9365393c5c",
-      "title": "Lutnick Meddled in Nvidia Probes",
-      "summary": "报道称Lutnick过度干预Nvidia相关调查，甚至引发其副手前往FBI举报。这一内部动荡使Nvidia面临的监管风波进一步加剧。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-07T04:21+08:00",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "score": 1.583
-    },
-    {
       "id": "597141b7e5",
-      "title": "Claude Burns User Tokens for Bug Reports",
-      "summary": "用户发现Claude在为Anthropic准备错误报告时会消耗其自身的token。这改变了AI辅助排查问题时的资源消耗方式。",
+      "title": "Claude Burns Tokens on Bug Reports",
+      "summary": "Claude使用用户的token为Anthropic准备错误报告。这一功能直接消耗用户的资源，引发社区关注。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-07T06:53+08:00",
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "score": 1.517
+      "score": 1.49
+    },
+    {
+      "id": "9365393c5c",
+      "title": "Lutnick Meddled in Nvidia Probes",
+      "summary": "有报道称Lutnick过度干预Nvidia相关调查，其下属甚至因此前往FBI反映情况。这一内部冲突引发了外界对相关调查公正性的高度关注。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-07T04:21+08:00",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "score": 1.475
+    },
+    {
+      "id": "af4959d56d",
+      "title": "NSA Considers AI Cryptography Rules",
+      "summary": "美国国家安全局正在权衡对人工智能驱动的密码学工作实施限制，此举旨在规范前沿AI技术在加密领域的应用。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-07T04:29+08:00",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 1.364
     },
     {
       "id": "f7922c7409",
       "title": "Apple Explores AI Agent App Store",
-      "summary": "苹果正考虑为AI代理构建专属的App Store，作为其将Siri升级为全功能代理聊天机器人并整合第三方服务计划的一部分。",
+      "summary": "Apple正探讨为AI代理打造专属的App Store，并计划将其与第三方服务及Siri深度整合。",
       "sources": [
         "Bloomberg",
         "The Verge"
       ],
       "publishedAt": "2026-12-06T23:00+08:00",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
-      "score": 1.467
-    },
-    {
-      "id": "4b3fac51bd",
-      "title": "Learnings from running an LLM honeypot network",
-      "summary": "本文总结了运行LLM蜜罐网络的重要经验，揭示了大语言模型在实际安全防御中面临的威胁与攻击模式。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-07T04:02+08:00",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "score": 1.344
+      "score": 1.355
     },
     {
       "id": "938f9fe26e",
-      "title": "Bitter Lesson Applies to AI Agent Software",
-      "summary": "新测试表明，赋予大模型Shell权限和内存管理的开源软件方案在任务中超越了开发者自身的工具。这显示出通用架构对固定指令的优势。",
+      "title": "The Bitter Lesson for Agent Memory",
+      "summary": "新测试表明，为语言模型提供Shell和内存管理的软件超越了开发者的传统方案。这表明苦涩教训同样适用于AI代理软件。",
       "sources": [
         "The Decoder",
         "HN"
       ],
       "publishedAt": "2026-12-06T04:00+08:00",
       "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
-      "score": 1.334
+      "score": 1.282
     },
     {
-      "id": "6e491f3635",
-      "title": "Nvidia CEO Huang Faces Deepening Scandal",
-      "summary": "Nvidia CEO黄仁勋重掌帅印两周试图平息危机，但丑闻仍在不断深化。他将面对更多关于公司现状的艰难质询。",
+      "id": "1a3f9a54a1",
+      "title": "SoftBank Risk Hits 2009 High",
+      "summary": "由于OpenAI营收增长放缓，软银集团的信用风险飙升至2009年以来最高水平，引发市场对其AI投资回报的担忧。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-07T07:52+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
-      "score": 1.27
+      "publishedAt": "2026-12-07T09:50+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
+      "score": 1.244
     },
     {
-      "id": "6a950cd7ba",
-      "title": "Japan Stocks to Rally on AI",
-      "summary": "最新调查显示，尽管市场对AI泡沫和日元疲软存在担忧，未来六个月日本股市仍将借助AI热潮延续反弹势头。",
+      "id": "fd6ccb1047",
+      "title": "DOJ Says No Evidence Nvidia Committed Crime",
+      "summary": "美国司法部表示没有证据表明Nvidia或CEO黄仁勋犯下罪行，司法官员在电视节目中为该公司进行了辩护。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-07T07:39+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/japan-stocks-to-rally-on-ai-as-yen-slips-more-markets-pulse",
-      "score": 1.259
+      "publishedAt": "2026-12-07T08:53+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/doj-says-no-evidence-huang-nvidia-committed-crime-video",
+      "score": 1.199
     },
     {
       "id": "fb3623615b",
-      "title": "Pangram CEO Warns Against AI Detector Trust",
-      "summary": "Pangram CEO承认其AI检测工具并非完美，尤其在人机混合写作上的准确率偏低。这提醒业界不应过度依赖当前的AI检测技术。",
+      "title": "Pangram CEO Admits AI Detector Flaws",
+      "summary": "Pangram CEO承认其AI检测工具并非完美，尤其在混合人类与AI写作时准确率下降。这提醒用户不应盲目迷信检测结果。",
       "sources": [
         "TechCrunch",
         "The Decoder"
       ],
       "publishedAt": "2026-12-06T19:44+08:00",
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "score": 1.119
+      "score": 1.041
     },
     {
       "id": "7e6dd98f87",
       "title": "Vibe-coding Startup Anything Shuts Down",
-      "summary": "曾在一年内估值达到1亿美元的应用构建初创公司Anything宣布关闭，并建议客户迁移至竞争对手Replit。",
+      "summary": "AI应用构建初创公司Anything在估值达到1亿美元一年后宣布关闭，并建议用户迁移至竞争对手Replit。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-07T05:42+08:00",
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "score": 0.987
+      "score": 0.9
     },
     {
       "id": "2a38e38936",
-      "title": "US Attorney General Defends Nvidia",
-      "summary": "美国总检察长Todd Blanche公开表示Nvidia并未实施犯罪。这为陷入多方调查和争议的Nvidia提供了官方层面的辩护。",
+      "title": "AG Todd Blanche Defends Nvidia",
+      "summary": "美国司法部长Todd Blanche在多档周日新闻节目中公开为Nvidia辩护，称其并未犯下任何罪行。此举表态澄清了Nvidia可能面临的刑事指控传闻。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-07T04:29+08:00",
       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "score": 0.942
+      "score": 0.861
     },
     {
       "id": "9c24bf945c",
       "title": "YouTube Demonetizes AI Music",
-      "summary": "YouTube宣布对全平台生成的AI音乐取消获利资格，并推出声音相似度检测工具。此举旨在打击侵权并规范数字音乐版权。",
+      "summary": "YouTube宣布对平台上的AI生成音乐取消变现资格，并推出肖像检测工具以打击模仿艺人声音的AI侵权行为。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-07T00:21+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "score": 0.886
+      "score": 0.816
     },
     {
       "id": "f2480000c2",
       "title": "OpenAI and Anthropic Find Crypto Weaknesses",
-      "summary": "OpenAI与Anthropic联合声明称其未发布模型发现了互联网加密系统中的数学漏洞，并计划在2027年中期前全面升级至后量子标准。",
+      "summary": "OpenAI与Anthropic联合证实，其未发布模型发现了互联网加密中的数学漏洞。两家公司计划在2027年中期前升级至后量子标准。",
       "sources": [
         "The Verge",
         "The Decoder"
       ],
       "publishedAt": "2026-12-06T03:49+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "score": 0.833
+      "score": 0.799
     }
   ]
 }
