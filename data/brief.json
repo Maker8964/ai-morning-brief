@@ -1,143 +1,143 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T10:49:56+08:00",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T08:27:17+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "819f28e69b",
-      "title": "OpenAI and Anthropic issue joint crypto statement",
-      "summary": "OpenAI和Anthropic联合呼吁加快采用NIST抗量子密码标准。此举旨在应对当前网络加密中发现的新漏洞，防范潜在网络风险。",
+      "id": "9365393c5c",
+      "title": "Lutnick Meddled in Nvidia Probes",
+      "summary": "报道称Lutnick过度干预Nvidia相关调查，甚至引发其副手前往FBI举报。这一内部动荡使Nvidia面临的监管风波进一步加剧。",
       "sources": [
-        "OpenAI",
         "HN"
       ],
-      "publishedAt": "2026-12-05T17:00+08:00",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "score": 2.451
+      "publishedAt": "2026-12-07T04:21+08:00",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "score": 1.583
+    },
+    {
+      "id": "597141b7e5",
+      "title": "Claude Burns User Tokens for Bug Reports",
+      "summary": "用户发现Claude在为Anthropic准备错误报告时会消耗其自身的token。这改变了AI辅助排查问题时的资源消耗方式。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-07T06:53+08:00",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "score": 1.517
+    },
+    {
+      "id": "f7922c7409",
+      "title": "Apple Explores AI Agent App Store",
+      "summary": "苹果正考虑为AI代理构建专属的App Store，作为其将Siri升级为全功能代理聊天机器人并整合第三方服务计划的一部分。",
+      "sources": [
+        "Bloomberg",
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-06T23:00+08:00",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+      "score": 1.467
+    },
+    {
+      "id": "4b3fac51bd",
+      "title": "Learnings from running an LLM honeypot network",
+      "summary": "本文总结了运行LLM蜜罐网络的重要经验，揭示了大语言模型在实际安全防御中面临的威胁与攻击模式。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-07T04:02+08:00",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "score": 1.344
     },
     {
       "id": "938f9fe26e",
-      "title": "The Bitter Lesson applies to AI agent software",
-      "summary": "Freehand通过赋予语言模型Bash shell和内存自主管理能力，在测试中击败了开发者自带的套件。这表明苦涩的教训原则同样适用于AI代理软件。",
+      "title": "Bitter Lesson Applies to AI Agent Software",
+      "summary": "新测试表明，赋予大模型Shell权限和内存管理的开源软件方案在任务中超越了开发者自身的工具。这显示出通用架构对固定指令的优势。",
       "sources": [
         "The Decoder",
         "HN"
       ],
       "publishedAt": "2026-12-06T04:00+08:00",
       "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
-      "score": 2.101
+      "score": 1.334
+    },
+    {
+      "id": "6e491f3635",
+      "title": "Nvidia CEO Huang Faces Deepening Scandal",
+      "summary": "Nvidia CEO黄仁勋重掌帅印两周试图平息危机，但丑闻仍在不断深化。他将面对更多关于公司现状的艰难质询。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-07T07:52+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
+      "score": 1.27
+    },
+    {
+      "id": "6a950cd7ba",
+      "title": "Japan Stocks to Rally on AI",
+      "summary": "最新调查显示，尽管市场对AI泡沫和日元疲软存在担忧，未来六个月日本股市仍将借助AI热潮延续反弹势头。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-07T07:39+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/japan-stocks-to-rally-on-ai-as-yen-slips-more-markets-pulse",
+      "score": 1.259
+    },
+    {
+      "id": "fb3623615b",
+      "title": "Pangram CEO Warns Against AI Detector Trust",
+      "summary": "Pangram CEO承认其AI检测工具并非完美，尤其在人机混合写作上的准确率偏低。这提醒业界不应过度依赖当前的AI检测技术。",
+      "sources": [
+        "TechCrunch",
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-06T19:44+08:00",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "score": 1.119
+    },
+    {
+      "id": "7e6dd98f87",
+      "title": "Vibe-coding Startup Anything Shuts Down",
+      "summary": "曾在一年内估值达到1亿美元的应用构建初创公司Anything宣布关闭，并建议客户迁移至竞争对手Replit。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-07T05:42+08:00",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "score": 0.987
+    },
+    {
+      "id": "2a38e38936",
+      "title": "US Attorney General Defends Nvidia",
+      "summary": "美国总检察长Todd Blanche公开表示Nvidia并未实施犯罪。这为陷入多方调查和争议的Nvidia提供了官方层面的辩护。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-07T04:29+08:00",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "score": 0.942
+    },
+    {
+      "id": "9c24bf945c",
+      "title": "YouTube Demonetizes AI Music",
+      "summary": "YouTube宣布对全平台生成的AI音乐取消获利资格，并推出声音相似度检测工具。此举旨在打击侵权并规范数字音乐版权。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-07T00:21+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "score": 0.886
     },
     {
       "id": "f2480000c2",
-      "title": "OpenAI and Anthropic Warn of Internet Encryption Flaws",
-      "summary": "OpenAI和Anthropic联合声明称其未发布模型发现了互联网加密系统中的数学漏洞，并计划于2027年中期过渡至抗量子标准。",
+      "title": "OpenAI and Anthropic Find Crypto Weaknesses",
+      "summary": "OpenAI与Anthropic联合声明称其未发布模型发现了互联网加密系统中的数学漏洞，并计划在2027年中期前全面升级至后量子标准。",
       "sources": [
         "The Verge",
         "The Decoder"
       ],
       "publishedAt": "2026-12-06T03:49+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "score": 1.473
-    },
-    {
-      "id": "3cf354dfaa",
-      "title": "Anthropic is not living up to its ideals",
-      "summary": "人工智能初创公司Anthropic未能完全践行其初创时的理想与宗旨，引发外界关注与讨论。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-06T04:43+08:00",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "score": 1.447
-    },
-    {
-      "id": "94cee7c058",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "summary": "巴西政府因YouTube平台上泛滥的虚假AI医生视频向Google开出罚单，引发外界对内容监管的强烈关注。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-06T05:20+08:00",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "score": 1.409
-    },
-    {
-      "id": "4067f4c792",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "summary": "作者给Claude提供了一架价值100美元的无人机和一些操作指令，测试其控制能力。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-06T07:13+08:00",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "score": 1.315
-    },
-    {
-      "id": "7a276583ac",
-      "title": "YouTube Cuts Fully AI Songs from Payouts",
-      "summary": "YouTube宣布将完全由AI生成的歌曲排除在音乐订阅收益分成之外，以确保资金流向人类艺术家，并推出声音模仿检测工具。",
-      "sources": [
-        "TechCrunch",
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-05T22:01+08:00",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "score": 1.116
-    },
-    {
-      "id": "a4b9dcbbca",
-      "title": "Brooklyn art space faces backlash over Palantir party",
-      "summary": "布鲁克林非营利艺术场馆Pioneer Works因举办Palantir假日派对遭到强烈抵制并被迫道歉。多名艺术家发声抗议，导致该场馆取消了文学艺术节。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-06T06:46+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "score": 1.025
-    },
-    {
-      "id": "63e3c2675f",
-      "title": "Anthropic and OpenAI vow to speed up encryption shift",
-      "summary": "Anthropic和OpenAI承诺在2027年上半年结束前加速系统向后量子密码学标准迁移。这是为了应对当前互联网安全标准中新发现的漏洞。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-06T01:38+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
-      "score": 0.925
-    },
-    {
-      "id": "aad572cd9d",
-      "title": "FBI Warns AI Automates Cyberattacks",
-      "summary": "联邦调查局警告称，黑客正日益利用人工智能自动化针对美国政府和私营企业的网络攻击，大幅提升了探测系统和窃取数据的速度。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-06T01:27+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
-      "score": 0.92
-    },
-    {
-      "id": "7d4072fde8",
-      "title": "Why Growing AI Adoption Raises Alarms About Privacy",
-      "summary": "随着人工智能技术的广泛应用，企业收集大量内部员工数据和通信记录的行为，引发了外界对个人隐私泄露的严重担忧。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-06T00:00+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
-      "score": 0.877
-    },
-    {
-      "id": "4e3a8ed43e",
-      "title": "OpenAI and Anthropic address crypto vulnerabilities",
-      "summary": "OpenAI和Anthropic在一份联合声明中讨论了近期引发联邦安全机构警惕的研究。两家公司表示，新发现的密码学漏洞并非直接威胁。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-06T04:22+08:00",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "score": 0.86
+      "score": 0.833
     }
   ]
 }
