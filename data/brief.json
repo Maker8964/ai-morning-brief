@@ -1,139 +1,139 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T08:27:02+08:00",
+  "generatedAt": "2026-12-08T15:19:47+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "52192d6e59",
-      "title": "AI circular financing, mapped: is there an AI bubble?",
-      "summary": "本文分析了AI领域的循环融资现象，并探讨当前是否正在形成AI泡沫，引发行业广泛关注与思考。",
+      "id": "36b582f52c",
+      "title": "Neural Deformable Optimizer for Cloth Simulation",
+      "summary": "Neural Deformable Optimizer推出了一种用于布料模拟的学习型迭代求解器，能显著提升计算机图形学中的动态模拟效率与精度。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-08T08:08+08:00",
-      "url": "https://ai-circular-economy.com/",
-      "score": 1.384
+      "publishedAt": "2026-12-08T10:03+08:00",
+      "url": "https://zhoujingyu.com/nedo/",
+      "score": 1.34
     },
     {
-      "id": "7abc77e817",
-      "title": "AI and Quantum Computing Threaten Global Encryption",
-      "summary": "AI模型和量子计算的发展极大地加速了安全威胁，促使各方争分夺秒地巩固加密技术以保护机密数据。",
+      "id": "282a0346aa",
+      "title": "Anthropic Partnership Boosts Tecan Stock",
+      "summary": "实验室设备制造商Tecan因与Anthropic达成合作而股价大涨，凸显了AI在药物研发领域的巨大资本吸引力。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-08T08:08+08:00",
-      "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
-      "score": 1.284
+      "publishedAt": "2026-12-08T14:30+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
+      "score": 1.257
     },
     {
-      "id": "c7feeec3a0",
-      "title": "Nvidia China Assurances for Mellanox Deal",
-      "summary": "Nvidia总法律顾问透露，公司在2020年通过承诺不将以色列Mellanox的资源转移到美国，赢得了中国对其收购的监管批准。",
+      "id": "73ed329b3f",
+      "title": "Frostbyte: A Lightweight Linear Alternative",
+      "summary": "开发者推出Frostbyte，为Claude Code用户提供了一个轻量级的Linear替代方案，以优化项目管理。",
       "sources": [
-        "Bloomberg"
+        "HN"
       ],
-      "publishedAt": "2026-12-08T07:44+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
-      "score": 1.264
-    },
-    {
-      "id": "f067880f31",
-      "title": "Nvidia's Teter Surprised by CEO Huang's Non-Answers",
-      "summary": "英伟达总法律顾问Teter在一场闭门简报会的文字记录中，谈到了他对CEO黄仁勋回归公司的看法与意外感受。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-08T07:28+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-teter-surprised-by-huang-s-non-answers-video",
-      "score": 1.25
+      "publishedAt": "2026-12-08T07:38+08:00",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "score": 1.106
     },
     {
       "id": "d4327896f5",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "summary": "有HN用户发帖提问：随着人工智能技术的发展，人类掌握的所谓AI使用“技能”是否已经变得不再重要？",
+      "title": "Debating the Relevance of AI Skill",
+      "summary": "HN社区正探讨AI时代的所谓“技能”是否正在变得无关紧要，引发了关于人类专业价值重估的广泛思考。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-07T23:39+08:00",
       "url": "https://news.ycombinator.com/item?id=50796504",
-      "score": 1.235
+      "score": 1.062
+    },
+    {
+      "id": "7abc77e817",
+      "title": "AI and Quantum Computing Threaten Encryption",
+      "summary": "AI与量子技术的结合加速了加密安全威胁，迫使全球金融机构和情报部门紧急升级数据保护机制。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-08T08:08+08:00",
+      "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
+      "score": 0.991
+    },
+    {
+      "id": "c7feeec3a0",
+      "title": "Nvidia China Deal Details for Mellanox",
+      "summary": "Nvidia总法律顾问透露，2020年为收购以色列公司Mellanox，曾承诺不将该公司的资源转移至美国。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-08T07:44+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
+      "score": 0.977
     },
     {
       "id": "2343c14ddc",
-      "title": "Instinct and DoorDash Team Up for Agent-Led Deliveries",
-      "summary": "Instinct与DoorDash达成合作，利用AI代理实现点外卖等自动化外卖配送服务，将配送自动化推向新高度。",
+      "title": "Instinct and DoorDash Partner for AI Deliveries",
+      "summary": "Instinct与DoorDash合作推出AI代理配送服务，通过自动化订餐流程将外卖配送带入全新阶段。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-08T07:21+08:00",
       "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "score": 1.053
+      "score": 0.816
     },
     {
       "id": "efa09eb4f9",
-      "title": "Nvidia Secret Deal Helped Chinese AI Labs Catch Up",
-      "summary": "DeepSeek表示其在2024年训练前沿大模型时，使用了受Nvidia与中国政府秘密协议管辖的技术。",
+      "title": "Nvidia Secret Deal Helped Chinese AI Labs",
+      "summary": "DeepSeek证实其在2024年训练前沿大模型时，利用了Nvidia与中国政府此前达成的保密协议所涉及的技术。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-08T05:23+08:00",
       "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "score": 0.975
+      "score": 0.764
     },
     {
       "id": "9719505c3d",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "summary": "人工智能在密码学领域的惊悚事件，暴露出科技界与安全界之间长期存在的沟通难题，这一问题短期内难以消除。",
+      "title": "AI Cryptography Scare Exposes Comm Issue",
+      "summary": "AI引发的密码学恐慌暴露了深层的沟通与技术难题，这对确保长期的数据安全和隐私至关重要。",
       "sources": [
         "MIT Tech Review"
       ],
       "publishedAt": "2026-12-08T02:28+08:00",
       "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "score": 0.955
+      "score": 0.76
     },
     {
       "id": "342b02683d",
-      "title": "Nvidia, Microsoft, and OpenAI Team Up for AI Agents",
-      "summary": "OpenAI、Nvidia和Microsoft等公司共同支持一项新倡议，通过互操作上下文标准连接不同平台的AI代理，实现技能共享。",
+      "title": "OpenAI, Nvidia and Microsoft Back Agent Standards",
+      "summary": "OpenAI、Nvidia和Microsoft等巨头共同支持新的互操作性标准，以实现跨平台的AI代理技能和指令共享。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-08T02:26+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "score": 0.953
+      "score": 0.759
     },
     {
       "id": "84c676fec8",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "快来加入Google与Kaggle联合推出的全新AI评估密集课程，提升您的专业技能与人工智能应用水平。",
+      "title": "Google and Kaggle Launch AI Evaluation Intensive",
+      "summary": "Google与Kaggle联合推出全新的AI评估强化项目，旨在帮助开发者深入掌握前沿AI模型的评估方法。",
       "sources": [
         "Google"
       ],
       "publishedAt": "2026-12-08T02:00+08:00",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "score": 0.939
+      "score": 0.749
     },
     {
       "id": "8e8c2c00b5",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "summary": "AI音乐公司Suno宣布成立全新音乐厂牌，旨在重新定义人工智能生成的音乐作品，探索行业发展的新标准与可能性。",
+      "title": "Suno Launches New Music Label",
+      "summary": "Suno通过成立全新音乐厂牌重新定义AI生成音乐，此举旨在探索AI在商业音乐创作中的合规与应用模式。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-08T04:00+08:00",
       "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "score": 0.925
-    },
-    {
-      "id": "82cdf9a3f7",
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "summary": "伊朗发布照片和视频，宣称在霍尔木兹海峡附近捕获了一艘美军萨罗尼克海盗船无人艇。美方此前曾用其营救F-16飞行员。",
-      "sources": [
-        "Ars Technica"
-      ],
-      "publishedAt": "2026-12-08T03:02+08:00",
-      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "score": 0.893
+      "score": 0.73
     }
   ]
 }
