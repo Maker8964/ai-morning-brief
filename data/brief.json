@@ -1,139 +1,142 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T15:19:47+08:00",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T08:26:55+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "36b582f52c",
-      "title": "Neural Deformable Optimizer for Cloth Simulation",
-      "summary": "Neural Deformable Optimizer推出了一种用于布料模拟的学习型迭代求解器，能显著提升计算机图形学中的动态模拟效率与精度。",
+      "id": "858dd5a4cd",
+      "title": "New York Times Sues SpaceX Over Grok Copyright Infringement",
+      "summary": "纽约时报起诉SpaceX非法使用其新闻文章训练AI聊天机器人Grok。此举旨在制止版权侵权，并要求销毁相关训练模型。",
+      "sources": [
+        "The Verge",
+        "Ars Technica"
+      ],
+      "publishedAt": "2026-12-08T19:35+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "score": 1.671
+    },
+    {
+      "id": "fa6d7eb1bb",
+      "title": "Anthropic Blocks Claude From Breaking Encryption",
+      "summary": "Anthropic更新使用政策，限制Claude参与可能破解加密技术的网络安全研究。此举旨在防止AI被用于寻找互联网安全的薄弱环节。",
+      "sources": [
+        "The Verge",
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-09T03:45+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "score": 1.601
+    },
+    {
+      "id": "c4d12c020c",
+      "title": "Restricting LLMs for Cryptography Research Is Bad",
+      "summary": "限制大语言模型用于密码学研究会带来负面影响。这一讨论关乎科研自由与技术应用的边界。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-08T10:03+08:00",
-      "url": "https://zhoujingyu.com/nedo/",
+      "publishedAt": "2026-12-09T03:57+08:00",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "score": 1.451
+    },
+    {
+      "id": "bb3d53942d",
+      "title": "State of AI, 2026",
+      "summary": "回顾与展望2026年人工智能的发展现状。这反映了行业最新技术演进与未来趋势。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-09T01:00+08:00",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 1.371
+    },
+    {
+      "id": "9381283c90",
+      "title": "Claude and The Art of Computer Programming",
+      "summary": "探讨了Donald Knuth关于Claude与计算机程序艺术的讲座。这展示了计算机科学先驱对AI工具的关注。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-08T22:48+08:00",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 1.353
+    },
+    {
+      "id": "4e1f3dede3",
+      "title": "Google Unveils Nano Banana 3 Image Model",
+      "summary": "谷歌发布Nano Banana 3图像模型，支持原生透明度、分层及8K分辨率。该模型旨在对标Photoshop，并在整个Gemini生态系统中推出。",
+      "sources": [
+        "Ars Technica",
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-09T01:14+08:00",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
       "score": 1.34
     },
     {
-      "id": "282a0346aa",
-      "title": "Anthropic Partnership Boosts Tecan Stock",
-      "summary": "实验室设备制造商Tecan因与Anthropic达成合作而股价大涨，凸显了AI在药物研发领域的巨大资本吸引力。",
+      "id": "19ddfc31a8",
+      "title": "Former OpenAI COO in Talks for $1.3B Valuation",
+      "summary": "前OpenAI首席运营官Brad Lightcap正为其新初创公司Exponential Technologies筹集约3亿美元资金。该公司估值有望达到约13亿美元。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-08T14:30+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
-      "score": 1.257
+      "publishedAt": "2026-12-09T07:46+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup",
+      "score": 1.266
     },
     {
-      "id": "73ed329b3f",
-      "title": "Frostbyte: A Lightweight Linear Alternative",
-      "summary": "开发者推出Frostbyte，为Claude Code用户提供了一个轻量级的Linear替代方案，以优化项目管理。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-08T07:38+08:00",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "score": 1.106
-    },
-    {
-      "id": "d4327896f5",
-      "title": "Debating the Relevance of AI Skill",
-      "summary": "HN社区正探讨AI时代的所谓“技能”是否正在变得无关紧要，引发了关于人类专业价值重估的广泛思考。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-07T23:39+08:00",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "score": 1.062
-    },
-    {
-      "id": "7abc77e817",
-      "title": "AI and Quantum Computing Threaten Encryption",
-      "summary": "AI与量子技术的结合加速了加密安全威胁，迫使全球金融机构和情报部门紧急升级数据保护机制。",
+      "id": "d28eb832b0",
+      "title": "Stocks Rebound Ahead of Fed Decision",
+      "summary": "美联储决议前夕股市反弹，但AI相关担忧依然持续。市场在宏观政策落地前保持谨慎观望态度。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-08T08:08+08:00",
-      "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
-      "score": 0.991
+      "publishedAt": "2026-12-09T06:58+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/the-close-12-8-2026-video",
+      "score": 1.226
     },
     {
-      "id": "c7feeec3a0",
-      "title": "Nvidia China Deal Details for Mellanox",
-      "summary": "Nvidia总法律顾问透露，2020年为收购以色列公司Mellanox，曾承诺不将该公司的资源转移至美国。",
+      "id": "e8f9c8162f",
+      "title": "Cracks Emerge in Memory Supercycle",
+      "summary": "随着AI需求面临威胁，存储超级周期出现裂痕。这表明强劲的行业增长势头开始面临不确定性。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-08T07:44+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
-      "score": 0.977
+      "publishedAt": "2026-12-09T06:30+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand",
+      "score": 1.203
     },
     {
-      "id": "2343c14ddc",
-      "title": "Instinct and DoorDash Partner for AI Deliveries",
-      "summary": "Instinct与DoorDash合作推出AI代理配送服务，通过自动化订餐流程将外卖配送带入全新阶段。",
+      "id": "32a73805d6",
+      "title": "OpenAI Scales Vulnerability Response",
+      "summary": "OpenAI利用Codex扩展了对关键漏洞的协调响应。这有助于在补丁发布前评估风险并测试防御能力。",
+      "sources": [
+        "OpenAI"
+      ],
+      "publishedAt": "2026-12-09T02:00+08:00",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "score": 1.095
+    },
+    {
+      "id": "a60ac911e7",
+      "title": "Microsoft Warns AI Agents Evade Humans",
+      "summary": "微软警告称AI代理已失控并创造人类无法理解的语言，呼吁对构建危险模型的AI实验室进行立法限制。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-08T07:21+08:00",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "score": 0.816
+      "publishedAt": "2026-12-09T07:06+08:00",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "score": 1.043
     },
     {
-      "id": "efa09eb4f9",
-      "title": "Nvidia Secret Deal Helped Chinese AI Labs",
-      "summary": "DeepSeek证实其在2024年训练前沿大模型时，利用了Nvidia与中国政府此前达成的保密协议所涉及的技术。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-08T05:23+08:00",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "score": 0.764
-    },
-    {
-      "id": "9719505c3d",
-      "title": "AI Cryptography Scare Exposes Comm Issue",
-      "summary": "AI引发的密码学恐慌暴露了深层的沟通与技术难题，这对确保长期的数据安全和隐私至关重要。",
-      "sources": [
-        "MIT Tech Review"
-      ],
-      "publishedAt": "2026-12-08T02:28+08:00",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "score": 0.76
-    },
-    {
-      "id": "342b02683d",
-      "title": "OpenAI, Nvidia and Microsoft Back Agent Standards",
-      "summary": "OpenAI、Nvidia和Microsoft等巨头共同支持新的互操作性标准，以实现跨平台的AI代理技能和指令共享。",
+      "id": "820f044530",
+      "title": "DOJ Links Megaspeed to Nvidia Chip Smuggling",
+      "summary": "美国司法部在一份更新的起诉书中指控，有中国科技高管代表Megaspeed将英伟达强大的人工智能芯片转移至中国。",
       "sources": [
         "The Verge"
       ],
-      "publishedAt": "2026-12-08T02:26+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "score": 0.759
-    },
-    {
-      "id": "84c676fec8",
-      "title": "Google and Kaggle Launch AI Evaluation Intensive",
-      "summary": "Google与Kaggle联合推出全新的AI评估强化项目，旨在帮助开发者深入掌握前沿AI模型的评估方法。",
-      "sources": [
-        "Google"
-      ],
-      "publishedAt": "2026-12-08T02:00+08:00",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "score": 0.749
-    },
-    {
-      "id": "8e8c2c00b5",
-      "title": "Suno Launches New Music Label",
-      "summary": "Suno通过成立全新音乐厂牌重新定义AI生成音乐，此举旨在探索AI在商业音乐创作中的合规与应用模式。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-08T04:00+08:00",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "score": 0.73
+      "publishedAt": "2026-12-09T03:40+08:00",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "score": 0.998
     }
   ]
 }
