@@ -1,142 +1,140 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T08:27:03+08:00",
+  "generatedAt": "2026-12-10T18:02:25+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "14fd495f21",
-      "title": "Google AI Ultra Plan for Coding Agents",
-      "summary": "Google推出了AI Ultra计划，允许用户在多个参与的编码代理中直接使用Gemini 4模型，提升开发效率。",
+      "id": "1eeca6e062",
+      "title": "New Bill Proposes Federal Oversight of Frontier AI",
+      "summary": "一项旨在对前沿AI实施联邦监管的新法案草案已被提出，这标志着政府对先进人工智能技术的管控正在加码。",
       "sources": [
-        "Google",
         "HN"
       ],
-      "publishedAt": "2026-12-10T06:30+08:00",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "score": 2.726
-    },
-    {
-      "id": "e76431827b",
-      "title": "OpenAI Publishes AI Resource Usage Study",
-      "summary": "OpenAI发布了一项新研究，估算了解答ChatGPT和Codex查询所需的能源、水资源消耗及碳排放量，有助于评估环境影响。",
-      "sources": [
-        "OpenAI",
-        "HN"
-      ],
-      "publishedAt": "2026-12-09T17:00+08:00",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "score": 2.256
+      "publishedAt": "2026-12-10T12:24+08:00",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "score": 1.483
     },
     {
       "id": "eed9115bfa",
-      "title": "Google Rolls Out Gemini Business Agent",
-      "summary": "Google在全球范围内推出面向工作的Gemini代理，并引入了支持第三方模型的Minis功能，帮助企业提升协作效率。",
+      "title": "Google Launches Gemini Agent and Minis for Work",
+      "summary": "Google在全球推出支持多款竞品模型的Gemini工作智能体，并发布了可作为团队AI助手的新功能Minis。",
       "sources": [
         "The Verge",
         "TechCrunch"
       ],
       "publishedAt": "2026-12-09T22:30+08:00",
       "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "score": 1.832
+      "score": 1.39
     },
     {
-      "id": "ea44eb69e4",
-      "title": "Kimi K3.1 Pro Performance Benchmark",
-      "summary": "Kimi K3.1 Pro在最新的网络靶场测试中表现出与Claude Mythos 5相媲美的性能，引发行业关注。",
+      "id": "3d77212dea",
+      "title": "7IM Says AI Adoption Boosts Stock Market Outlook",
+      "summary": "投资机构7IM指出，随着人工智能的普及扩大，宏观经济保持稳健，股市在科技股回调后仍具有上涨空间。",
       "sources": [
-        "HN"
+        "Bloomberg"
       ],
-      "publishedAt": "2026-12-10T02:24+08:00",
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "score": 1.442
+      "publishedAt": "2026-12-10T17:35+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-10/-more-to-play-for-in-stocks-as-ai-adoption-spreads-7im-video",
+      "score": 1.276
     },
     {
-      "id": "f7fd13af6e",
-      "title": "Nvidia Files 10Q Financial Report",
-      "summary": "Nvidia发布了最新的10Q财务报告文件，披露了公司的财务状况和最新业务进展。",
+      "id": "1ff6f9bb2b",
+      "title": "DeepSeek Plans IPO at $250 Billion Valuation",
+      "summary": "据路透社报道，中国AI初创公司DeepSeek正计划进行首次公开募股，估值有望达到2500亿美元。",
       "sources": [
-        "HN"
+        "Bloomberg"
       ],
-      "publishedAt": "2026-12-10T06:07+08:00",
-      "url": "https://www.sec.gov/edgar/browse/?CIK=1045810",
-      "score": 1.428
+      "publishedAt": "2026-12-10T17:23+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
+      "score": 1.266
+    },
+    {
+      "id": "0b6e6efeea",
+      "title": "Nvidia China Black Market Chip Prices Jump 30%",
+      "summary": "受美国最新出口限制政策影响，Nvidia先进AI芯片在中国的黑市价格飙升了30%，引发贸易商策略调整。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-10T17:12+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs",
+      "score": 1.257
     },
     {
       "id": "ca703b2957",
-      "title": "Theta Foundation Model Directly Trained on Weights",
-      "summary": "Theta是一种直接在神经网络权重上进行训练的基础模型，为模型训练方法提供了新的技术探索方向。",
+      "title": "Theta Foundation Model Trained on Weights Directly",
+      "summary": "Theta是一种直接在神经网络权重上进行训练的新型基础模型，为模型训练方法带来了创新突破。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-09T22:59+08:00",
       "url": "https://weightspacelabs.ai/theta/",
-      "score": 1.333
+      "score": 1.021
     },
     {
-      "id": "83932ed949",
-      "title": "Nscale Pauses Anthropic Data Center",
-      "summary": "Nscale已暂停西弗吉尼亚州一个关键数据中心项目的建设，该项目原本旨在支持Anthropic的业务需求。",
+      "id": "47fafe520a",
+      "title": "Anthropic Study Shows AI Pretraining Risks",
+      "summary": "Anthropic研究发现，有问题的AI行为在预训练阶段就会出现，且标准后训练很难彻底消除这些隐藏模式。",
       "sources": [
-        "Bloomberg"
+        "The Decoder"
       ],
-      "publishedAt": "2026-12-10T07:29+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
-      "score": 1.251
+      "publishedAt": "2026-12-10T17:27+08:00",
+      "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+      "score": 0.977
     },
     {
-      "id": "57c1f13d93",
-      "title": "Chip Pioneer Discusses AI Chip Costs",
-      "summary": "芯片专家Tsu-Jae King Liu探讨了AI支出与回报的关系，指出随着成本上升，企业正通过软硬件协同优化来应对。",
+      "id": "2a964702e7",
+      "title": "QVAC TranscribePsy2 Enhances Speech Recognition",
+      "summary": "QVAC TranscribePsy2发布，带来了更精准的多语言语音识别能力，全面覆盖从手机到GPU的应用场景。",
       "sources": [
-        "Bloomberg"
+        "Hugging Face"
       ],
-      "publishedAt": "2026-12-10T07:01+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-09/chip-pioneer-tsu-jae-king-liu-on-current-ai-landscape-video",
-      "score": 1.228
+      "publishedAt": "2026-12-10T17:18+08:00",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "score": 0.971
     },
     {
-      "id": "fdbd6f2022",
-      "title": "Libby Leffler Discusses AI Capex Outlook",
-      "summary": "Libby Leffler指出美联储加息推高了AI投资成本，并认为AI市场正分化为创收应用企业与基础设施供应商。",
+      "id": "cf2104577f",
+      "title": "Meta Unveils Universal Brain Model for Research",
+      "summary": "Meta推出结合五种记录方法的通用大脑模型，通过海量数据打破了脑科学研究中的设备孤岛。",
       "sources": [
-        "Bloomberg"
+        "The Decoder"
       ],
-      "publishedAt": "2026-12-10T06:47+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-09/libby-leffler-on-tech-earnings-ai-capex-outlook-video",
-      "score": 1.217
+      "publishedAt": "2026-12-10T16:32+08:00",
+      "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+      "score": 0.942
+    },
+    {
+      "id": "d72d9cd749",
+      "title": "Black Forest Labs Enlists Robots for Manufacturing",
+      "summary": "曾以图像生成模型闻名的Black Forest Labs正利用其AI技术驱动机器人，力图助力欧洲重振工业。",
+      "sources": [
+        "Wired"
+      ],
+      "publishedAt": "2026-12-10T16:00+08:00",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "score": 0.922
+    },
+    {
+      "id": "0ecba7bc17",
+      "title": "Nothing Aims to Accelerate AI Wearable Plans",
+      "summary": "Nothing创始人Carl Pei表示，公司计划加速发展，力争在AI可穿戴设备领域成为更有力的竞争者。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-10T10:00+08:00",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "score": 0.814
     },
     {
       "id": "c5b3763960",
-      "title": "OpenAI Introduces ChatGPT Violence Interventions",
-      "summary": "OpenAI为ChatGPT引入了全新干预措施，针对显示潜在暴力风险的对话提供自动警告、终止对话及暂停账户等保护机制。",
+      "title": "OpenAI Introduces New ChatGPT Safety Safeguards",
+      "summary": "OpenAI为ChatGPT引入了针对暴力风险对话的新干预措施，通过警告和暂停账号等手段降低潜在危害。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-10T07:19+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "score": 1.147
-    },
-    {
-      "id": "550e879ddd",
-      "title": "OpenAI and Moonshot Partner on Safety",
-      "summary": "OpenAI与Moonshot合作强化ChatGPT安全防护，通过站内警告与暂停账户等措施共同预防暴力相关伤害。",
-      "sources": [
-        "OpenAI"
-      ],
-      "publishedAt": "2026-12-10T02:00+08:00",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "score": 1.095
-    },
-    {
-      "id": "cb517d005a",
-      "title": "Mazda and OpenAI Reimagine Automotive Design",
-      "summary": "马自达与OpenAI合作探索将AI代理应用于汽车设计，通过仿真测试碰撞组件和改善空气动力学以推进研发。",
-      "sources": [
-        "OpenAI"
-      ],
-      "publishedAt": "2026-12-10T00:00+08:00",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "score": 1.021
+      "score": 0.812
     }
   ]
 }
