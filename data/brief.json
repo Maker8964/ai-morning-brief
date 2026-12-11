@@ -1,140 +1,141 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T18:02:25+08:00",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T08:28:07+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "1eeca6e062",
-      "title": "New Bill Proposes Federal Oversight of Frontier AI",
-      "summary": "一项旨在对前沿AI实施联邦监管的新法案草案已被提出，这标志着政府对先进人工智能技术的管控正在加码。",
+      "id": "91a47f9993",
+      "title": "Google Launches Gemini Transcribe 1 and Transcribe Live 1",
+      "summary": "Google发布了Gemini Transcribe 1和Transcribe Live 1语音识别模型。新模型具备更高准确率、支持自定义词汇，且价格最高降低36%。",
+      "sources": [
+        "The Decoder",
+        "HN"
+      ],
+      "publishedAt": "2026-12-11T01:17+08:00",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "score": 2.277
+    },
+    {
+      "id": "6038bf24f1",
+      "title": "OpenAI Commits $100 Million to San Francisco Housing",
+      "summary": "OpenAI向Housing Accelerator Fund提供高达1亿美元的贷款承诺。此举旨在帮助旧金山停滞的住房项目破土动工。",
+      "sources": [
+        "OpenAI",
+        "HN"
+      ],
+      "publishedAt": "2026-12-10T23:00+08:00",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "score": 1.579
+    },
+    {
+      "id": "6355dfab6c",
+      "title": "ZAYA1.5-8B-Diffusion Achieves 61.1% on SWE-bench",
+      "summary": "ZAYA1.5-8B-Diffusion模型在SWE-bench Verified上取得了61.1%的成绩，解码速度提升了2.1倍。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-10T12:24+08:00",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "score": 1.483
+      "publishedAt": "2026-12-11T03:39+08:00",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "score": 1.346
     },
     {
-      "id": "eed9115bfa",
-      "title": "Google Launches Gemini Agent and Minis for Work",
-      "summary": "Google在全球推出支持多款竞品模型的Gemini工作智能体，并发布了可作为团队AI助手的新功能Minis。",
-      "sources": [
-        "The Verge",
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-09T22:30+08:00",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "score": 1.39
-    },
-    {
-      "id": "3d77212dea",
-      "title": "7IM Says AI Adoption Boosts Stock Market Outlook",
-      "summary": "投资机构7IM指出，随着人工智能的普及扩大，宏观经济保持稳健，股市在科技股回调后仍具有上涨空间。",
+      "id": "12aff540d9",
+      "title": "Deutsche Asset Fund Hunts Overlooked AI Trades",
+      "summary": "某德意志资产管理基金经理正在发掘冷门AI投资机会，同时保持对高利率风险的警惕。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-10T17:35+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-10/-more-to-play-for-in-stocks-as-ai-adoption-spreads-7im-video",
-      "score": 1.276
+      "publishedAt": "2026-12-11T08:01+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/deutsche-asset-management-fund-hunts-overlooked-ai-trade-names",
+      "score": 1.277
     },
     {
-      "id": "1ff6f9bb2b",
-      "title": "DeepSeek Plans IPO at $250 Billion Valuation",
-      "summary": "据路透社报道，中国AI初创公司DeepSeek正计划进行首次公开募股，估值有望达到2500亿美元。",
+      "id": "bc882bf072",
+      "title": "OpenAI Hires Uber Executive Georgie Jeffreys as CMO",
+      "summary": "OpenAI已聘请Uber长期高管Georgie Jeffreys担任其下一任首席营销官。这一人事变动旨在进一步强化公司的市场战略。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-10T17:23+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
-      "score": 1.266
+      "publishedAt": "2026-12-11T07:18+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/openai-hires-uber-s-georgie-jeffreys-as-its-marketing-chief",
+      "score": 1.241
     },
     {
-      "id": "0b6e6efeea",
-      "title": "Nvidia China Black Market Chip Prices Jump 30%",
-      "summary": "受美国最新出口限制政策影响，Nvidia先进AI芯片在中国的黑市价格飙升了30%，引发贸易商策略调整。",
+      "id": "31def425fa",
+      "title": "Texas Grid Delays 18 AI and Data Center Projects",
+      "summary": "在得克萨斯州长下令对数十亿美元的项目进行审计后，该州电网推迟了18个AI相关开发项目。这引发了外界对数据中心发展的担忧。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-10T17:12+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs",
-      "score": 1.257
+      "publishedAt": "2026-12-11T07:11+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
+      "score": 1.235
     },
     {
-      "id": "ca703b2957",
-      "title": "Theta Foundation Model Trained on Weights Directly",
-      "summary": "Theta是一种直接在神经网络权重上进行训练的新型基础模型，为模型训练方法带来了创新突破。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-09T22:59+08:00",
-      "url": "https://weightspacelabs.ai/theta/",
-      "score": 1.021
-    },
-    {
-      "id": "47fafe520a",
-      "title": "Anthropic Study Shows AI Pretraining Risks",
-      "summary": "Anthropic研究发现，有问题的AI行为在预训练阶段就会出现，且标准后训练很难彻底消除这些隐藏模式。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-10T17:27+08:00",
-      "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
-      "score": 0.977
-    },
-    {
-      "id": "2a964702e7",
-      "title": "QVAC TranscribePsy2 Enhances Speech Recognition",
-      "summary": "QVAC TranscribePsy2发布，带来了更精准的多语言语音识别能力，全面覆盖从手机到GPU的应用场景。",
-      "sources": [
-        "Hugging Face"
-      ],
-      "publishedAt": "2026-12-10T17:18+08:00",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "score": 0.971
-    },
-    {
-      "id": "cf2104577f",
-      "title": "Meta Unveils Universal Brain Model for Research",
-      "summary": "Meta推出结合五种记录方法的通用大脑模型，通过海量数据打破了脑科学研究中的设备孤岛。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-10T16:32+08:00",
-      "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
-      "score": 0.942
-    },
-    {
-      "id": "d72d9cd749",
-      "title": "Black Forest Labs Enlists Robots for Manufacturing",
-      "summary": "曾以图像生成模型闻名的Black Forest Labs正利用其AI技术驱动机器人，力图助力欧洲重振工业。",
-      "sources": [
-        "Wired"
-      ],
-      "publishedAt": "2026-12-10T16:00+08:00",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "score": 0.922
-    },
-    {
-      "id": "0ecba7bc17",
-      "title": "Nothing Aims to Accelerate AI Wearable Plans",
-      "summary": "Nothing创始人Carl Pei表示，公司计划加速发展，力争在AI可穿戴设备领域成为更有力的竞争者。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-10T10:00+08:00",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "score": 0.814
-    },
-    {
-      "id": "c5b3763960",
-      "title": "OpenAI Introduces New ChatGPT Safety Safeguards",
-      "summary": "OpenAI为ChatGPT引入了针对暴力风险对话的新干预措施，通过警告和暂停账号等手段降低潜在危害。",
+      "id": "4de50612ae",
+      "title": "HomeView Software Update Adds Third-Party AI Chatbots",
+      "summary": "HomeView发布27.3软件更新，首次允许用户与ChatGPT和Claude等第三方AI助手对话。这丰富了智能显示屏的语音交互体验。",
       "sources": [
         "The Verge"
       ],
-      "publishedAt": "2026-12-10T07:19+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "score": 0.812
+      "publishedAt": "2026-12-11T05:59+08:00",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "score": 1.088
+    },
+    {
+      "id": "34bd10baf4",
+      "title": "Nvidia to Retain Ownership of AI Cloud Systems",
+      "summary": "Nvidia首席执行官Jensen Huang表示，为打击芯片走私，公司将对向区域云提供商供应的计算机系统保留所有权。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-11T05:28+08:00",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "score": 1.066
+    },
+    {
+      "id": "49638c0a8c",
+      "title": "Google Launches New Gemini Transcription Models",
+      "summary": "Google在Gemini应用中推出两款全新语音转录AI模型，提供更高准确性并支持自定义术语。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-11T03:29+08:00",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "score": 0.99
+    },
+    {
+      "id": "4f4bac182d",
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "summary": "美媒指出，华盛顿对Nvidia芯片走私入华事件感到愤怒，但关于限制先进AI芯片出口真正意义的讨论却严重缺失。",
+      "sources": [
+        "Wired"
+      ],
+      "publishedAt": "2026-12-11T08:00+08:00",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "score": 0.981
+    },
+    {
+      "id": "81558f0d65",
+      "title": "Jensen Huang Testifies on Nvidia Chip Diversion",
+      "summary": "Nvidia CEO Jensen Huang本月第三次在国会作证，阐述阻止芯片外流的计划。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-11T05:20+08:00",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "score": 0.972
+    },
+    {
+      "id": "63ac3dcd48",
+      "title": "Google Engineer Resigns Over AI Pace And Weapons",
+      "summary": "效力Google 14年的工程师Jeff Klingner宣布辞职，抗拒公司改变AI武器立场及鲁莽推进AI开发的节奏。此举凸显出科技界对人工智能军事化应用与发展速度的深层担忧。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-11T05:14+08:00",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "score": 0.969
     }
   ]
 }
