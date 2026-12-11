@@ -1,141 +1,140 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T08:28:07+08:00",
+  "generatedAt": "2026-12-11T19:13:32+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
       "id": "91a47f9993",
-      "title": "Google Launches Gemini Transcribe 1 and Transcribe Live 1",
-      "summary": "Google发布了Gemini Transcribe 1和Transcribe Live 1语音识别模型。新模型具备更高准确率、支持自定义词汇，且价格最高降低36%。",
+      "title": "Google Releases Gemini Transcribe 1",
+      "summary": "Google发布了Gemini Transcribe 1与Live 1语音识别模型。它们速度更快、错误率更低且价格显著下降。",
       "sources": [
         "The Decoder",
         "HN"
       ],
       "publishedAt": "2026-12-11T01:17+08:00",
       "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-      "score": 2.277
+      "score": 1.673
     },
     {
-      "id": "6038bf24f1",
-      "title": "OpenAI Commits $100 Million to San Francisco Housing",
-      "summary": "OpenAI向Housing Accelerator Fund提供高达1亿美元的贷款承诺。此举旨在帮助旧金山停滞的住房项目破土动工。",
-      "sources": [
-        "OpenAI",
-        "HN"
-      ],
-      "publishedAt": "2026-12-10T23:00+08:00",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "score": 1.579
-    },
-    {
-      "id": "6355dfab6c",
-      "title": "ZAYA1.5-8B-Diffusion Achieves 61.1% on SWE-bench",
-      "summary": "ZAYA1.5-8B-Diffusion模型在SWE-bench Verified上取得了61.1%的成绩，解码速度提升了2.1倍。",
+      "id": "f41254cd83",
+      "title": "Is Your Son an Open Source AI Hacker",
+      "summary": "探讨了年轻一代参与开源AI黑客活动现象。这反映出开源社区对青少年技术开发者的吸引力日益增强。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-11T03:39+08:00",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "score": 1.346
+      "publishedAt": "2026-12-11T13:00+08:00",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 1.497
     },
     {
-      "id": "12aff540d9",
-      "title": "Deutsche Asset Fund Hunts Overlooked AI Trades",
-      "summary": "某德意志资产管理基金经理正在发掘冷门AI投资机会，同时保持对高利率风险的警惕。",
+      "id": "abb26cd631",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "summary": "介绍了如何利用人工智能技术来制作真正的像素艺术游戏。该方法有助于开发者更高效地创作复古风格游戏。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-11T14:19+08:00",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "score": 1.424
+    },
+    {
+      "id": "eccf946fc5",
+      "title": "US Govt and Frontier AI Labs Plotting to Kill Off Open-Weight AI Models",
+      "summary": "美国政府与前沿AI实验室被曝正密谋扼杀开源权重AI模型。此举引发了业界对开源人工智能未来的深度担忧。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-11T10:39+08:00",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "score": 1.405
+    },
+    {
+      "id": "5b69828565",
+      "title": "How AI Could Be Supercharging Global Cyberattacks",
+      "summary": "多起科技故障与网络攻击引发担忧，显示AI正在助长全球网络攻击。这凸显出各界正面临前所未有的新型安全危机。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-11T08:01+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/deutsche-asset-management-fund-hunts-overlooked-ai-trade-names",
-      "score": 1.277
+      "publishedAt": "2026-12-11T18:58+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-ai-could-be-supercharging-global-cyberattacks-video",
+      "score": 1.287
     },
     {
-      "id": "bc882bf072",
-      "title": "OpenAI Hires Uber Executive Georgie Jeffreys as CMO",
-      "summary": "OpenAI已聘请Uber长期高管Georgie Jeffreys担任其下一任首席营销官。这一人事变动旨在进一步强化公司的市场战略。",
+      "id": "a35b83a21c",
+      "title": "Stocks Slide Reflects AI Growth Scare",
+      "summary": "股市下跌反映了市场对AI增长速度的恐慌情绪。分析师与投资者正密切关注相关板块的最新动态。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-11T07:18+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/openai-hires-uber-s-georgie-jeffreys-as-its-marketing-chief",
-      "score": 1.241
+      "publishedAt": "2026-12-11T17:10+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/stocks-slide-reflects-ai-growth-scare-3-minutes-mliv-video",
+      "score": 1.199
     },
     {
-      "id": "31def425fa",
-      "title": "Texas Grid Delays 18 AI and Data Center Projects",
-      "summary": "在得克萨斯州长下令对数十亿美元的项目进行审计后，该州电网推迟了18个AI相关开发项目。这引发了外界对数据中心发展的担忧。",
+      "id": "3119076598",
+      "title": "Europe Push to Mass Produce AI Maritime Tech",
+      "summary": "欧洲正推动大规模生产AI赋能的海事技术。此举旨在帮助海军快速部署低成本的无人舰艇以增强防御能力。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-11T07:11+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
-      "score": 1.235
+      "publishedAt": "2026-12-11T16:54+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/europe-s-push-to-mass-produce-ai-enabled-maritime-tech-video",
+      "score": 1.186
+    },
+    {
+      "id": "560b716982",
+      "title": "Chamberlain Backtracks on User Data Terms",
+      "summary": "在引发强烈抗议后，Chamberlain撤回了争议条款。该公司此前曾试图通过新服务条款获取用户数据的永久使用权。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-11T17:07+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "score": 1.104
+    },
+    {
+      "id": "f5ce7f711b",
+      "title": "AI Agent Instinct Rolls Out Its Own App",
+      "summary": "AI代理Instinct在被移出WhatsApp前推出了自己的独立应用。这反映出AI初创公司正在寻找新的分发渠道。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-11T15:41+08:00",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "score": 0.958
+    },
+    {
+      "id": "263e403ca2",
+      "title": "Nvidia Stock Gives Back Its Huang Bump",
+      "summary": "Nvidia股价已完全回吐了此前因CEO黄仁勋引发的涨幅。这表明市场对短期利好消息的反应正在趋于冷静。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-11T08:55+08:00",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "score": 0.755
     },
     {
       "id": "4de50612ae",
-      "title": "HomeView Software Update Adds Third-Party AI Chatbots",
-      "summary": "HomeView发布27.3软件更新，首次允许用户与ChatGPT和Claude等第三方AI助手对话。这丰富了智能显示屏的语音交互体验。",
+      "title": "HomeView Update Adds ChatGPT and Claude",
+      "summary": "HomeView迎来首个重大更新，允许用户与ChatGPT和Claude等AI助手对话。这为智能显示屏带来了更丰富的第三方语音交互体验。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-11T05:59+08:00",
       "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "score": 1.088
+      "score": 0.751
     },
     {
       "id": "34bd10baf4",
-      "title": "Nvidia to Retain Ownership of AI Cloud Systems",
-      "summary": "Nvidia首席执行官Jensen Huang表示，为打击芯片走私，公司将对向区域云提供商供应的计算机系统保留所有权。",
+      "title": "Nvidia Will Retain Ownership of AI Cloud Systems",
+      "summary": "Nvidia CEO黄仁勋表示将保留AI云系统的所有权以打击芯片走私。此举旨在应对美国对区域云服务商芯片合规性的担忧。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-11T05:28+08:00",
       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "score": 1.066
-    },
-    {
-      "id": "49638c0a8c",
-      "title": "Google Launches New Gemini Transcription Models",
-      "summary": "Google在Gemini应用中推出两款全新语音转录AI模型，提供更高准确性并支持自定义术语。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-11T03:29+08:00",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "score": 0.99
-    },
-    {
-      "id": "4f4bac182d",
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "summary": "美媒指出，华盛顿对Nvidia芯片走私入华事件感到愤怒，但关于限制先进AI芯片出口真正意义的讨论却严重缺失。",
-      "sources": [
-        "Wired"
-      ],
-      "publishedAt": "2026-12-11T08:00+08:00",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "score": 0.981
-    },
-    {
-      "id": "81558f0d65",
-      "title": "Jensen Huang Testifies on Nvidia Chip Diversion",
-      "summary": "Nvidia CEO Jensen Huang本月第三次在国会作证，阐述阻止芯片外流的计划。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-11T05:20+08:00",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "score": 0.972
-    },
-    {
-      "id": "63ac3dcd48",
-      "title": "Google Engineer Resigns Over AI Pace And Weapons",
-      "summary": "效力Google 14年的工程师Jeff Klingner宣布辞职，抗拒公司改变AI武器立场及鲁莽推进AI开发的节奏。此举凸显出科技界对人工智能军事化应用与发展速度的深层担忧。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-11T05:14+08:00",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "score": 0.969
+      "score": 0.74
     }
   ]
 }
