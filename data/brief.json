@@ -1,140 +1,140 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T19:13:32+08:00",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T08:27:19+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "91a47f9993",
-      "title": "Google Releases Gemini Transcribe 1",
-      "summary": "Google发布了Gemini Transcribe 1与Live 1语音识别模型。它们速度更快、错误率更低且价格显著下降。",
+      "id": "a0beaac744",
+      "title": "OpenAI Launches GPT-6.3 Astra with Native A/V",
+      "summary": "OpenAI推出了GPT-6.3 Astra，可直接处理音视频并支持全天候持续运行。该模型成本大幅降低，性能接近Anthropic的Claude Fable 5.2。",
       "sources": [
-        "The Decoder",
-        "HN"
-      ],
-      "publishedAt": "2026-12-11T01:17+08:00",
-      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-      "score": 1.673
-    },
-    {
-      "id": "f41254cd83",
-      "title": "Is Your Son an Open Source AI Hacker",
-      "summary": "探讨了年轻一代参与开源AI黑客活动现象。这反映出开源社区对青少年技术开发者的吸引力日益增强。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-11T13:00+08:00",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "score": 1.497
-    },
-    {
-      "id": "abb26cd631",
-      "title": "How to Make Real Pixel Art Games with AI",
-      "summary": "介绍了如何利用人工智能技术来制作真正的像素艺术游戏。该方法有助于开发者更高效地创作复古风格游戏。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-11T14:19+08:00",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "score": 1.424
-    },
-    {
-      "id": "eccf946fc5",
-      "title": "US Govt and Frontier AI Labs Plotting to Kill Off Open-Weight AI Models",
-      "summary": "美国政府与前沿AI实验室被曝正密谋扼杀开源权重AI模型。此举引发了业界对开源人工智能未来的深度担忧。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-11T10:39+08:00",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "score": 1.405
-    },
-    {
-      "id": "5b69828565",
-      "title": "How AI Could Be Supercharging Global Cyberattacks",
-      "summary": "多起科技故障与网络攻击引发担忧，显示AI正在助长全球网络攻击。这凸显出各界正面临前所未有的新型安全危机。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-11T18:58+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-ai-could-be-supercharging-global-cyberattacks-video",
-      "score": 1.287
-    },
-    {
-      "id": "a35b83a21c",
-      "title": "Stocks Slide Reflects AI Growth Scare",
-      "summary": "股市下跌反映了市场对AI增长速度的恐慌情绪。分析师与投资者正密切关注相关板块的最新动态。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-11T17:10+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-11/stocks-slide-reflects-ai-growth-scare-3-minutes-mliv-video",
-      "score": 1.199
-    },
-    {
-      "id": "3119076598",
-      "title": "Europe Push to Mass Produce AI Maritime Tech",
-      "summary": "欧洲正推动大规模生产AI赋能的海事技术。此举旨在帮助海军快速部署低成本的无人舰艇以增强防御能力。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-11T16:54+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-11/europe-s-push-to-mass-produce-ai-enabled-maritime-tech-video",
-      "score": 1.186
-    },
-    {
-      "id": "560b716982",
-      "title": "Chamberlain Backtracks on User Data Terms",
-      "summary": "在引发强烈抗议后，Chamberlain撤回了争议条款。该公司此前曾试图通过新服务条款获取用户数据的永久使用权。",
-      "sources": [
+        "OpenAI",
         "The Verge"
       ],
-      "publishedAt": "2026-12-11T17:07+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "score": 1.104
+      "publishedAt": "2026-12-12T02:57+08:00",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 6.355
     },
     {
-      "id": "f5ce7f711b",
-      "title": "AI Agent Instinct Rolls Out Its Own App",
-      "summary": "AI代理Instinct在被移出WhatsApp前推出了自己的独立应用。这反映出AI初创公司正在寻找新的分发渠道。",
+      "id": "ecd947f27e",
+      "title": "Claude Shuts Down Over DRM Removal Suspicion",
+      "summary": "用户发现Claude因疑似移除Kindle图书DRM而自动关闭。这反映了AI在处理敏感内容时的安全限制问题。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-12T00:36+08:00",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "score": 1.362
+    },
+    {
+      "id": "c1f0658109",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "summary": "Anthropic的Dario Amodei近期通过TRACE法案引发了关于是否试图消灭开源大语言模型的争议与讨论。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-11T20:28+08:00",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "score": 1.355
+    },
+    {
+      "id": "499fef9afb",
+      "title": "OpenAI Misses Enterprise Revenue Target",
+      "summary": "据《华尔街日报》报道，OpenAI第四季度业绩落后于预期，其中企业级产品的销售目标更是大幅未达预期，差距达42%。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-12T07:53+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+      "score": 1.271
+    },
+    {
+      "id": "a272bcfdc7",
+      "title": "AI Stocks Rebound as Oil Prices Retreat",
+      "summary": "随着油价回落，美股AI相关股票在收盘前得到复苏。这展礰了宏观市场波动对科技板块的直接影响。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-12T07:06+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video",
+      "score": 1.232
+    },
+    {
+      "id": "242db1588b",
+      "title": "Former SEC Chair Warns of AI Bubble",
+      "summary": "前美国证监会主席Gary Gensler警告存在AI泡沫。这为评估当前人工晻能市场的金融风险提供了重要视角。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-12T06:11+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video",
+      "score": 1.189
+    },
+    {
+      "id": "1b10d6a7f7",
+      "title": "Why dim software factories are the way forward",
+      "summary": "文章探讨了为什么“昏暗的软件工厂”才是未来软件开发的发展方向，分析了提升制造质量与效率的新模式。",
+      "sources": [
+        "MIT Tech Review"
+      ],
+      "publishedAt": "2026-12-12T02:23+08:00",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "score": 0.952
+    },
+    {
+      "id": "dd771960aa",
+      "title": "Easing Power Grid Congestion with AI",
+      "summary": "新技毂CANOS可帮助电网运营商在毫秒级内缓解电网拥塞。这对提升能源分配效率具有重要意义。",
+      "sources": [
+        "DeepMind"
+      ],
+      "publishedAt": "2026-12-11T22:59+08:00",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "score": 0.917
+    },
+    {
+      "id": "c3fab9120d",
+      "title": "Anthropic Co-Founder Shares AI Boom with Kids",
+      "summary": "Anthropic创始人Tom Brown将让2022至2026年出生的美国儿童分享Anthropic的股份。这让新一代广泛分享到AI动态和红利。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-11T15:41+08:00",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "score": 0.958
+      "publishedAt": "2026-12-12T02:35+08:00",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "score": 0.879
     },
     {
-      "id": "263e403ca2",
-      "title": "Nvidia Stock Gives Back Its Huang Bump",
-      "summary": "Nvidia股价已完全回吐了此前因CEO黄仁勋引发的涨幅。这表明市场对短期利好消息的反应正在趋于冷静。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-11T08:55+08:00",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "score": 0.755
-    },
-    {
-      "id": "4de50612ae",
-      "title": "HomeView Update Adds ChatGPT and Claude",
-      "summary": "HomeView迎来首个重大更新，允许用户与ChatGPT和Claude等AI助手对话。这为智能显示屏带来了更丰富的第三方语音交互体验。",
+      "id": "9cbc67b1f5",
+      "title": "The minimalist phones are starting to figure it out",
+      "summary": "极简主义手机在多年发展中不断收集用户反馈，逐渐摸索并完善了产品的发展方向，力求满足更多核心需求。",
       "sources": [
         "The Verge"
       ],
-      "publishedAt": "2026-12-11T05:59+08:00",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "score": 0.751
+      "publishedAt": "2026-12-11T23:00+08:00",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "score": 0.846
     },
     {
-      "id": "34bd10baf4",
-      "title": "Nvidia Will Retain Ownership of AI Cloud Systems",
-      "summary": "Nvidia CEO黄仁勋表示将保留AI云系统的所有权以打击芯片走私。此举旨在应对美国对区域云服务商芯片合规性的担忧。",
+      "id": "5500ca9b28",
+      "title": "Midjourney Releases Major V9 Update",
+      "summary": "Midjourney发布了V9图像生成模型更新，支持处理更长提示词、生成文字和图表，并加入了复杂任务的Thinking模式与新的4K放大器。",
       "sources": [
-        "The Verge"
+        "The Decoder"
       ],
-      "publishedAt": "2026-12-11T05:28+08:00",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "score": 0.74
+      "publishedAt": "2026-12-12T03:43+08:00",
+      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "score": 0.833
+    },
+    {
+      "id": "891a234f84",
+      "title": "Anthropic Study Predicts 2029 AI Explosion",
+      "summary": "Anthropic的一项新研究显示，若不采取干预措施，AI模型最早可能在2028年底远超人类专家，几乎所有场景都指向2029年的AI大爆发。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-12T03:28+08:00",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "score": 0.825
     }
   ]
 }
