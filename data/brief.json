@@ -1,140 +1,139 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T08:27:11+08:00",
+  "generatedAt": "2026-12-13T17:20:01+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "ee664cb865",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI在11月未能达成大部分营收目标，其业务增长放缓引发市场关注。",
-      "sources": [
-        "TechCrunch",
-        "HN"
-      ],
-      "publishedAt": "2026-12-13T01:27+08:00",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "score": 2.229
-    },
-    {
-      "id": "9bb58167b7",
-      "title": "OpenAI's proof of Extended Riemann Hypothesis",
-      "summary": "OpenAI关于广义黎曼猜想的证明已通过Lean验证检查，展现了AI在数学推理上的进展。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-13T06:48+08:00",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "score": 1.501
-    },
-    {
       "id": "ab4f82abdc",
-      "title": "Australia to Discuss Cyberattacks With AI Leaders",
-      "summary": "澳大利亚总理阿尔巴尼斯将与AI领袖会面，寻求加强网络安全以应对近期网络攻击。",
+      "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
+      "summary": "澳大利亚总理阿尔巴尼斯将与顶尖AI领袖会面，要求他们协助增强网络安全，以应对近期国内企业遭遇的一系列网络攻击。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-13T08:07+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
-      "score": 1.283
-    },
-    {
-      "id": "15f1b804cf",
-      "title": "Video games distract AI cyberattackers",
-      "summary": "安全研究员发现，通过俄罗斯方块等电子游戏可以分散执行网络攻击的AI代理，阻碍其行动。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-13T03:13+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "score": 0.981
+      "score": 0.925
     },
     {
       "id": "f34af1f34e",
-      "title": "OpenAI reveals water and power numbers",
-      "summary": "OpenAI发布报告称单个ChatGPT查询消耗约0.33瓦时能量，该数据引发外界对其环境影响的讨论。",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI近日发布新技术报告，披露了其数据中心的环境影响数据。然而，外界批评其环保指标刻意避开了对当地社区造成的实际资源消耗问题。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-13T01:24+08:00",
       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "score": 0.919
-    },
-    {
-      "id": "77fc56c4ac",
-      "title": "Ex-safety insiders push for AI regulation",
-      "summary": "前OpenAI和Anthropic的安全员工敦促立法者放缓前沿AI开发，以遏制内部竞争带来的风险。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-13T02:00+08:00",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "score": 0.86
+      "score": 0.695
     },
     {
       "id": "6988fbaf75",
-      "title": "Nvidia Business Model Faces Major Overhaul",
-      "summary": "Nvidia计划保留对云服务商芯片的所有权以防违规转运，其商业模式或将面临重大调整。",
+      "title": "Nvidia’s Business Model Faces Major Overhaul",
+      "summary": "英伟达的商业模式面临重大变革，该公司计划保留供应给区域客户的芯片的所有权。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-12T20:53+08:00",
       "url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
-      "score": 0.857
+      "score": 0.669
     },
     {
-      "id": "098fb6f773",
-      "title": "OpenAI details Codex Persistent Mode",
-      "summary": "OpenAI详细介绍了Codex的持久模式，允许GPT-6.3 Astra在无需重复提示的情况下处理多步骤项目。",
+      "id": "77fc56c4ac",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "前OpenAI和Anthropic的安全员工敦促议员通过立法，放慢前沿人工智能的发展速度，并对实验室内部的竞争压力表示担忧。",
       "sources": [
-        "The Decoder"
+        "TechCrunch"
       ],
-      "publishedAt": "2026-12-13T02:41+08:00",
-      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "score": 0.802
+      "publishedAt": "2026-12-13T02:00+08:00",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "score": 0.648
     },
     {
       "id": "5381b93a84",
-      "title": "AI Fan Films Lack Human Charm",
-      "summary": "今年的AI粉丝电影大多只是好莱坞大片的苍白模仿，缺乏低成本前作独有的人类魅力与质感。这一现象引发了外界对AI影视创作现状的关注与反思。",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "summary": "今年的AI粉丝电影大多只是对好莱坞大片的拙劣模仿，完全缺乏低成本前作所特有的真挚人类魅力与粗糙质感。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-12T20:00+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "score": 0.769
+      "score": 0.605
+    },
+    {
+      "id": "098fb6f773",
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "summary": "OpenAI详细介绍了Codex的持久模式，该模式能让GPT-6.3 Astra无需重复提示即可处理多步骤复杂项目。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-13T02:41+08:00",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "score": 0.6
     },
     {
       "id": "8080ec5b87",
-      "title": "UK AI safety watchdog issues first playbook",
-      "summary": "英国AI安全研究所发布首份前沿模型技术指南，规范开发商的系统监测与风险报告流程。",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "summary": "英国人工智能安全研究所发布了首份前沿模型技术指南，明确了开发者在系统监控、研究报告及风险记录方面的规范要求。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-12-13T01:18+08:00",
       "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-      "score": 0.763
+      "score": 0.577
     },
     {
-      "id": "23d460a4f0",
-      "title": "Molmo 3 brings open-source 3D spatial vision",
-      "summary": "艾伦人工智能研究所发布Molmo 3开源视觉模型，具备强大的3D空间理解能力和深度估计优势。",
+      "id": "f8f29f0890",
+      "title": "AI Giants Rely on Same Small Group of Data Suppliers",
+      "summary": "研究发现OpenAI、Google和Anthropic依赖相同的少数数据供应商，若发生故障可能同时影响多家企业，且供应链分为中美阵营。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-12T20:41+08:00",
-      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-      "score": 0.655
+      "publishedAt": "2026-12-12T20:20+08:00",
+      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "score": 0.508
     },
     {
-      "id": "9a6ce7aa8d",
-      "title": "Anthropic to Join Nasdaq 100",
-      "summary": "Anthropic等五家公司将在纳斯达克100指数的年度重组中被纳入。此举标志着该公司在市场地位上的重要提升。",
+      "id": "6abf35e9d2",
+      "title": "WhatsApp Is Launching a Scam Alert Tool",
+      "summary": "WhatsApp推出全新AI诈骗警报工具，利用本地运行的AI检测潜在诈骗，暂时冻结聊天并提供保护选项以确保用户安全。",
       "sources": [
-        "Bloomberg"
+        "Wired"
       ],
-      "publishedAt": "2026-12-12T09:43+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
-      "score": 0.635
+      "publishedAt": "2026-12-12T18:30+08:00",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "score": 0.487
+    },
+    {
+      "id": "894290e0b7",
+      "title": "Google SynthID Detector Checks C2PA Metadata",
+      "summary": "Google的SynthID检测器现在支持C2PA内容凭证，可标记更多AI生成或编辑的内容并提供制作背景，以打击虚假信息。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-12T07:13+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "score": 0.477
+    },
+    {
+      "id": "a0beaac744",
+      "title": "Introducing GPT-6.3 Astra",
+      "summary": "OpenAI发布了全新旗舰模型GPT-6.3 Astra，旨在处理最困难的工作任务，满足更高强度的业务需求。",
+      "sources": [
+        "OpenAI"
+      ],
+      "publishedAt": "2026-12-12T03:00+08:00",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "score": 0.527
+    },
+    {
+      "id": "dd771960aa",
+      "title": "Easing power grid congestion with CANOS",
+      "summary": "DeepMind推出CANOS-PST与CANOS-Switch技术，帮助电网运营商在毫秒内缓解电网拥堵问题。",
+      "sources": [
+        "DeepMind"
+      ],
+      "publishedAt": "2026-12-11T22:59+08:00",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "score": 0.469
     }
   ]
 }
