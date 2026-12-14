@@ -1,139 +1,140 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T17:20:01+08:00",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T08:27:25+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "ab4f82abdc",
-      "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
-      "summary": "澳大利亚总理阿尔巴尼斯将与顶尖AI领袖会面，要求他们协助增强网络安全，以应对近期国内企业遭遇的一系列网络攻击。",
+      "id": "fca28a214c",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "summary": "人工智能每十五天就能产出相当于整个公共互联网体量的文本。这凸显了AI生成内容速度的惊人爆发。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-14T03:06+08:00",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "score": 1.491
+    },
+    {
+      "id": "d9c8a96571",
+      "title": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+      "summary": "微软总裁布拉德·史密斯敦促新一届国会加快人工智能监管步伐，认为法律护栏能让公众确信AI是向善的力量。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-13T08:07+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
-      "score": 0.925
+      "publishedAt": "2026-12-14T02:25+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
+      "score": 1.032
     },
     {
-      "id": "f34af1f34e",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "summary": "OpenAI近日发布新技术报告，披露了其数据中心的环境影响数据。然而，外界批评其环保指标刻意避开了对当地社区造成的实际资源消耗问题。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-13T01:24+08:00",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "score": 0.695
-    },
-    {
-      "id": "6988fbaf75",
-      "title": "Nvidia’s Business Model Faces Major Overhaul",
-      "summary": "英伟达的商业模式面临重大变革，该公司计划保留供应给区域客户的芯片的所有权。",
+      "id": "18fd63b6e9",
+      "title": "Rep Quigley Seeks Nvidia National Security Assessment",
+      "summary": "美国众议员迈克·奎格利呼吁对英伟达芯片据称流向中国一事进行独立调查与情报评估，并质疑相关出口管制政策。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-12T20:53+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
-      "score": 0.669
+      "publishedAt": "2026-12-13T23:44+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
+      "score": 0.94
     },
     {
-      "id": "77fc56c4ac",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "前OpenAI和Anthropic的安全员工敦促议员通过立法，放慢前沿人工智能的发展速度，并对实验室内部的竞争压力表示担忧。",
+      "id": "009ee34a54",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic近期向近50万名Claude用户展开调查，了解AI对其生活的影响以及他们对公司的核心诉求。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-13T02:00+08:00",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "score": 0.648
+      "publishedAt": "2026-12-14T03:33+08:00",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "score": 0.91
     },
     {
-      "id": "5381b93a84",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "今年的AI粉丝电影大多只是对好莱坞大片的拙劣模仿，完全缺乏低成本前作所特有的真挚人类魅力与粗糙质感。",
+      "id": "c3d3554316",
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "summary": "Bild AI作为YC W25孵化项目正在招募创始产品工程师，推进其在相关领域的业务发展。",
       "sources": [
-        "The Verge"
+        "HN"
       ],
-      "publishedAt": "2026-12-12T20:00+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "score": 0.605
+      "publishedAt": "2026-12-14T05:00+08:00",
+      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "score": 0.874
     },
     {
-      "id": "098fb6f773",
-      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-      "summary": "OpenAI详细介绍了Codex的持久模式，该模式能让GPT-6.3 Astra无需重复提示即可处理多步骤复杂项目。",
+      "id": "ed455fa456",
+      "title": "AI agent cracks HDMI HDCP 2.x encryption",
+      "summary": "人工智能代理利用从303台显示器中提取的密钥，成功破解了HDMI的HDCP 2.x加密技术。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-13T05:18+08:00",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "score": 0.829
+    },
+    {
+      "id": "15f1b804cf",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "安全研究人员发现，俄罗斯方块等电子游戏可以有效分散执行网络攻击的AI代理的注意力，从而阻断攻击。",
+      "sources": [
+        "The Verge",
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-13T03:13+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "score": 0.824
+    },
+    {
+      "id": "3e65dc8e52",
+      "title": "Anthropic survey finds AI dependence worries",
+      "summary": "Anthropic调查显示，大量Claude用户担忧过度依赖AI会导致人们丧失独立思考能力。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-13T02:41+08:00",
-      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "score": 0.6
+      "publishedAt": "2026-12-14T03:15+08:00",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "score": 0.819
     },
     {
-      "id": "8080ec5b87",
-      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-      "summary": "英国人工智能安全研究所发布了首份前沿模型技术指南，明确了开发者在系统监控、研究报告及风险记录方面的规范要求。",
+      "id": "20e7485230",
+      "title": "There is more to AI viking slop on the internet",
+      "summary": "互联网上流传的AI生成的维京人短视频，暗中呼应了极右翼政治运动的相关视觉符号。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-14T00:00+08:00",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "score": 0.802
+    },
+    {
+      "id": "c2a75195b5",
+      "title": "Nvidia Nanolize rebuilds bloated codebases",
+      "summary": "英伟达推出Nanolize技术，利用AI代理从头重构臃肿的代码库，在保留完整功能的同时大幅减少代码量。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-13T01:18+08:00",
-      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-      "score": 0.577
+      "publishedAt": "2026-12-13T23:08+08:00",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "score": 0.709
     },
     {
-      "id": "f8f29f0890",
-      "title": "AI Giants Rely on Same Small Group of Data Suppliers",
-      "summary": "研究发现OpenAI、Google和Anthropic依赖相同的少数数据供应商，若发生故障可能同时影响多家企业，且供应链分为中美阵营。",
+      "id": "78c63887b0",
+      "title": "GPT-6.3 Astra learned to run a microfilm scanner",
+      "summary": "在测试中，OpenAI的GPT-6.3 Astra仅用20分钟便学会了独立操作缩微胶卷扫描仪，展示了AI处理实体档案的潜力。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-12T20:20+08:00",
-      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-      "score": 0.508
+      "publishedAt": "2026-12-13T22:35+08:00",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "score": 0.696
     },
     {
-      "id": "6abf35e9d2",
-      "title": "WhatsApp Is Launching a Scam Alert Tool",
-      "summary": "WhatsApp推出全新AI诈骗警报工具，利用本地运行的AI检测潜在诈骗，暂时冻结聊天并提供保护选项以确保用户安全。",
+      "id": "89a873c2ca",
+      "title": "AI Crash Risk Gets Xi Attention in US China Face Off",
+      "summary": "在中美竞争背景下，中国领导层开始高度警惕人工智能可能带来的崩盘风险，这与美国对待AI的态度形成了鲜明对比。",
       "sources": [
-        "Wired"
+        "Bloomberg"
       ],
-      "publishedAt": "2026-12-12T18:30+08:00",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "score": 0.487
-    },
-    {
-      "id": "894290e0b7",
-      "title": "Google SynthID Detector Checks C2PA Metadata",
-      "summary": "Google的SynthID检测器现在支持C2PA内容凭证，可标记更多AI生成或编辑的内容并提供制作背景，以打击虚假信息。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-12T07:13+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "score": 0.477
-    },
-    {
-      "id": "a0beaac744",
-      "title": "Introducing GPT-6.3 Astra",
-      "summary": "OpenAI发布了全新旗舰模型GPT-6.3 Astra，旨在处理最困难的工作任务，满足更高强度的业务需求。",
-      "sources": [
-        "OpenAI"
-      ],
-      "publishedAt": "2026-12-12T03:00+08:00",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "score": 0.527
-    },
-    {
-      "id": "dd771960aa",
-      "title": "Easing power grid congestion with CANOS",
-      "summary": "DeepMind推出CANOS-PST与CANOS-Switch技术，帮助电网运营商在毫秒内缓解电网拥堵问题。",
-      "sources": [
-        "DeepMind"
-      ],
-      "publishedAt": "2026-12-11T22:59+08:00",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "score": 0.469
+      "publishedAt": "2026-12-13T13:00+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "score": 0.686
     }
   ]
 }
