@@ -1,140 +1,139 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T08:27:25+08:00",
+  "generatedAt": "2026-12-14T17:44:43+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "fca28a214c",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "summary": "人工智能每十五天就能产出相当于整个公共互联网体量的文本。这凸显了AI生成内容速度的惊人爆发。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-14T03:06+08:00",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "score": 1.491
-    },
-    {
-      "id": "d9c8a96571",
-      "title": "Microsoft President Calls on Congress to Move Faster on AI Rules",
-      "summary": "微软总裁布拉德·史密斯敦促新一届国会加快人工智能监管步伐，认为法律护栏能让公众确信AI是向善的力量。",
+      "id": "1236d32ef4",
+      "title": "Lina Khan on the Right Way to Regulate AI",
+      "summary": "前FTC主席Lina Khan在访谈中探讨了监管人工智能的正确方法与行业变革。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-14T02:25+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
-      "score": 1.032
+      "publishedAt": "2026-12-14T17:06+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/lina-khan-on-the-right-way-to-regulate-ai-video",
+      "score": 1.267
     },
     {
-      "id": "18fd63b6e9",
-      "title": "Rep Quigley Seeks Nvidia National Security Assessment",
-      "summary": "美国众议员迈克·奎格利呼吁对英伟达芯片据称流向中国一事进行独立调查与情报评估，并质疑相关出口管制政策。",
+      "id": "36fc1946b2",
+      "title": "Anthropic Scores Fresh Wave of Buy Ratings as Research Curbs End",
+      "summary": "随着研究限制解除，Anthropic获得多家银行的乐观评级，展现出强大的市场主导地位与增长前景。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-13T23:44+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
-      "score": 0.94
+      "publishedAt": "2026-12-14T14:52+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end",
+      "score": 1.161
+    },
+    {
+      "id": "fa15a8d3d8",
+      "title": "OpenAI Astra 6.3 Off to Strong Start After Earlier Stumble",
+      "summary": "OpenAI的最新Astra 6.3模型在早期测试中表现优异，赢得了用户的赞誉，成功从之前的失利中恢复过来。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-14T13:37+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
+      "score": 1.108
     },
     {
       "id": "009ee34a54",
       "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic近期向近50万名Claude用户展开调查，了解AI对其生活的影响以及他们对公司的核心诉求。",
+      "summary": "Anthropic近期向近50万名Claude和Claude Code用户进行调查，结果显示，人工智能安全性是用户目前最大的诉求。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-14T03:33+08:00",
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "score": 0.91
+      "score": 0.669
     },
     {
       "id": "c3d3554316",
       "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-      "summary": "Bild AI作为YC W25孵化项目正在招募创始产品工程师，推进其在相关领域的业务发展。",
+      "summary": "Bild AI (YC W25) 正在招聘创始产品工程师，负责核心产品的开发与推进。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-14T05:00+08:00",
       "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-      "score": 0.874
-    },
-    {
-      "id": "ed455fa456",
-      "title": "AI agent cracks HDMI HDCP 2.x encryption",
-      "summary": "人工智能代理利用从303台显示器中提取的密钥，成功破解了HDMI的HDCP 2.x加密技术。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-13T05:18+08:00",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "score": 0.829
-    },
-    {
-      "id": "15f1b804cf",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "summary": "安全研究人员发现，俄罗斯方块等电子游戏可以有效分散执行网络攻击的AI代理的注意力，从而阻断攻击。",
-      "sources": [
-        "The Verge",
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-13T03:13+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "score": 0.824
-    },
-    {
-      "id": "3e65dc8e52",
-      "title": "Anthropic survey finds AI dependence worries",
-      "summary": "Anthropic调查显示，大量Claude用户担忧过度依赖AI会导致人们丧失独立思考能力。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-14T03:15+08:00",
-      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-      "score": 0.819
+      "score": 0.635
     },
     {
       "id": "20e7485230",
-      "title": "There is more to AI viking slop on the internet",
-      "summary": "互联网上流传的AI生成的维京人短视频，暗中呼应了极右翼政治运动的相关视觉符号。",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "近期网络上流传的AI生成的维京人短视频引发关注，这些影像与极右翼政治运动中常见的维京文化符号存在呼应现象。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-14T00:00+08:00",
       "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "score": 0.802
+      "score": 0.606
+    },
+    {
+      "id": "3e65dc8e52",
+      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "summary": "Anthropic的一项近50万用户调查显示，多数受访者担忧过度依赖AI会导致人类丧失独立思考能力，引发广泛关注。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-14T03:15+08:00",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "score": 0.603
+    },
+    {
+      "id": "19c6a327d7",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "研究人员发现，像《俄罗斯方块》这样的电子游戏能够有效阻碍人工智能发起的网络攻击。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-13T23:00+08:00",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "score": 0.591
     },
     {
       "id": "c2a75195b5",
-      "title": "Nvidia Nanolize rebuilds bloated codebases",
-      "summary": "英伟达推出Nanolize技术，利用AI代理从头重构臃肿的代码库，在保留完整功能的同时大幅减少代码量。",
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "summary": "Nvidia Research推出了Nanolize技术，利用AI智能体从头重建臃肿的代码库，在保留完整功能的同时，可将代码量大幅减少45%至59%。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-12-13T23:08+08:00",
       "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-      "score": 0.709
+      "score": 0.539
     },
     {
-      "id": "78c63887b0",
-      "title": "GPT-6.3 Astra learned to run a microfilm scanner",
-      "summary": "在测试中，OpenAI的GPT-6.3 Astra仅用20分钟便学会了独立操作缩微胶卷扫描仪，展示了AI处理实体档案的潜力。",
+      "id": "93b9caf11b",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "summary": "谷歌最新图像模型Nano Banana 3带来精准编辑功能，支持光影调整与文本修改，开启AI修图新时代。",
+      "sources": [
+        "Wired"
+      ],
+      "publishedAt": "2026-12-13T19:30+08:00",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "score": 0.494
+    },
+    {
+      "id": "e312fcc5c2",
+      "title": "AI Progress on Open-Ended Tasks",
+      "summary": "最新数据显示AI在处理复杂开放式任务的能力上正快速提升。这意味着AI有望在哲学推理和法律分析等高难度领域取得突破。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-13T22:35+08:00",
-      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-      "score": 0.696
+      "publishedAt": "2026-12-13T21:22+08:00",
+      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "score": 0.516
     },
     {
-      "id": "89a873c2ca",
-      "title": "AI Crash Risk Gets Xi Attention in US China Face Off",
-      "summary": "在中美竞争背景下，中国领导层开始高度警惕人工智能可能带来的崩盘风险，这与美国对待AI的态度形成了鲜明对比。",
+      "id": "ed455fa456",
+      "title": "AI agent cracks HDMI HDCP 2.x encryption",
+      "summary": "一个人工智能代理成功破解了HDMI的HDCP 2.x加密协议。这一突破展示了人工智能在攻克复杂安全防御方面的强大能力。",
       "sources": [
-        "Bloomberg"
+        "HN"
       ],
-      "publishedAt": "2026-12-13T13:00+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
-      "score": 0.686
+      "publishedAt": "2026-12-13T05:18+08:00",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "score": 0.742
     }
   ]
 }
