@@ -1,139 +1,140 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T17:44:43+08:00",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T08:27:37+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "1236d32ef4",
-      "title": "Lina Khan on the Right Way to Regulate AI",
-      "summary": "前FTC主席Lina Khan在访谈中探讨了监管人工智能的正确方法与行业变革。",
+      "id": "7887a50cfe",
+      "title": "Google Launches Autonomous Gemini Agent",
+      "summary": "谷歌发布全新的Gemini agent，标志着传统聊天机器人时代的结束。它能作为日常助手主动处理后台任务并连接谷歌应用。",
       "sources": [
-        "Bloomberg"
+        "TechCrunch",
+        "Ars Technica"
       ],
-      "publishedAt": "2026-12-14T17:06+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/lina-khan-on-the-right-way-to-regulate-ai-video",
-      "score": 1.267
+      "publishedAt": "2026-12-15T01:00+08:00",
+      "url": "https://gemini.google/overview/agent/",
+      "score": 5.249
     },
     {
-      "id": "36fc1946b2",
-      "title": "Anthropic Scores Fresh Wave of Buy Ratings as Research Curbs End",
-      "summary": "随着研究限制解除，Anthropic获得多家银行的乐观评级，展现出强大的市场主导地位与增长前景。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-14T14:52+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end",
-      "score": 1.161
-    },
-    {
-      "id": "fa15a8d3d8",
-      "title": "OpenAI Astra 6.3 Off to Strong Start After Earlier Stumble",
-      "summary": "OpenAI的最新Astra 6.3模型在早期测试中表现优异，赢得了用户的赞誉，成功从之前的失利中恢复过来。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-14T13:37+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
-      "score": 1.108
-    },
-    {
-      "id": "009ee34a54",
-      "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic近期向近50万名Claude和Claude Code用户进行调查，结果显示，人工智能安全性是用户目前最大的诉求。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-14T03:33+08:00",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "score": 0.669
-    },
-    {
-      "id": "c3d3554316",
-      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-      "summary": "Bild AI (YC W25) 正在招聘创始产品工程师，负责核心产品的开发与推进。",
+      "id": "cf9e7f8b7e",
+      "title": "DeepSeek Releases v4.1 Flash 1214",
+      "summary": "DeepSeek推出了全新的DeepSeek-v4.1-Flash-1214模型，引发了科技界与开发者社区的高度关注。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-14T05:00+08:00",
-      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-      "score": 0.635
+      "publishedAt": "2026-12-14T20:40+08:00",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "score": 1.365
     },
     {
-      "id": "20e7485230",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "summary": "近期网络上流传的AI生成的维京人短视频引发关注，这些影像与极右翼政治运动中常见的维京文化符号存在呼应现象。",
+      "id": "bc7fd3bc6a",
+      "title": "OpenAI Introduces Skydive for Mac Voice Control",
+      "summary": "OpenAI推出名为Skydive的新ChatGPT功能，允许用户通过语音控制Mac电脑执行应用操作，引发隐私担忧。",
       "sources": [
-        "TechCrunch"
+        "Bloomberg"
       ],
-      "publishedAt": "2026-12-14T00:00+08:00",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "score": 0.606
+      "publishedAt": "2026-12-15T08:17+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/openai-s-skydive-brings-mac-voice-control-privacy-risks-video",
+      "score": 1.291
     },
     {
-      "id": "3e65dc8e52",
-      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-      "summary": "Anthropic的一项近50万用户调查显示，多数受访者担忧过度依赖AI会导致人类丧失独立思考能力，引发广泛关注。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-14T03:15+08:00",
-      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-      "score": 0.603
-    },
-    {
-      "id": "19c6a327d7",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "研究人员发现，像《俄罗斯方块》这样的电子游戏能够有效阻碍人工智能发起的网络攻击。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-13T23:00+08:00",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "score": 0.591
-    },
-    {
-      "id": "c2a75195b5",
-      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-      "summary": "Nvidia Research推出了Nanolize技术，利用AI智能体从头重建臃肿的代码库，在保留完整功能的同时，可将代码量大幅减少45%至59%。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-13T23:08+08:00",
-      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-      "score": 0.539
-    },
-    {
-      "id": "93b9caf11b",
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "summary": "谷歌最新图像模型Nano Banana 3带来精准编辑功能，支持光影调整与文本修改，开启AI修图新时代。",
-      "sources": [
-        "Wired"
-      ],
-      "publishedAt": "2026-12-13T19:30+08:00",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "score": 0.494
-    },
-    {
-      "id": "e312fcc5c2",
-      "title": "AI Progress on Open-Ended Tasks",
-      "summary": "最新数据显示AI在处理复杂开放式任务的能力上正快速提升。这意味着AI有望在哲学推理和法律分析等高难度领域取得突破。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-13T21:22+08:00",
-      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
-      "score": 0.516
-    },
-    {
-      "id": "ed455fa456",
-      "title": "AI agent cracks HDMI HDCP 2.x encryption",
-      "summary": "一个人工智能代理成功破解了HDMI的HDCP 2.x加密协议。这一突破展示了人工智能在攻克复杂安全防御方面的强大能力。",
+      "id": "3cbc2201c4",
+      "title": "Agent Orange Linked to MDS in Vietnam Vets",
+      "summary": "研究发现橙剂与越南老兵骨髓增生异常综合征发病率升高相关。这一发现揭示了该化学武器对老兵健康的长期严重影响。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-13T05:18+08:00",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "score": 0.742
+      "publishedAt": "2026-12-15T00:45+08:00",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "score": 1.253
+    },
+    {
+      "id": "56f3307ace",
+      "title": "AI Boom Creates Technodollar With New Risks",
+      "summary": "亚洲的AI财富催生了类似石油美元的技术美元，这可能给美国货币带来新的风险与麻烦。这一现象反映了人工智能对全球金融格局的深远影响。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-15T07:30+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks",
+      "score": 1.251
+    },
+    {
+      "id": "193688af7c",
+      "title": "Stocks Slide on AI Concerns & Fed Rates",
+      "summary": "受人工智能担忧和美联储加息影响，股市出现下滑。市场正密切关注华尔街的最新动态与经济走势。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-15T07:15+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video",
+      "score": 1.239
+    },
+    {
+      "id": "596894ac2d",
+      "title": "OpenAI and NORAD Bring Holiday Magic",
+      "summary": "OpenAI与NORAD合作推出了假日工作坊活动，带来节日魔法。用户可以体验装扮精灵、设计玩具及改编经典节日故事。",
+      "sources": [
+        "OpenAI"
+      ],
+      "publishedAt": "2026-12-15T04:00+08:00",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "score": 1.177
+    },
+    {
+      "id": "250fe17bbc",
+      "title": "OpenAI Unveils Skydive for Real-Time Mac Control",
+      "summary": "OpenAI推出Skydive功能，让ChatGPT能够实时查看并操作用户的Mac电脑，支持语音和文字指令。",
+      "sources": [
+        "OpenAI"
+      ],
+      "publishedAt": "2026-12-15T02:00+08:00",
+      "url": "https://openai.com/index/meet-skydive",
+      "score": 1.095
+    },
+    {
+      "id": "6b47347d51",
+      "title": "Is Insurance the Answer for AI Risk?",
+      "summary": "专家探讨了保险公司如何利用独立评估来定价前沿AI代理失控的风险。这为实验室防范人工智能失控提供了新的管理思路。",
+      "sources": [
+        "OpenAI"
+      ],
+      "publishedAt": "2026-12-15T02:00+08:00",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "score": 1.095
+    },
+    {
+      "id": "7d17fb698a",
+      "title": "Kodiak AI Launches Commercial Driverless Trucking",
+      "summary": "Kodiak AI在德克萨斯州公路上开展商业化无人驾驶卡车运输，每天为Ikea运送货物且不配备人类安全员。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-15T07:13+08:00",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "score": 1.047
+    },
+    {
+      "id": "db67de52b9",
+      "title": "OpenAI Claims Skydive Controls Computers Faster",
+      "summary": "OpenAI为macOS桌面版推出Skydive升级，搭载GPT-6.1 Terra模型，声称其控制电脑的速度远超人类。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-15T03:00+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "score": 0.973
+    },
+    {
+      "id": "775c800027",
+      "title": "Apple Releases iOS 27.3 With Expanded Siri AI",
+      "summary": "苹果发布iOS 27.3更新，为iPhone上的Siri AI带来了扩展功能，并对Safari等应用进行了升级。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-15T02:32+08:00",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "score": 0.957
     }
   ]
 }
