@@ -1,140 +1,143 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T08:27:37+08:00",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T08:27:14+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "7887a50cfe",
-      "title": "Google Launches Autonomous Gemini Agent",
-      "summary": "谷歌发布全新的Gemini agent，标志着传统聊天机器人时代的结束。它能作为日常助手主动处理后台任务并连接谷歌应用。",
+      "id": "547eb3e54a",
+      "title": "Gemini Decision 2",
+      "summary": "DeepMind推出了全新的Gemini Decision 2决策模型。该模型旨在提升人工智能在复杂场景下的决策能力。",
+      "sources": [
+        "DeepMind",
+        "HN"
+      ],
+      "publishedAt": "2026-12-15T17:55+08:00",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "score": 2.112
+    },
+    {
+      "id": "175c6ba537",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "Gemini 4正被用于帮助科学家加速科学研究。这一进展展示了AI在推动前沿科学发现方面的潜力。",
+      "sources": [
+        "DeepMind",
+        "Google"
+      ],
+      "publishedAt": "2026-12-16T01:30+08:00",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "score": 1.598
+    },
+    {
+      "id": "69595733d5",
+      "title": "Gemini Computer Use Free on Mac",
+      "summary": "谷歌在Mac端免费开放Gemini的Computer Use功能。它能在后台处理重复性任务，解放用户双手。",
+      "sources": [
+        "The Verge",
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-16T03:20+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "score": 1.576
+    },
+    {
+      "id": "05971fa5c7",
+      "title": "CVS Prescription App Trains AI",
+      "summary": "CVS的强制处方应用程序被曝利用用户的健康信息来训练AI并出售广告。这引发了公众对隐私安全的担忧。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-16T04:48+08:00",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "score": 1.574
+    },
+    {
+      "id": "ee80c8b267",
+      "title": "Go Contributions in the LLM Era",
+      "summary": "探讨了在大型语言模型时代下Go语言的贡献与变化。这反映了AI对主流编程语言生态的深远影响。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-15T22:53+08:00",
+      "url": "https://go.dev/blog/llm-era",
+      "score": 1.284
+    },
+    {
+      "id": "8929de08e2",
+      "title": "SDKs Bloat Go Binary Size",
+      "summary": "Anthropic和OpenAI的SDK使Go语言的二进制文件体积暴增了75MB。这给开发者优化应用带来了新的挑战。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-16T00:19+08:00",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "score": 1.279
+    },
+    {
+      "id": "289a93be65",
+      "title": "Allstate Hit by AI Cyberattacks",
+      "summary": "Allstate公司上个月遭遇了疑似由AI驱动的网络攻击。这是近期引发美国保险业动荡的一系列泄露事件中的最新一起。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-16T06:33+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month",
+      "score": 1.206
+    },
+    {
+      "id": "8e060ef90f",
+      "title": "LSEG CEO on AI Strategy",
+      "summary": "LSEG首席执行官表示公司的长期AI机遇在于其高质量数据而非构建模型。此举旨在利用结构化数据抢占AI市场先机。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-16T06:10+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video",
+      "score": 1.188
+    },
+    {
+      "id": "89d6ab9be8",
+      "title": "Oracle Surges on AI Demand",
+      "summary": "受强劲的AI需求驱动云收入增长，甲骨文股价飙升10%。这凸显了市场对企业级AI云服务的旺盛需求。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-16T05:27+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-surges-on-ai-cloud-growth-closing-bell-video",
+      "score": 1.155
+    },
+    {
+      "id": "0f14ce5d69",
+      "title": "Nvidia Pauses AI Chip Shipments to China",
+      "summary": "英伟达据报暂停向中国运送多款符合美国出口管制法规的AI芯片。此举引发了市场对芯片供应链的新关注。",
       "sources": [
         "TechCrunch",
-        "Ars Technica"
+        "The Decoder"
       ],
-      "publishedAt": "2026-12-15T01:00+08:00",
-      "url": "https://gemini.google/overview/agent/",
-      "score": 5.249
+      "publishedAt": "2026-12-15T20:10+08:00",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "score": 1.134
     },
     {
-      "id": "cf9e7f8b7e",
-      "title": "DeepSeek Releases v4.1 Flash 1214",
-      "summary": "DeepSeek推出了全新的DeepSeek-v4.1-Flash-1214模型，引发了科技界与开发者社区的高度关注。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-14T20:40+08:00",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 1.365
-    },
-    {
-      "id": "bc7fd3bc6a",
-      "title": "OpenAI Introduces Skydive for Mac Voice Control",
-      "summary": "OpenAI推出名为Skydive的新ChatGPT功能，允许用户通过语音控制Mac电脑执行应用操作，引发隐私担忧。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-15T08:17+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-15/openai-s-skydive-brings-mac-voice-control-privacy-risks-video",
-      "score": 1.291
-    },
-    {
-      "id": "3cbc2201c4",
-      "title": "Agent Orange Linked to MDS in Vietnam Vets",
-      "summary": "研究发现橙剂与越南老兵骨髓增生异常综合征发病率升高相关。这一发现揭示了该化学武器对老兵健康的长期严重影响。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-15T00:45+08:00",
-      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-      "score": 1.253
-    },
-    {
-      "id": "56f3307ace",
-      "title": "AI Boom Creates Technodollar With New Risks",
-      "summary": "亚洲的AI财富催生了类似石油美元的技术美元，这可能给美国货币带来新的风险与麻烦。这一现象反映了人工智能对全球金融格局的深远影响。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-15T07:30+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks",
-      "score": 1.251
-    },
-    {
-      "id": "193688af7c",
-      "title": "Stocks Slide on AI Concerns & Fed Rates",
-      "summary": "受人工智能担忧和美联储加息影响，股市出现下滑。市场正密切关注华尔街的最新动态与经济走势。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-15T07:15+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video",
-      "score": 1.239
-    },
-    {
-      "id": "596894ac2d",
-      "title": "OpenAI and NORAD Bring Holiday Magic",
-      "summary": "OpenAI与NORAD合作推出了假日工作坊活动，带来节日魔法。用户可以体验装扮精灵、设计玩具及改编经典节日故事。",
+      "id": "3234257a61",
+      "title": "The Judgement Bubble",
+      "summary": "文章探讨了在拥有超级智能AI的时代，人类判断力为何依然不可或缺。这为评估人工智能的实际价值提供了新的视角。",
       "sources": [
         "OpenAI"
       ],
-      "publishedAt": "2026-12-15T04:00+08:00",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "score": 1.177
-    },
-    {
-      "id": "250fe17bbc",
-      "title": "OpenAI Unveils Skydive for Real-Time Mac Control",
-      "summary": "OpenAI推出Skydive功能，让ChatGPT能够实时查看并操作用户的Mac电脑，支持语音和文字指令。",
-      "sources": [
-        "OpenAI"
-      ],
-      "publishedAt": "2026-12-15T02:00+08:00",
-      "url": "https://openai.com/index/meet-skydive",
+      "publishedAt": "2026-12-16T02:00+08:00",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "score": 1.095
     },
     {
-      "id": "6b47347d51",
-      "title": "Is Insurance the Answer for AI Risk?",
-      "summary": "专家探讨了保险公司如何利用独立评估来定价前沿AI代理失控的风险。这为实验室防范人工智能失控提供了新的管理思路。",
+      "id": "4474ad40f1",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI利用GPT-6 Cyber评估了NGINX HTTP/2漏洞。研究表明部分安全漏洞可能比以往认为的更容易被利用。",
       "sources": [
         "OpenAI"
       ],
-      "publishedAt": "2026-12-15T02:00+08:00",
-      "url": "https://openai.com/index/is-insurance-the-answer",
+      "publishedAt": "2026-12-16T02:00+08:00",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "score": 1.095
-    },
-    {
-      "id": "7d17fb698a",
-      "title": "Kodiak AI Launches Commercial Driverless Trucking",
-      "summary": "Kodiak AI在德克萨斯州公路上开展商业化无人驾驶卡车运输，每天为Ikea运送货物且不配备人类安全员。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-15T07:13+08:00",
-      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-      "score": 1.047
-    },
-    {
-      "id": "db67de52b9",
-      "title": "OpenAI Claims Skydive Controls Computers Faster",
-      "summary": "OpenAI为macOS桌面版推出Skydive升级，搭载GPT-6.1 Terra模型，声称其控制电脑的速度远超人类。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-15T03:00+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "score": 0.973
-    },
-    {
-      "id": "775c800027",
-      "title": "Apple Releases iOS 27.3 With Expanded Siri AI",
-      "summary": "苹果发布iOS 27.3更新，为iPhone上的Siri AI带来了扩展功能，并对Safari等应用进行了升级。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-15T02:32+08:00",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "score": 0.957
     }
   ]
 }
