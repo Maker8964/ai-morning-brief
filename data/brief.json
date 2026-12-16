@@ -1,143 +1,143 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T08:27:14+08:00",
+  "generatedAt": "2026-12-16T17:38:59+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
       "id": "547eb3e54a",
-      "title": "Gemini Decision 2",
-      "summary": "DeepMind推出了全新的Gemini Decision 2决策模型。该模型旨在提升人工智能在复杂场景下的决策能力。",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "summary": "Google推出了全新的前沿决策模型Gemini Decision 2，旨在提供更强大、精准的决策支持能力。",
       "sources": [
         "DeepMind",
         "HN"
       ],
       "publishedAt": "2026-12-15T17:55+08:00",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "score": 2.112
+      "score": 1.861
+    },
+    {
+      "id": "0f14ce5d69",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "summary": "据悉Nvidia已暂停向中国市场运送部分人工智能芯片，尽管这些产品在现行美国出口管制法律下仍被允许销售。",
+      "sources": [
+        "Bloomberg",
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-15T20:10+08:00",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "score": 1.437
+    },
+    {
+      "id": "1137d186a2",
+      "title": "Way faster lossless compression with LLMs",
+      "summary": "研究人员利用大语言模型实现了速度极快的无损数据压缩技术，大幅提升了处理效率。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-16T09:42+08:00",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "score": 1.269
+    },
+    {
+      "id": "8bdfbfb95b",
+      "title": "Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness",
+      "summary": "由于采用了不同的评估测试工具，Artificial Analysis上DeepSeek的评分从41分上升到了49分。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-16T17:15+08:00",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "score": 1.24
+    },
+    {
+      "id": "9570669e7d",
+      "title": "AI Shopping Threatens Retail Loyalty as Customers Hunt Deals",
+      "summary": "一项研究发现，人工智能使消费者能更轻松地寻找竞争对手的优惠，从而对零售商的客户忠诚度构成了威胁。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-16T16:15+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals",
+      "score": 1.229
+    },
+    {
+      "id": "6a86955314",
+      "title": "Nvidia Loses Half Its Value From Peak as Huang Scrutiny Deepens, Fresh Cyberattacks Hit Global Firms",
+      "summary": "Nvidia股价从峰值回落近半，黄仁勋面临更多审视，同时全球企业正遭受新一轮网络攻击。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-16T16:08+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/horizons-middle-east-africa-12-16-2026-video",
+      "score": 1.224
     },
     {
       "id": "175c6ba537",
       "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "Gemini 4正被用于帮助科学家加速科学研究。这一进展展示了AI在推动前沿科学发现方面的潜力。",
+      "summary": "Gemini 4正被应用于科学研究领域，帮助科研人员加速取得突破性进展与成果。",
       "sources": [
         "DeepMind",
         "Google"
       ],
       "publishedAt": "2026-12-16T01:30+08:00",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "score": 1.598
+      "score": 1.197
     },
     {
       "id": "69595733d5",
-      "title": "Gemini Computer Use Free on Mac",
-      "summary": "谷歌在Mac端免费开放Gemini的Computer Use功能。它能在后台处理重复性任务，解放用户双手。",
+      "title": "Gemini’s computer use is now free on Mac",
+      "summary": "谷歌宣布其Gemini的电脑端操作功能现已在Mac版应用中免费提供，可帮助用户在后台处理繁琐重复的桌面任务。",
       "sources": [
         "The Verge",
         "The Decoder"
       ],
       "publishedAt": "2026-12-16T03:20+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "score": 1.576
+      "score": 1.164
     },
     {
-      "id": "05971fa5c7",
-      "title": "CVS Prescription App Trains AI",
-      "summary": "CVS的强制处方应用程序被曝利用用户的健康信息来训练AI并出售广告。这引发了公众对隐私安全的担忧。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-16T04:48+08:00",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "score": 1.574
-    },
-    {
-      "id": "ee80c8b267",
-      "title": "Go Contributions in the LLM Era",
-      "summary": "探讨了在大型语言模型时代下Go语言的贡献与变化。这反映了AI对主流编程语言生态的深远影响。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-15T22:53+08:00",
-      "url": "https://go.dev/blog/llm-era",
-      "score": 1.284
-    },
-    {
-      "id": "8929de08e2",
-      "title": "SDKs Bloat Go Binary Size",
-      "summary": "Anthropic和OpenAI的SDK使Go语言的二进制文件体积暴增了75MB。这给开发者优化应用带来了新的挑战。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-16T00:19+08:00",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "score": 1.279
-    },
-    {
-      "id": "289a93be65",
-      "title": "Allstate Hit by AI Cyberattacks",
-      "summary": "Allstate公司上个月遭遇了疑似由AI驱动的网络攻击。这是近期引发美国保险业动荡的一系列泄露事件中的最新一起。",
+      "id": "1181c6178c",
+      "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
+      "summary": "英国首相伯恩汉姆警告称，AI驱动的网络攻击可能导致银行系统瘫痪，使民众无法提取存款，威胁金融安全。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-16T06:33+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month",
-      "score": 1.206
-    },
-    {
-      "id": "8e060ef90f",
-      "title": "LSEG CEO on AI Strategy",
-      "summary": "LSEG首席执行官表示公司的长期AI机遇在于其高质量数据而非构建模型。此举旨在利用结构化数据抢占AI市场先机。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-16T06:10+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video",
-      "score": 1.188
-    },
-    {
-      "id": "89d6ab9be8",
-      "title": "Oracle Surges on AI Demand",
-      "summary": "受强劲的AI需求驱动云收入增长，甲骨文股价飙升10%。这凸显了市场对企业级AI云服务的旺盛需求。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-16T05:27+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-surges-on-ai-cloud-growth-closing-bell-video",
-      "score": 1.155
-    },
-    {
-      "id": "0f14ce5d69",
-      "title": "Nvidia Pauses AI Chip Shipments to China",
-      "summary": "英伟达据报暂停向中国运送多款符合美国出口管制法规的AI芯片。此举引发了市场对芯片供应链的新关注。",
-      "sources": [
-        "TechCrunch",
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-15T20:10+08:00",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "score": 1.134
+      "publishedAt": "2026-12-16T14:00+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-cyberattacks-could-freeze-bank-accounts-uk-s-burnham-warns",
+      "score": 1.127
     },
     {
       "id": "3234257a61",
-      "title": "The Judgement Bubble",
-      "summary": "文章探讨了在拥有超级智能AI的时代，人类判断力为何依然不可或缺。这为评估人工智能的实际价值提供了新的视角。",
+      "title": "The judgement bubble",
+      "summary": "文章探讨了在超级智能AI时代，人类意见的高昂成本如何为人类自身的判断力保留了广阔的空间与价值。",
       "sources": [
         "OpenAI"
       ],
       "publishedAt": "2026-12-16T02:00+08:00",
       "url": "https://openai.com/index/the-judgement-bubble",
-      "score": 1.095
+      "score": 0.817
+    },
+    {
+      "id": "9f04a7b7eb",
+      "title": "AI was cheap until we couldn't work without it",
+      "summary": "随着人们对人工智能的依赖日益加深，AI技术正变得不再廉价，其使用成本引发了广泛关注与讨论。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-16T05:57+08:00",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "score": 1.176
     },
     {
       "id": "4474ad40f1",
       "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI利用GPT-6 Cyber评估了NGINX HTTP/2漏洞。研究表明部分安全漏洞可能比以往认为的更容易被利用。",
+      "summary": "OpenAI利用GPT-6 Cyber与动态怪异机器编程评估了NGINX HTTP/2漏洞，发现部分漏洞的实际可利用性超出以往认知。",
       "sources": [
         "OpenAI"
       ],
       "publishedAt": "2026-12-16T02:00+08:00",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "score": 1.095
+      "score": 0.817
     }
   ]
 }
