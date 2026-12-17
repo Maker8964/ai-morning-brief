@@ -1,143 +1,143 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T17:38:59+08:00",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T08:31:57+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "547eb3e54a",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "summary": "Google推出了全新的前沿决策模型Gemini Decision 2，旨在提供更强大、精准的决策支持能力。",
-      "sources": [
-        "DeepMind",
-        "HN"
-      ],
-      "publishedAt": "2026-12-15T17:55+08:00",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "score": 1.861
-    },
-    {
-      "id": "0f14ce5d69",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "summary": "据悉Nvidia已暂停向中国市场运送部分人工智能芯片，尽管这些产品在现行美国出口管制法律下仍被允许销售。",
-      "sources": [
-        "Bloomberg",
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-15T20:10+08:00",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "score": 1.437
-    },
-    {
-      "id": "1137d186a2",
-      "title": "Way faster lossless compression with LLMs",
-      "summary": "研究人员利用大语言模型实现了速度极快的无损数据压缩技术，大幅提升了处理效率。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-16T09:42+08:00",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "score": 1.269
-    },
-    {
-      "id": "8bdfbfb95b",
-      "title": "Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness",
-      "summary": "由于采用了不同的评估测试工具，Artificial Analysis上DeepSeek的评分从41分上升到了49分。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-16T17:15+08:00",
-      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "score": 1.24
-    },
-    {
-      "id": "9570669e7d",
-      "title": "AI Shopping Threatens Retail Loyalty as Customers Hunt Deals",
-      "summary": "一项研究发现，人工智能使消费者能更轻松地寻找竞争对手的优惠，从而对零售商的客户忠诚度构成了威胁。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-16T16:15+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals",
-      "score": 1.229
-    },
-    {
-      "id": "6a86955314",
-      "title": "Nvidia Loses Half Its Value From Peak as Huang Scrutiny Deepens, Fresh Cyberattacks Hit Global Firms",
-      "summary": "Nvidia股价从峰值回落近半，黄仁勋面临更多审视，同时全球企业正遭受新一轮网络攻击。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-16T16:08+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-16/horizons-middle-east-africa-12-16-2026-video",
-      "score": 1.224
-    },
-    {
-      "id": "175c6ba537",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "Gemini 4正被应用于科学研究领域，帮助科研人员加速取得突破性进展与成果。",
+      "id": "6d1aade10c",
+      "title": "Google Launches Gemini Titanium Cyber Defense Model",
+      "summary": "Google DeepMind推出了专为网络防御设计的新模型Gemini Titanium，它在48小时内帮助研究人员发现了100多个零日漏洞。由于其功能也可能被用于攻击，访问权限目前受到严格限制。",
       "sources": [
         "DeepMind",
         "Google"
       ],
-      "publishedAt": "2026-12-16T01:30+08:00",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "score": 1.197
+      "publishedAt": "2026-12-17T00:00+08:00",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 5.118
     },
     {
-      "id": "69595733d5",
-      "title": "Gemini’s computer use is now free on Mac",
-      "summary": "谷歌宣布其Gemini的电脑端操作功能现已在Mac版应用中免费提供，可帮助用户在后台处理繁琐重复的桌面任务。",
+      "id": "057414f2b5",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "DeepMind推出了Gemini Live 1与Gemini Live Duplex 1，进一步推动自然对话技术的边界。",
       "sources": [
-        "The Verge",
-        "The Decoder"
+        "DeepMind",
+        "HN"
       ],
-      "publishedAt": "2026-12-16T03:20+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "score": 1.164
+      "publishedAt": "2026-12-17T04:03+08:00",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "score": 3.104
     },
     {
-      "id": "1181c6178c",
-      "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
-      "summary": "英国首相伯恩汉姆警告称，AI驱动的网络攻击可能导致银行系统瘫痪，使民众无法提取存款，威胁金融安全。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-16T14:00+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-cyberattacks-could-freeze-bank-accounts-uk-s-burnham-warns",
-      "score": 1.127
-    },
-    {
-      "id": "3234257a61",
-      "title": "The judgement bubble",
-      "summary": "文章探讨了在超级智能AI时代，人类意见的高昂成本如何为人类自身的判断力保留了广阔的空间与价值。",
-      "sources": [
-        "OpenAI"
-      ],
-      "publishedAt": "2026-12-16T02:00+08:00",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "score": 0.817
-    },
-    {
-      "id": "9f04a7b7eb",
-      "title": "AI was cheap until we couldn't work without it",
-      "summary": "随着人们对人工智能的依赖日益加深，AI技术正变得不再廉价，其使用成本引发了广泛关注与讨论。",
+      "id": "ae943c8f3d",
+      "title": "I dont want your goddamn Claude output",
+      "summary": "开发者针对Claude生成的内容表达了强烈的不满与抗拒情绪。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-16T05:57+08:00",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "score": 1.176
+      "publishedAt": "2026-12-17T07:28+08:00",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "score": 1.777
     },
     {
-      "id": "4474ad40f1",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI利用GPT-6 Cyber与动态怪异机器编程评估了NGINX HTTP/2漏洞，发现部分漏洞的实际可利用性超出以往认知。",
+      "id": "1bc2e8ce22",
+      "title": "Meta Rolls Out Muse on AI Smart Glasses",
+      "summary": "Meta在美国的AI智能眼镜上开始推出Muse内测功能，允许用户使用自定义唤醒词。该升级让佩戴者能够访问连接的应用程序并跨设备延续对话。",
       "sources": [
-        "OpenAI"
+        "The Verge",
+        "TechCrunch"
       ],
-      "publishedAt": "2026-12-16T02:00+08:00",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "score": 0.817
+      "publishedAt": "2026-12-17T02:30+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "score": 1.525
+    },
+    {
+      "id": "7ae2946bb0",
+      "title": "Show HN: Im 80 and built a wisdom playground with AI",
+      "summary": "一位80岁的老人利用人工智能技术构建了一个智慧游乐场项目并进行展示。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-17T07:02+08:00",
+      "url": "https://wisdomtable.ai/",
+      "score": 1.467
+    },
+    {
+      "id": "25e43b5a48",
+      "title": "Adobe Lets Users Disable Generative AI in Apps",
+      "summary": "Adobe在Photoshop和Lightroom中引入了一项新设置，允许用户完全禁用生成式AI功能。此举旨在回应创意人员对控制权和图像真实性的需求。",
+      "sources": [
+        "The Verge",
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-16T22:00+08:00",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "score": 1.307
+    },
+    {
+      "id": "8d5ccdcb44",
+      "title": "How ChatGPT Memory Works and Where to See What It Saved About You",
+      "summary": "分析显示ChatGPT记忆功能在超过三分之一的用户身上记录了敏感细节，引发隐私关注。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-17T06:00+08:00",
+      "url": "https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/",
+      "score": 1.177
+    },
+    {
+      "id": "a5e36c7887",
+      "title": "How Much Should AI Be Used in Schools?",
+      "summary": "教育平台Flint联合创始人探讨了课堂AI使用平衡，并提到纽约市禁止三K以下学生使用AI。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-17T05:20+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/how-much-should-ai-be-used-in-schools-video",
+      "score": 1.147
+    },
+    {
+      "id": "72a4b7b084",
+      "title": "AI-Fueled Deals Drive Wall St. to Brink of $5T Year",
+      "summary": "受人工智能浪潮推动的大规模并购交易助力华尔街逼近五万亿美元的创纪录年份。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-17T04:27+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video",
+      "score": 1.11
+    },
+    {
+      "id": "578819d008",
+      "title": "Researchers Allege Safety Standards Bent by AI Firms",
+      "summary": "前OpenAI和Anthropic的研究人员在宣誓陈述中指控称，两家公司为了保持竞争力而降低了安全标准。这引发了人们对商业压力是否会破坏AI安全实践的担忧。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-17T08:21+08:00",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "score": 1.093
+    },
+    {
+      "id": "57e55e4fa5",
+      "title": "State AGs say they dont need new laws to rein in frontier AI",
+      "summary": "四位州总检察长决定利用现有法律遏制潜在危险的前沿AI开发，无需等待新立法。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-17T04:48+08:00",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "score": 0.951
+    },
+    {
+      "id": "b90e886ad2",
+      "title": "Google Drops Forced AI Summaries for Schools",
+      "summary": "Google在与美国联邦贸易委员会达成和解后，取消了强制学校产品使用AI摘要的计划。学校管理员很快将能选择不包含AI概览功能的搜索版本。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-17T02:20+08:00",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "score": 0.948
     }
   ]
 }
