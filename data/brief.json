@@ -1,143 +1,142 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T08:31:57+08:00",
+  "generatedAt": "2026-12-17T09:57:23+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
       "id": "6d1aade10c",
-      "title": "Google Launches Gemini Titanium Cyber Defense Model",
-      "summary": "Google DeepMind推出了专为网络防御设计的新模型Gemini Titanium，它在48小时内帮助研究人员发现了100多个零日漏洞。由于其功能也可能被用于攻击，访问权限目前受到严格限制。",
+      "title": "Google DeepMind Launches Gemini Titanium",
+      "summary": "Google推出了专注于网络防御的Gemini Titanium模型。由于该技术也可能被用于攻击，目前其访问权限受到严格限制。",
       "sources": [
         "DeepMind",
         "Google"
       ],
       "publishedAt": "2026-12-17T00:00+08:00",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 5.118
+      "score": 4.887
     },
     {
       "id": "057414f2b5",
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "DeepMind推出了Gemini Live 1与Gemini Live Duplex 1，进一步推动自然对话技术的边界。",
+      "summary": "DeepMind推出了Gemini Live 1与Gemini Live Duplex 1，旨在推动自然对话技术的边界。",
       "sources": [
         "DeepMind",
         "HN"
       ],
       "publishedAt": "2026-12-17T04:03+08:00",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "score": 3.104
+      "score": 2.967
     },
     {
       "id": "ae943c8f3d",
-      "title": "I dont want your goddamn Claude output",
-      "summary": "开发者针对Claude生成的内容表达了强烈的不满与抗拒情绪。",
+      "title": "I don't want your goddamn Claude output",
+      "summary": "开发者表达了对未经处理的Claude生成内容的反感，引发了关于AI生成文本质量的讨论。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-17T07:28+08:00",
       "url": "https://news.ycombinator.com/item?id=50927814",
-      "score": 1.777
+      "score": 1.799
+    },
+    {
+      "id": "7ae2946bb0",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "summary": "一位80岁的老人利用AI技术构建了一个智慧游乐场，展示了人工智能在不同年龄段的应用潜力。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-17T07:02+08:00",
+      "url": "https://wisdomtable.ai/",
+      "score": 1.483
     },
     {
       "id": "1bc2e8ce22",
-      "title": "Meta Rolls Out Muse on AI Smart Glasses",
-      "summary": "Meta在美国的AI智能眼镜上开始推出Muse内测功能，允许用户使用自定义唤醒词。该升级让佩戴者能够访问连接的应用程序并跨设备延续对话。",
+      "title": "Meta Rolls Out Muse on AI Glasses",
+      "summary": "Meta在美国的AI智能眼镜上开始推出Muse内测功能。用户可以通过自定义唤醒词连接应用并获取购物提醒等服务。",
       "sources": [
         "The Verge",
         "TechCrunch"
       ],
       "publishedAt": "2026-12-17T02:30+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "score": 1.525
+      "score": 1.45
     },
     {
-      "id": "7ae2946bb0",
-      "title": "Show HN: Im 80 and built a wisdom playground with AI",
-      "summary": "一位80岁的老人利用人工智能技术构建了一个智慧游乐场项目并进行展示。",
+      "id": "2d79099b0e",
+      "title": "Google Pushes AI to Kids",
+      "summary": "内部文件显示，Google曾激进地向儿童推广Gemini AI。部分员工对此感到担忧，但害怕阻碍公司进度而未敢设置过多安全限制。",
       "sources": [
-        "HN"
+        "Bloomberg"
       ],
-      "publishedAt": "2026-12-17T07:02+08:00",
-      "url": "https://wisdomtable.ai/",
-      "score": 1.467
+      "publishedAt": "2026-12-17T09:10+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
+      "score": 1.26
     },
     {
-      "id": "25e43b5a48",
-      "title": "Adobe Lets Users Disable Generative AI in Apps",
-      "summary": "Adobe在Photoshop和Lightroom中引入了一项新设置，允许用户完全禁用生成式AI功能。此举旨在回应创意人员对控制权和图像真实性的需求。",
+      "id": "2fc0097c75",
+      "title": "Lutnick Strikes Combative Tone Ahead of Hearing",
+      "summary": "商务部长Howard Lutnick在听证会前夕采取好斗姿态，他将面临关于Nvidia芯片流向中国的质询。",
       "sources": [
-        "The Verge",
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-17T08:38+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-strikes-combative-tone-ahead-of-hearing-video",
+      "score": 1.233
+    },
+    {
+      "id": "5b627c6d4b",
+      "title": "Anthropic Seeks 17 Billion for Nvidia Chips",
+      "summary": "Anthropic正与贷款机构洽谈筹集约17亿美元资金用于购买Nvidia芯片。这是双方此前宣布的500亿美元合作中的首笔芯片交易。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-17T08:35+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
+      "score": 1.231
+    },
+    {
+      "id": "9c9a7a4a94",
+      "title": "Meta Muse Adds Image and Video Generation",
+      "summary": "Meta的Muse智能体现在可以生成图像和视频，并允许用户在社交媒体应用中进行分享，这引发了对AI内容泛滥的担忧。",
+      "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-16T22:00+08:00",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "score": 1.307
-    },
-    {
-      "id": "8d5ccdcb44",
-      "title": "How ChatGPT Memory Works and Where to See What It Saved About You",
-      "summary": "分析显示ChatGPT记忆功能在超过三分之一的用户身上记录了敏感细节，引发隐私关注。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-17T06:00+08:00",
-      "url": "https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/",
-      "score": 1.177
-    },
-    {
-      "id": "a5e36c7887",
-      "title": "How Much Should AI Be Used in Schools?",
-      "summary": "教育平台Flint联合创始人探讨了课堂AI使用平衡，并提到纽约市禁止三K以下学生使用AI。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-17T05:20+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-16/how-much-should-ai-be-used-in-schools-video",
-      "score": 1.147
-    },
-    {
-      "id": "72a4b7b084",
-      "title": "AI-Fueled Deals Drive Wall St. to Brink of $5T Year",
-      "summary": "受人工智能浪潮推动的大规模并购交易助力华尔街逼近五万亿美元的创纪录年份。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-17T04:27+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video",
-      "score": 1.11
+      "publishedAt": "2026-12-17T09:09+08:00",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "score": 1.065
     },
     {
       "id": "578819d008",
-      "title": "Researchers Allege Safety Standards Bent by AI Firms",
-      "summary": "前OpenAI和Anthropic的研究人员在宣誓陈述中指控称，两家公司为了保持竞争力而降低了安全标准。这引发了人们对商业压力是否会破坏AI安全实践的担忧。",
+      "title": "Ex-Researchers Allege Safety Compromises",
+      "summary": "前OpenAI和Anthropic的研究人员在宣誓证词中指控，商业压力和激烈竞争破坏了这两家公司自我监管AI安全的能力。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-17T08:21+08:00",
       "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "score": 1.093
+      "score": 1.032
     },
     {
       "id": "57e55e4fa5",
-      "title": "State AGs say they dont need new laws to rein in frontier AI",
-      "summary": "四位州总检察长决定利用现有法律遏制潜在危险的前沿AI开发，无需等待新立法。",
+      "title": "State AGs Don't Need New Laws for AI",
+      "summary": "四位州总检察长决定利用现有法律遏制潜在危险的前沿AI开发，无需等待全新的安全立法。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-17T04:48+08:00",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "score": 0.951
+      "score": 0.902
     },
     {
       "id": "b90e886ad2",
-      "title": "Google Drops Forced AI Summaries for Schools",
-      "summary": "Google在与美国联邦贸易委员会达成和解后，取消了强制学校产品使用AI摘要的计划。学校管理员很快将能选择不包含AI概览功能的搜索版本。",
+      "title": "Google Reverses School AI Policy",
+      "summary": "在与美国联邦贸易委员会达成和解后，Google放弃了强制学校产品使用AI搜索摘要的计划，允许管理员选择无此功能的版本。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-17T02:20+08:00",
       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "score": 0.948
+      "score": 0.901
     }
   ]
 }
