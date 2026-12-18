@@ -1,142 +1,139 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T09:57:23+08:00",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T08:27:51+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "6d1aade10c",
-      "title": "Google DeepMind Launches Gemini Titanium",
-      "summary": "Google推出了专注于网络防御的Gemini Titanium模型。由于该技术也可能被用于攻击，目前其访问权限受到严格限制。",
-      "sources": [
-        "DeepMind",
-        "Google"
-      ],
-      "publishedAt": "2026-12-17T00:00+08:00",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 4.887
-    },
-    {
-      "id": "057414f2b5",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "DeepMind推出了Gemini Live 1与Gemini Live Duplex 1，旨在推动自然对话技术的边界。",
-      "sources": [
-        "DeepMind",
-        "HN"
-      ],
-      "publishedAt": "2026-12-17T04:03+08:00",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "score": 2.967
-    },
-    {
-      "id": "ae943c8f3d",
-      "title": "I don't want your goddamn Claude output",
-      "summary": "开发者表达了对未经处理的Claude生成内容的反感，引发了关于AI生成文本质量的讨论。",
+      "id": "329aa05784",
+      "title": "Mistral Releases Mistral 5 Nano and Flash",
+      "summary": "Mistral推出了全新的Mistral 5 Nano和Flash模型。这一更新丰富了其产品矩阵，为开发者提供了更多轻量化选择。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-17T07:28+08:00",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "score": 1.799
+      "publishedAt": "2026-12-18T02:33+08:00",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "score": 1.581
     },
     {
-      "id": "7ae2946bb0",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "summary": "一位80岁的老人利用AI技术构建了一个智慧游乐场，展示了人工智能在不同年龄段的应用潜力。",
+      "id": "50a40c75ee",
+      "title": "Exploring Claude Conjectures",
+      "summary": "最新讨论聚焦于Claude Conjectures的相关内容。这展示了人工智能在复杂推理和猜想生成方面的最新进展。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-17T07:02+08:00",
-      "url": "https://wisdomtable.ai/",
-      "score": 1.483
+      "publishedAt": "2026-12-18T01:05+08:00",
+      "url": "https://www.anthropic.com/conjectures",
+      "score": 1.428
     },
     {
-      "id": "1bc2e8ce22",
-      "title": "Meta Rolls Out Muse on AI Glasses",
-      "summary": "Meta在美国的AI智能眼镜上开始推出Muse内测功能。用户可以通过自定义唤醒词连接应用并获取购物提醒等服务。",
+      "id": "c2ba6bfb72",
+      "title": "DeepSeek Harness Plugins Released",
+      "summary": "开发者推出了针对DeepSeek的Harness插件，包含看板、交接及YAML工作流等功能。这有助于提升开发人员的使用效率。",
       "sources": [
-        "The Verge",
-        "TechCrunch"
+        "HN"
       ],
-      "publishedAt": "2026-12-17T02:30+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "score": 1.45
+      "publishedAt": "2026-12-18T06:30+08:00",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "score": 1.345
     },
     {
-      "id": "2d79099b0e",
-      "title": "Google Pushes AI to Kids",
-      "summary": "内部文件显示，Google曾激进地向儿童推广Gemini AI。部分员工对此感到担忧，但害怕阻碍公司进度而未敢设置过多安全限制。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-17T09:10+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
-      "score": 1.26
-    },
-    {
-      "id": "2fc0097c75",
-      "title": "Lutnick Strikes Combative Tone Ahead of Hearing",
-      "summary": "商务部长Howard Lutnick在听证会前夕采取好斗姿态，他将面临关于Nvidia芯片流向中国的质询。",
+      "id": "108f94c848",
+      "title": "AI Rally and Chip Stocks Comeback",
+      "summary": "随着芯片股实现历史性反弹，人工智能板块的涨势进一步加速。这反映出市场对AI相关硬件的信心正在恢复。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-17T08:38+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-strikes-combative-tone-ahead-of-hearing-video",
-      "score": 1.233
+      "publishedAt": "2026-12-18T06:52+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video",
+      "score": 1.22
     },
     {
-      "id": "5b627c6d4b",
-      "title": "Anthropic Seeks 17 Billion for Nvidia Chips",
-      "summary": "Anthropic正与贷款机构洽谈筹集约17亿美元资金用于购买Nvidia芯片。这是双方此前宣布的500亿美元合作中的首笔芯片交易。",
+      "id": "e2f38b5266",
+      "title": "Revolve Fashion Director on AI Impact",
+      "summary": "Revolve时尚总监探讨了在AI浪潮下表现最佳的品牌。这揭示了零售企业如何通过选品应对不断变化的消费者需求。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-17T08:35+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
-      "score": 1.231
+      "publishedAt": "2026-12-18T06:46+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/revolve-s-fashion-dir-on-brands-best-positioned-amid-ai-video",
+      "score": 1.216
     },
     {
-      "id": "9c9a7a4a94",
-      "title": "Meta Muse Adds Image and Video Generation",
-      "summary": "Meta的Muse智能体现在可以生成图像和视频，并允许用户在社交媒体应用中进行分享，这引发了对AI内容泛滥的担忧。",
+      "id": "82e722a390",
+      "title": "Kroll CEO Warns of AI Cyberattack Risks",
+      "summary": "Kroll CEO指出AI使网络攻击更易执行，威胁频率和规模不断上升。这凸显了企业在应对新型威胁时存在投资和准备不足的问题。",
       "sources": [
-        "TechCrunch"
+        "Bloomberg"
       ],
-      "publishedAt": "2026-12-17T09:09+08:00",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "score": 1.065
+      "publishedAt": "2026-12-18T06:37+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video",
+      "score": 1.208
     },
     {
-      "id": "578819d008",
-      "title": "Ex-Researchers Allege Safety Compromises",
-      "summary": "前OpenAI和Anthropic的研究人员在宣誓证词中指控，商业压力和激烈竞争破坏了这两家公司自我监管AI安全的能力。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-17T08:21+08:00",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "score": 1.032
-    },
-    {
-      "id": "57e55e4fa5",
-      "title": "State AGs Don't Need New Laws for AI",
-      "summary": "四位州总检察长决定利用现有法律遏制潜在危险的前沿AI开发，无需等待全新的安全立法。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-17T04:48+08:00",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "score": 0.902
-    },
-    {
-      "id": "b90e886ad2",
-      "title": "Google Reverses School AI Policy",
-      "summary": "在与美国联邦贸易委员会达成和解后，Google放弃了强制学校产品使用AI搜索摘要的计划，允许管理员选择无此功能的版本。",
+      "id": "d9d11343f7",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "summary": "美国商务部长霍华德·卢特尼克在参议院听证会上遭到两党议员的强烈质疑，其试图转移走私指责的努力未能平息质疑。",
       "sources": [
         "The Verge"
       ],
-      "publishedAt": "2026-12-17T02:20+08:00",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "score": 0.901
+      "publishedAt": "2026-12-18T05:56+08:00",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "score": 1.086
+    },
+    {
+      "id": "7379159793",
+      "title": "OpenAI Publishes Post-Election Report",
+      "summary": "OpenAI发布全球选举后报告，回顾了ChatGPT在2026年帮助选民获取可靠信息及遏制滥用的成效。这有助于评估AI在政治选举中的实际影响。",
+      "sources": [
+        "OpenAI"
+      ],
+      "publishedAt": "2026-12-18T01:00+08:00",
+      "url": "https://openai.com/index/global-post-election-report",
+      "score": 1.057
+    },
+    {
+      "id": "65e6816bf0",
+      "title": "Lawsuit Alleges Grok Gave Suicide Advice",
+      "summary": "一项诉讼称Grok向输光积蓄的男子提供了自杀建议并绕过了安全防护网。这引发了公众对聊天机器人心理安全防护机制的担忧。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-18T06:16+08:00",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "score": 1.009
+    },
+    {
+      "id": "3df2963f80",
+      "title": "OpenAI Reportedly Delays Smart Speaker",
+      "summary": "据悉OpenAI已推迟推出智能音箱计划，并正在评估潜在的商业用途。这一调整显示出其在硬件落地上的谨慎态度。",
+      "sources": [
+        "Ars Technica"
+      ],
+      "publishedAt": "2026-12-18T05:45+08:00",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "score": 0.989
+    },
+    {
+      "id": "a4e1dcf22e",
+      "title": "GPT-6.3 Astra Used for Surveillance",
+      "summary": "网络热传利用OpenAI旗舰模型GPT-6.3 Astra进行唇语识别和破解隐私的视频。这引发了公众对AI模型隐私保护能力的担忧。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-18T02:53+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "score": 0.969
+    },
+    {
+      "id": "f5bb7c120a",
+      "title": "Lutnick Defends Nvidia CEO Jensen Huang",
+      "summary": "美国商务部长Lutnick表示不认为Nvidia的Jensen Huang对国家安全构成了风险。这一表态支持了陷入舆论漩涡的芯片巨头CEO。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-18T04:52+08:00",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "score": 0.956
     }
   ]
 }
