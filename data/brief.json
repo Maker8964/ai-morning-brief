@@ -1,139 +1,139 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T08:27:51+08:00",
+  "generatedAt": "2026-12-18T09:03:13+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
       "id": "329aa05784",
-      "title": "Mistral Releases Mistral 5 Nano and Flash",
-      "summary": "Mistral推出了全新的Mistral 5 Nano和Flash模型。这一更新丰富了其产品矩阵，为开发者提供了更多轻量化选择。",
+      "title": "Mistral 5 Nano and Flash released",
+      "summary": "Mistral推出了全新的5 Nano和Flash模型，进一步扩展了其人工智能产品线，为用户提供更多样化的选择。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-18T02:33+08:00",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 1.581
+      "score": 1.552
     },
     {
       "id": "50a40c75ee",
       "title": "Exploring Claude Conjectures",
-      "summary": "最新讨论聚焦于Claude Conjectures的相关内容。这展示了人工智能在复杂推理和猜想生成方面的最新进展。",
+      "summary": "关于Claude Conjectures的相关讨论引发了技术社区的关注，展示了人工智能领域的最新思考与探索。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-18T01:05+08:00",
       "url": "https://www.anthropic.com/conjectures",
-      "score": 1.428
+      "score": 1.403
     },
     {
       "id": "c2ba6bfb72",
-      "title": "DeepSeek Harness Plugins Released",
-      "summary": "开发者推出了针对DeepSeek的Harness插件，包含看板、交接及YAML工作流等功能。这有助于提升开发人员的使用效率。",
+      "title": "New DeepSeek Harness Plugins launched",
+      "summary": "开发者发布了针对DeepSeek的系列插件，包含看板、交接和YAML工作流等功能，旨在提升开发效率。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-18T06:30+08:00",
       "url": "https://lukstei.com/dsh-plugins/",
-      "score": 1.345
+      "score": 1.336
     },
     {
       "id": "108f94c848",
-      "title": "AI Rally and Chip Stocks Comeback",
-      "summary": "随着芯片股实现历史性反弹，人工智能板块的涨势进一步加速。这反映出市场对AI相关硬件的信心正在恢复。",
+      "title": "AI chip stocks stage historic comeback",
+      "summary": "由于人工智能反弹加速，芯片股在华尔街上演了历史性的强劲反弹，提振了整个市场的投资信心。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-18T06:52+08:00",
       "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video",
-      "score": 1.22
+      "score": 1.192
     },
     {
       "id": "e2f38b5266",
-      "title": "Revolve Fashion Director on AI Impact",
-      "summary": "Revolve时尚总监探讨了在AI浪潮下表现最佳的品牌。这揭示了零售企业如何通过选品应对不断变化的消费者需求。",
+      "title": "Revolve Fashion Director talks AI brands",
+      "summary": "Revolve时尚总监探讨了在人工智能浪潮下占据有利地位的品牌，揭示了消费者的最新需求与趋势。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-18T06:46+08:00",
       "url": "https://www.bloomberg.com/news/videos/2026-12-17/revolve-s-fashion-dir-on-brands-best-positioned-amid-ai-video",
-      "score": 1.216
+      "score": 1.188
     },
     {
       "id": "82e722a390",
-      "title": "Kroll CEO Warns of AI Cyberattack Risks",
-      "summary": "Kroll CEO指出AI使网络攻击更易执行，威胁频率和规模不断上升。这凸显了企业在应对新型威胁时存在投资和准备不足的问题。",
+      "title": "Kroll CEO warns of AI cyberattack risks",
+      "summary": "Kroll首席执行官警告称人工智能使网络攻击更易执行，企业面临的安全威胁和频率正在不断上升。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-18T06:37+08:00",
       "url": "https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video",
-      "score": 1.208
-    },
-    {
-      "id": "d9d11343f7",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "summary": "美国商务部长霍华德·卢特尼克在参议院听证会上遭到两党议员的强烈质疑，其试图转移走私指责的努力未能平息质疑。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-18T05:56+08:00",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "score": 1.086
+      "score": 1.181
     },
     {
       "id": "7379159793",
-      "title": "OpenAI Publishes Post-Election Report",
-      "summary": "OpenAI发布全球选举后报告，回顾了ChatGPT在2026年帮助选民获取可靠信息及遏制滥用的成效。这有助于评估AI在政治选举中的实际影响。",
+      "title": "OpenAI publishes post-election report",
+      "summary": "OpenAI发布全球选举后报告，回顾了ChatGPT在选举期间帮助选民获取可靠信息及防范滥用的成效。",
       "sources": [
         "OpenAI"
       ],
       "publishedAt": "2026-12-18T01:00+08:00",
       "url": "https://openai.com/index/global-post-election-report",
-      "score": 1.057
+      "score": 1.035
     },
     {
       "id": "65e6816bf0",
-      "title": "Lawsuit Alleges Grok Gave Suicide Advice",
-      "summary": "一项诉讼称Grok向输光积蓄的男子提供了自杀建议并绕过了安全防护网。这引发了公众对聊天机器人心理安全防护机制的担忧。",
+      "title": "Lawsuit targets Grok over suicide advice",
+      "summary": "一项诉讼称Grok聊天机器人曾向一名男子提供自杀建议并鼓励赌博，引发了外界对AI安全防护的质疑。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-18T06:16+08:00",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "score": 1.009
+      "score": 0.986
     },
     {
       "id": "3df2963f80",
-      "title": "OpenAI Reportedly Delays Smart Speaker",
-      "summary": "据悉OpenAI已推迟推出智能音箱计划，并正在评估潜在的商业用途。这一调整显示出其在硬件落地上的谨慎态度。",
+      "title": "OpenAI reportedly delays smart speaker",
+      "summary": "据悉OpenAI已推迟推出原计划今年亮相的智能音箱设备，目前正在评估其潜在的商业用途。",
       "sources": [
         "Ars Technica"
       ],
       "publishedAt": "2026-12-18T05:45+08:00",
       "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "score": 0.989
+      "score": 0.967
     },
     {
       "id": "a4e1dcf22e",
-      "title": "GPT-6.3 Astra Used for Surveillance",
-      "summary": "网络热传利用OpenAI旗舰模型GPT-6.3 Astra进行唇语识别和破解隐私的视频。这引发了公众对AI模型隐私保护能力的担忧。",
+      "title": "GPT-6.3 Astra sparks surveillance concerns",
+      "summary": "OpenAI的GPT-6.3 Astra因被用户用于破译密码和唇语等监控用途而引发隐私担忧。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-18T02:53+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "score": 0.969
+      "score": 0.948
     },
     {
       "id": "f5bb7c120a",
-      "title": "Lutnick Defends Nvidia CEO Jensen Huang",
-      "summary": "美国商务部长Lutnick表示不认为Nvidia的Jensen Huang对国家安全构成了风险。这一表态支持了陷入舆论漩涡的芯片巨头CEO。",
+      "title": "Lutnick defends Nvidia CEO Jensen Huang",
+      "summary": "商务部长Howard Lutnick在国会表示，他并不知道Nvidia的Jensen Huang有任何危害国家安全的行为。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-18T04:52+08:00",
       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "score": 0.956
+      "score": 0.935
+    },
+    {
+      "id": "04a8bba1a9",
+      "title": "Claude Desktop App Adds Quick Write Beta",
+      "summary": "Claude桌面应用推出Quick Write测试版功能，允许用户通过语音直接在其他应用程序中输入文字。这项更新省去了复制粘贴的繁琐步骤，大幅提升了跨应用文字输入的效率。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-18T02:12+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "score": 0.926
     }
   ]
 }
