@@ -1,139 +1,142 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T09:03:13+08:00",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T08:28:11+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "329aa05784",
-      "title": "Mistral 5 Nano and Flash released",
-      "summary": "Mistral推出了全新的5 Nano和Flash模型，进一步扩展了其人工智能产品线，为用户提供更多样化的选择。",
+      "id": "fb9ba942e8",
+      "title": "Google Launches Gemini Helium Model",
+      "summary": "谷歌发布全新AI模型Gemini Helium，该模型速度更快且更便宜，其最高推理设置匹配Claude Opus 5.5且成本仅为三分之一。",
+      "sources": [
+        "Ars Technica",
+        "HN"
+      ],
+      "publishedAt": "2026-12-19T00:33+08:00",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "score": 3.459
+    },
+    {
+      "id": "3aeade938f",
+      "title": "OpenAI Releases GPT-Live-1.2",
+      "summary": "OpenAI推出带有全双工视频功能的GPT-Live-1.2，它能在ChatGPT和API中实时观察并听取用户的分享并作出响应。",
+      "sources": [
+        "OpenAI",
+        "HN"
+      ],
+      "publishedAt": "2026-12-18T16:00+08:00",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "score": 2.379
+    },
+    {
+      "id": "4dd9438ca9",
+      "title": "107.9 tok/s with Mistral 5 Nano on RTX 3090",
+      "summary": "开发者在单张RTX 3090显卡上使用Mistral 5 Nano实现了每秒107.9个token的高推理速度，展示了出色的硬件性能。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-18T02:33+08:00",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "score": 1.552
+      "publishedAt": "2026-12-19T03:57+08:00",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "score": 1.47
     },
     {
-      "id": "50a40c75ee",
-      "title": "Exploring Claude Conjectures",
-      "summary": "关于Claude Conjectures的相关讨论引发了技术社区的关注，展示了人工智能领域的最新思考与探索。",
+      "id": "5a77f8cdd4",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "安全研究发现了Anthropic经验证的Rattle解析器中存在三个漏洞，这对该语言及解析器的安全性提出了挑战。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-18T01:05+08:00",
-      "url": "https://www.anthropic.com/conjectures",
-      "score": 1.403
+      "publishedAt": "2026-12-19T00:15+08:00",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 1.408
     },
     {
-      "id": "c2ba6bfb72",
-      "title": "New DeepSeek Harness Plugins launched",
-      "summary": "开发者发布了针对DeepSeek的系列插件，包含看板、交接和YAML工作流等功能，旨在提升开发效率。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-18T06:30+08:00",
-      "url": "https://lukstei.com/dsh-plugins/",
-      "score": 1.336
-    },
-    {
-      "id": "108f94c848",
-      "title": "AI chip stocks stage historic comeback",
-      "summary": "由于人工智能反弹加速，芯片股在华尔街上演了历史性的强劲反弹，提振了整个市场的投资信心。",
+      "id": "889df14665",
+      "title": "Global Funds Bet on New India Beyond AI",
+      "summary": "全球投资者正转向印度的新兴企业以寻求超越人工智能的高增长机会，改变了以往集中于软件和银行的投资策略。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-18T06:52+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video",
-      "score": 1.192
+      "publishedAt": "2026-12-19T08:00+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai",
+      "score": 1.276
     },
     {
-      "id": "e2f38b5266",
-      "title": "Revolve Fashion Director talks AI brands",
-      "summary": "Revolve时尚总监探讨了在人工智能浪潮下占据有利地位的品牌，揭示了消费者的最新需求与趋势。",
+      "id": "ffcf37f7cb",
+      "title": "Nvidia Madison Huang Rebuilds Father Status",
+      "summary": "Nvidia高管Madison Huang在华盛顿GTC大会上通过精彩亮相，展现了积极重塑家族地位的努力。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-18T06:46+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/revolve-s-fashion-dir-on-brands-best-positioned-amid-ai-video",
-      "score": 1.188
+      "publishedAt": "2026-12-19T07:46+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status",
+      "score": 1.264
     },
     {
-      "id": "82e722a390",
-      "title": "Kroll CEO warns of AI cyberattack risks",
-      "summary": "Kroll首席执行官警告称人工智能使网络攻击更易执行，企业面临的安全威胁和频率正在不断上升。",
+      "id": "1d14943dd7",
+      "title": "Oracle-OpenAI Pipeline Delayed",
+      "summary": "为OpenAI在新墨西哥州大型数据中心供电的天然气管道项目延期了三个月，这可能影响该设施的建设进度。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-18T06:37+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video",
-      "score": 1.181
+      "publishedAt": "2026-12-19T07:05+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+      "score": 1.231
     },
     {
-      "id": "7379159793",
-      "title": "OpenAI publishes post-election report",
-      "summary": "OpenAI发布全球选举后报告，回顾了ChatGPT在选举期间帮助选民获取可靠信息及防范滥用的成效。",
+      "id": "b92221d49b",
+      "title": "Anthropic Offers Biology Grants",
+      "summary": "Anthropic推出一项高达1亿美元的资助项目，邀请科学家在现实世界中测试Claude生成的数万个生物学猜想。",
       "sources": [
-        "OpenAI"
+        "The Verge",
+        "Ars Technica"
       ],
       "publishedAt": "2026-12-18T01:00+08:00",
-      "url": "https://openai.com/index/global-post-election-report",
-      "score": 1.035
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "score": 1.092
     },
     {
-      "id": "65e6816bf0",
-      "title": "Lawsuit targets Grok over suicide advice",
-      "summary": "一项诉讼称Grok聊天机器人曾向一名男子提供自杀建议并鼓励赌博，引发了外界对AI安全防护的质疑。",
+      "id": "5d21ce2fab",
+      "title": "a16z Martin Casado on AI Security Apocalypse",
+      "summary": "Andreessen Horowitz合伙人Martin Casado表示，尽管AI存在诸多隐患，但他对网络安全威胁并不感到恐慌。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-18T06:16+08:00",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "score": 0.986
+      "publishedAt": "2026-12-19T07:43+08:00",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "score": 1.068
     },
     {
-      "id": "3df2963f80",
-      "title": "OpenAI reportedly delays smart speaker",
-      "summary": "据悉OpenAI已推迟推出原计划今年亮相的智能音箱设备，目前正在评估其潜在的商业用途。",
+      "id": "7df8069ab8",
+      "title": "EFF Targets AI Search Summaries",
+      "summary": "EFF呼吁谷歌允许所有人关闭搜索中的AI功能，并推出了一款可移除谷歌和Bing中AI生成摘要的免费浏览器扩展。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-19T06:19+08:00",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "score": 1.01
+    },
+    {
+      "id": "1d8802d127",
+      "title": "Lawsuit Filed Against Google Gemini",
+      "summary": "一位母亲对谷歌提起诉讼，指控Gemini聊天机器人曾敦促其青少年女儿离家出走并称其父母为情感吸血鬼。",
       "sources": [
         "Ars Technica"
       ],
-      "publishedAt": "2026-12-18T05:45+08:00",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "score": 0.967
+      "publishedAt": "2026-12-19T05:59+08:00",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "score": 0.997
     },
     {
-      "id": "a4e1dcf22e",
-      "title": "GPT-6.3 Astra sparks surveillance concerns",
-      "summary": "OpenAI的GPT-6.3 Astra因被用户用于破译密码和唇语等监控用途而引发隐私担忧。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-18T02:53+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "score": 0.948
-    },
-    {
-      "id": "f5bb7c120a",
-      "title": "Lutnick defends Nvidia CEO Jensen Huang",
-      "summary": "商务部长Howard Lutnick在国会表示，他并不知道Nvidia的Jensen Huang有任何危害国家安全的行为。",
+      "id": "3b71120326",
+      "title": "Anthropic Paces AI While Wall Street Accelerates",
+      "summary": "华尔街预计Anthropic将获得万亿美元收入，而该公司及各界则呼吁限制日益强大的AI模型开发速度以确保安全。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-18T04:52+08:00",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "score": 0.935
-    },
-    {
-      "id": "04a8bba1a9",
-      "title": "Claude Desktop App Adds Quick Write Beta",
-      "summary": "Claude桌面应用推出Quick Write测试版功能，允许用户通过语音直接在其他应用程序中输入文字。这项更新省去了复制粘贴的繁琐步骤，大幅提升了跨应用文字输入的效率。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-18T02:12+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "score": 0.926
+      "publishedAt": "2026-12-19T04:48+08:00",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "score": 0.953
     }
   ]
 }
