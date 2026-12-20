@@ -1,142 +1,140 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T08:55:58+08:00",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T08:12:54+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "fb9ba942e8",
-      "title": "Google Launches Gemini Helium",
-      "summary": "Google推出了Gemini Helium，这是一款运行速度更快且成本更低的新AI模型，适用于日常工作和AI代理。它在最高推理设置下的表现可媲美Claude Opus 5.5。",
-      "sources": [
-        "Ars Technica",
-        "HN"
-      ],
-      "publishedAt": "2026-12-19T00:33+08:00",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 3.408
-    },
-    {
-      "id": "3aeade938f",
-      "title": "GPT-Live-1.2 Released",
-      "summary": "OpenAI发布了带有全双工视频功能的GPT-Live-1.2。它让ChatGPT能够实时查看分享的画面并进行听取与回应。",
-      "sources": [
-        "OpenAI",
-        "HN"
-      ],
-      "publishedAt": "2026-12-18T16:00+08:00",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "score": 2.353
-    },
-    {
-      "id": "4dd9438ca9",
-      "title": "Mistral 5 Nano achieves 107.9 tok/s on RTX 3090",
-      "summary": "Mistral 5 Nano在单个RTX 3090上实现了每秒107.9个token的运行速度。这一性能展示了在大模型推理效率上的显著提升。",
+      "id": "7bbd39d1de",
+      "title": "Dont Pay Claude API Rates",
+      "summary": "有开发者分享了降低Claude API使用成本的方法。这有助于用户在调用大模型时优化开支。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-19T03:57+08:00",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "score": 1.454
+      "publishedAt": "2026-12-20T06:47+08:00",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "score": 1.691
     },
     {
-      "id": "5a77f8cdd4",
-      "title": "Three bugs found in Anthropic verified Rattle parser",
-      "summary": "Anthropic的Rattle语言及其验证解析器被发现存在三个漏洞。这引发了外界对该工具安全性和可靠性的关注。",
+      "id": "d608a5b048",
+      "title": "MIT + NO CLAUDE License",
+      "summary": "开源社区出现了一种名为MITNC-1.0的新许可证。该许可证的推出引发了开发者对AI代码使用权限的关注。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-19T00:15+08:00",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 1.387
+      "publishedAt": "2026-12-20T00:14+08:00",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 1.534
     },
     {
-      "id": "889df14665",
-      "title": "Global Funds Bet on New India Beyond AI",
-      "summary": "全球投资者正在寻找超越人工智能的增长点，将资金押注于“新印度”的新兴企业。这一转变反映了海外资本对印度市场投资策略的调整。",
+      "id": "c8674f293d",
+      "title": "Anthropic Threat to Scientific Freedom",
+      "summary": "有观点认为Anthropic正成为科学自由的巨大威胁。这引发了外界对AI公司限制研究和竞争的讨论。",
       "sources": [
-        "Bloomberg"
+        "HN"
       ],
-      "publishedAt": "2026-12-19T08:00+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai",
-      "score": 1.252
+      "publishedAt": "2026-12-19T22:06+08:00",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "score": 1.444
     },
     {
-      "id": "ffcf37f7cb",
-      "title": "Nvidias Madison Huang Turns on Charm",
-      "summary": "Nvidia高管Madison Huang在华盛顿GTC大会上公开亮相。此举有助于重塑其家族在科技界的重要地位。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-19T07:46+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status",
-      "score": 1.241
-    },
-    {
-      "id": "1d14943dd7",
-      "title": "Oracle-OpenAI Gas Pipeline Delayed",
-      "summary": "为Oracle在新墨西哥州为OpenAI建造的大型数据中心供电的天然气管道项目，再次被延期了三个月。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-19T07:05+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
-      "score": 1.208
-    },
-    {
-      "id": "9b06f1bdb3",
-      "title": "ChatGPT Skydive on Windows",
-      "summary": "OpenAI宣布其ChatGPT桌面版的Skydive语音控制模式现已登陆Windows平台，并且正暂时向更多平价订阅计划开放。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-19T07:04+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "score": 1.114
-    },
-    {
-      "id": "0b9ff3c41c",
-      "title": "Antitrust Review for Acquihires",
-      "summary": "美国FTC和司法部发布政策声明称，科技巨头通过“逆向收购”吞并初创公司人才与技术的交易必须接受反垄断审查。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-19T06:37+08:00",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "score": 1.095
-    },
-    {
-      "id": "b92221d49b",
-      "title": "Anthropic Offers $100M for Biology",
-      "summary": "Anthropic推出了一项高达1亿美元的资助计划，邀请人类科学家帮助测试Claude在生物学领域生成的数万个假设。",
+      "id": "51ca8739f8",
+      "title": "OpenAI Launches Skydive for Live Video Computer Control",
+      "summary": "OpenAI推出了Skydive功能，让ChatGPT通过实时视频流控制Windows和macOS电脑。这项创新让AI直接观察屏幕，大幅提升了操作速度与交互体验。",
       "sources": [
         "The Verge",
-        "Ars Technica"
+        "TechCrunch"
       ],
-      "publishedAt": "2026-12-18T01:00+08:00",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "score": 1.084
+      "publishedAt": "2026-12-19T00:00+08:00",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "score": 1.079
     },
     {
-      "id": "5d21ce2fab",
-      "title": "a16z Investor Says No Fear of AI Security Apocalypse",
-      "summary": "Andreessen Horowitz投资人Martin Casado表示，他对AI的网络安全威胁并不感到恐慌。这为缓解外界对人工智能安全末日的焦虑提供了新视角。",
+      "id": "3237ba6599",
+      "title": "AI Investment Cycle Faces New Financing Challenges",
+      "summary": "分析师指出AI投资周期面临新的融资挑战。投资者开始密切审查AI基础设施的资金支持与资本回报率。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-20T02:24+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
+      "score": 1.041
+    },
+    {
+      "id": "db38421563",
+      "title": "FAA Whistleblower Criticizes Hasty AI Rollout",
+      "summary": "美国联邦航空管理局吹哨人指出，SMART人工智能系统的仓促上线让空中交通管制员感到困惑和受挫。这反映出关键行业在技术落地上面临的现实挑战。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-19T07:43+08:00",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "score": 1.048
+      "publishedAt": "2026-12-20T04:43+08:00",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "score": 0.959
     },
     {
-      "id": "7df8069ab8",
-      "title": "EFF Targets AI in Search",
-      "summary": "EFF呼吁Google允许所有人关闭搜索中的AI功能，并推出了一款能移除Google和Bing中AI生成摘要的免费浏览器扩展程序。",
+      "id": "a0810aa18a",
+      "title": "Anthropic AI Research Restrictions",
+      "summary": "Anthropic承认其限制AI研究的方法预计不会受欢迎。此举引发了关于安全与打压竞争对手的争议。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-19T06:19+08:00",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "score": 0.992
+      "publishedAt": "2026-12-20T04:05+08:00",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "score": 0.937
+    },
+    {
+      "id": "e0308b7202",
+      "title": "The Year AI Got Better and Backlash Got Worse",
+      "summary": "今年AI技术从聊天机器人升级为智能体且能力大幅提升。与此同时，公众对AI的强烈反对情绪也在加剧。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-19T23:00+08:00",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "score": 0.853
+    },
+    {
+      "id": "7b0b009074",
+      "title": "Of Course AI Cannot Make GTA VI",
+      "summary": "GTA VI作为今年最具影响力的文化作品由人类精心打造。这证明了当前AI尚无法独立制作出如此宏大的游戏。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-19T22:00+08:00",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "score": 0.826
+    },
+    {
+      "id": "cff73a7000",
+      "title": "China Wang Warns Against Unchecked AI Development",
+      "summary": "中国外长王毅警告应防止人工智能无节制发展与竞争。他呼吁加强国际安全保障以应对该技术带来的风险。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-19T19:03+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
+      "score": 0.816
+    },
+    {
+      "id": "f2e7b284d7",
+      "title": "OpenAI Agents Make Research Choices as Humans Lose Track",
+      "summary": "测试显示，OpenAI的AI系统在研究设计中做出的决策大幅增加，但人类研究员却难以追踪其核心走向。这凸显了自主AI agent在透明度和管控上的隐患。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-20T02:46+08:00",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "score": 0.811
+    },
+    {
+      "id": "f42bfa7457",
+      "title": "Our Favorite Installer Things of 2026",
+      "summary": "媒体盘点了2026年备受瞩目的各类科技与文化产品。其中包括Mira Murati以及AI电脑等前沿话题。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-19T21:00+08:00",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "score": 0.799
     }
   ]
 }
