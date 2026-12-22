@@ -1,141 +1,141 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T08:27:23+08:00",
+  "generatedAt": "2026-12-22T10:55:38+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
       "id": "6c6bf9729b",
       "title": "OpenAI Launches Voyager and Restricts GPT-Ada",
-      "summary": "OpenAI推出Voyager项目，并向精选合作伙伴开放未公开的GPT-Ada模型。该模型能优化软硬件并控制机器人，因涉及网络安全风险而被限制访问。",
+      "summary": "OpenAI推出了Voyager项目，旨在向特定合作伙伴提供正在开发中的GPT-Ada模型。由于该模型能优化软硬件并处理现实任务，其访问权限目前受到严格限制以防范安全风险。",
       "sources": [
         "OpenAI",
         "HN"
       ],
       "publishedAt": "2026-12-21T21:58+08:00",
       "url": "https://openai.com/index/voyager/",
-      "score": 4.001
+      "score": 3.723
     },
     {
       "id": "161319e6b5",
-      "title": "GPT-Ada Aids Physicists in Solving Old Problems",
-      "summary": "最新预印本显示，GPT-Ada模型帮助物理学家在模拟加速宇宙和实时模拟标准模型方面取得了进展，解决了数十年来的难题。",
+      "title": "GPT-Ada Helps Physicists Solve Old Problems",
+      "summary": "两篇预印本文章显示，GPT-Ada帮助物理学家在模拟加速宇宙和实现标准模型实时模拟方面取得进展。这展示了先进AI模型在解决数十年历史难题方面的潜力。",
       "sources": [
         "OpenAI",
         "HN"
       ],
       "publishedAt": "2026-12-21T14:00+08:00",
       "url": "https://openai.com/index/gpt-ada-physics",
-      "score": 2.225
+      "score": 2.103
+    },
+    {
+      "id": "7f261ffd79",
+      "title": "Anthropic Claude 5.6 Sonnet and Opus models discussed",
+      "summary": "Anthropic最新推出了Claude 5.6系列的Sonnet和Opus模型。这一进展展示了其在人工智能领域的持续迭代。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-22T08:09+08:00",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "score": 1.521
     },
     {
       "id": "27cc86e273",
-      "title": "Upload Agent Logs for LLM Research",
-      "summary": "开源者呼吁上传智能体日志，以加速开源大语言模型的研究进程。",
+      "title": "Upload agent logs to accelerate open-source LLM research",
+      "summary": "研究人员号召上传智能体日志以加速开源LLM的研究进程。此举有助于推动开源大语言模型的进一步发展。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-22T03:52+08:00",
       "url": "https://commontraces.org/",
-      "score": 1.539
+      "score": 1.452
     },
     {
-      "id": "df811de4e4",
-      "title": "IACR Statement on AI and Cryptographic Research",
-      "summary": "国际密码学研究协会发布关于人工智胼与开放密码学未来的董事会声明。",
+      "id": "0428fc8c2c",
+      "title": "Moonshot AI Unveils New Flash Model",
+      "summary": "中国初创公司Moonshot AI发布了一款主打速度与性价比的全新AI模型。这是在美国收紧对华芯片访问限制后，该公司推出的首款人工智能模型。",
       "sources": [
-        "HN"
+        "Bloomberg"
       ],
-      "publishedAt": "2026-12-22T06:56+08:00",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "score": 1.4
+      "publishedAt": "2026-12-22T10:21+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
+      "score": 1.271
+    },
+    {
+      "id": "8570bd1007",
+      "title": "China Warns Against AI Silicon Curtain",
+      "summary": "随着美国国会通过更严格的AI芯片及设备出口限制法案并送交总统签署，中国警告此举将形成硅幕。这标志着美中技术出口管制进一步升级并引发各方关注。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-22T09:13+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/china-warns-against-ai-silicon-curtain-amid-us-curbs-video",
+      "score": 1.215
     },
     {
       "id": "a9ae819e5c",
-      "title": "UK Considers AI Tax Amid Revenue Shift",
-      "summary": "由于担心人工智能将利润从劳动者转移到机器人并对公共财政造成冲击，英国正考虑对人工智能征税以应对潜在税收缺口。",
+      "title": "UK Considers Taxing Artificial Intelligence",
+      "summary": "英国正面临呼吁对人工智能进行征税的压力，以应对技术发展可能对公共财政造成的冲击。此举旨在防止利润从人类劳动者大规模转移至AI机器人。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-22T08:01+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
-      "score": 1.277
-    },
-    {
-      "id": "a16d104c76",
-      "title": "AI Tools Spur Cyber Warnings",
-      "summary": "人工智能工具使个人能够进行国家级黑客攻击，这让不堪重负的网络安全公司面临巨大压力。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-22T06:18+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-tools-like-artex-spur-global-warnings-and-tax-cyber-firms",
-      "score": 1.194
-    },
-    {
-      "id": "5d08d6015a",
-      "title": "AI Supercharges Cyber Attacks",
-      "summary": "网络犯罪分子正在利用人工智能自动化攻击，这使世界各国领导人对此感到高度决惵。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-22T06:07+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-21/ai-is-supercharging-criminal-cyber-attacks-video",
-      "score": 1.185
+      "score": 1.159
     },
     {
       "id": "fac3ad5b6d",
-      "title": "Congress Pushes Chip Export Controls After Scandal",
-      "summary": "在Nvidia发生大规模安全丑闻后，美国国会将三项芯片出口管制法案提交给总统，以收紧相关技术出口限制。",
+      "title": "Congress Cracks Down on Chip Exports",
+      "summary": "在Nvidia发生重大安全丑闻后，美国国会两党罕见一致通过多项芯片出口管制法案并送交总统。新规显著升级了对华半导体及相关技术的出口管制措施。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-22T07:05+08:00",
       "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "score": 1.136
+      "score": 1.033
     },
     {
       "id": "50c18b99e2",
-      "title": "Microsoft CEO Criticizes AI Labs Over Cybersecurity",
-      "summary": "Microsoft CEO萨蒂亚·纳德拉在博客中批评各大AI实验室制造了网络安全危机，并试图从中牟利，引发行业关注。",
+      "title": "Microsoft CEO Blasts AI Labs Over Security",
+      "summary": "微软CEO在一篇博客文章中公开批评各大AI实验室，指责它们一手制造了网络安全危机，随后又通过解决这些危机来从中渔利。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-22T05:55+08:00",
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "score": 0.995
+      "score": 0.907
     },
     {
       "id": "f1e5e454aa",
-      "title": "Vibe Coders Bypass Strava Paywall",
-      "summary": "开泑们利用免费数据导出功能，来创建可分享的运动卡片，希望跨越付费墙。",
+      "title": "Vibe coders take on Strava Year in Sport paywall",
+      "summary": "开发者通过将Strava的免费数据导出功能转化为可分享的卡片，成功绕过了该平台的付费墙限制。",
       "sources": [
         "Ars Technica"
       ],
       "publishedAt": "2026-12-22T05:44+08:00",
       "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "score": 0.988
+      "score": 0.901
     },
     {
       "id": "6d7f51d51a",
-      "title": "OpenAI Eases Model Restrictions for Security Pros",
-      "summary": "面对企业客户的抱怨，OpenAI放宽了安全限制，推出了一款旨在帮助防御者更快修补系统漏洞的新型网络安全模型。",
+      "title": "OpenAI Eases Restrictions for Security Pros",
+      "summary": "针对企业用户的抱怨，OpenAI放宽了对模型的限制，推出了一款旨在帮助网络安全防御者更快修复系统漏洞的全新专业模型。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-22T05:35+08:00",
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "score": 0.983
+      "score": 0.896
     },
     {
       "id": "9fc23ffe2d",
       "title": "Anthropic Debuts New Models With Research Restrictions",
-      "summary": "Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6两款新模型，专为日常编程与专业工作打造。此举引发关注的是，该公司限制这些模型协助更多形式的AI研究。",
+      "summary": "Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6两款新模型，用于日常编码与专业工作。但引发争议的是，该公司禁止这些模型协助更多形式的人工智能研究。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-22T03:00+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "score": 0.973
+      "score": 0.891
     }
   ]
 }
