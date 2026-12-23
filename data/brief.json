@@ -1,141 +1,141 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T08:27:28+08:00",
+  "generatedAt": "2026-12-23T09:50:12+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
       "id": "c0efd3bb69",
-      "title": "OpenAI Updates Approach to Safety Cases",
-      "summary": "OpenAI公布了评估AI训练是否开始或暂停的安全案例更新。此举旨在规范团队对模型对齐、遏制及监控的评估流程。",
+      "title": "OpenAI Updates Its Approach to Safety Cases",
+      "summary": "OpenAI详细介绍了如何利用安全案例来决定是否启动或暂停模型训练，重点评估对齐、遏制与监控能力。",
       "sources": [
         "OpenAI",
         "HN"
       ],
       "publishedAt": "2026-12-22T20:00+08:00",
       "url": "https://openai.com/index/openai-safety-cases-update",
-      "score": 2.174
+      "score": 2.149
     },
     {
-      "id": "eabb91c168",
-      "title": "Protest Against AI Corporate Governance",
-      "summary": "黑客新闻讨论了一项关于拒绝受人工智能公司统治的抗议声音。这反映了公众对科技巨头权力扩大的担忧。",
+      "id": "1f2a872a86",
+      "title": "Cloudflare Removes No-LLM-Training Pledge",
+      "summary": "Cloudflare的Responsible AI页面近期去掉了“不使用用户数据训练LLM”的承诺表述。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-23T03:28+08:00",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "score": 1.517
+      "publishedAt": "2026-12-23T08:28+08:00",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "score": 1.565
     },
     {
       "id": "b25022c876",
       "title": "Mistral Launches New Max-Tier",
-      "summary": "Mistral推出了包含1800美元Vibe用量的新Max-Tier高级档位。此举为高频用户提供了更多资源支持。",
+      "summary": "Mistral推出了全新的Max-Tier服务，提供价值1800美元的Vibe使用额度。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-23T06:02+08:00",
       "url": "https://mistral.ai/pricing/",
-      "score": 1.515
+      "score": 1.483
     },
     {
-      "id": "89ef39eb0c",
-      "title": "Mistral Discovery for Frontier AI",
-      "summary": "Mistral推出了旨在将前沿AI交到科学家手中的Discovery计划。这有助于加速科学领域的智能化研究与应用。",
+      "id": "bc5ac5f251",
+      "title": "Google Brings Gemini Back to the Frontier",
+      "summary": "谷歌成功让Gemini重新回到了前沿AI模型的行列中。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-22T23:58+08:00",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1.482
+      "publishedAt": "2026-12-23T03:47+08:00",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "score": 1.427
     },
     {
       "id": "63ba961d48",
-      "title": "China AI Industry Rewires Without Nvidia",
-      "summary": "面对没有Nvidia芯片的局面，中国AI产业正在积极调整。MiniMax等公司发布了新基座模型，展现出极强的市场韧性。",
+      "title": "China AI Industry Rewires Without Nvidia Chips",
+      "summary": "中国AI初创公司MiniMax在上海发布了备受赞誉的M4基础模型，积极适应无Nvidia芯片的世界。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-23T06:00+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
-      "score": 1.18
+      "score": 1.119
     },
     {
       "id": "aeb6ccc70b",
-      "title": "ChatGPT for Financial Services with GPT-6.3 Astra",
-      "summary": "新版ChatGPT金融服务接入GPT-6.3 Astra，大幅提升财务推理与搜索能力。它通过扩展金融数据和公司筛选工具帮助专业人士。",
+      "title": "ChatGPT for Financial Services Gets GPT-6.3 Astra",
+      "summary": "金融版ChatGPT迎来GPT-6.3 Astra，增强了财务推理、搜索及公司筛选等专业金融数据处理能力。",
       "sources": [
         "OpenAI"
       ],
       "publishedAt": "2026-12-23T03:00+08:00",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "score": 1.135
+      "score": 1.08
     },
     {
       "id": "9efa7578d1",
-      "title": "Bitcoin Surges on Anthropic Quantum Research",
-      "summary": "Anthropic发布关于数字钱包抵御量子计算威胁的研究后，比特币价格随之飙升。该研究探讨了加密货币在量子时代的安全前景。",
+      "title": "Bitcoin Surges After Anthropic Quantum Research",
+      "summary": "Anthropic发布关于数字钱包抵御量子计算威胁的研究后，比特币随之迎来价格上涨。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-23T04:56+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github",
-      "score": 1.133
+      "score": 1.076
     },
     {
       "id": "2a37ba5ced",
       "title": "Grammarly Settles AI Expert Review Lawsuit",
-      "summary": "Grammarly母公司同意支付300万至350万美元，以和解关于AI专家评测功能的诉讼。该功能此前未经许可使用了媒体记者的名字。",
+      "summary": "Grammarly母公司Superhuman同意支付数百万美元，以和解未经授权使用专家姓名的AI功能诉讼。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-23T06:54+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "score": 1.128
+      "score": 1.069
     },
     {
       "id": "0fb05fe4c4",
       "title": "Meta Muses Can Now Talk to Each Other",
-      "summary": "Meta的Muse智能体现在可以通过新网络互相交流与协作。该功能允许不同用户的AI代理在后台协调计划并交换信息。",
+      "summary": "Meta推出Muse Network，允许用户的AI智能体相互交流协作以处理日程安排，但也带来了潜在的安全风险。",
       "sources": [
         "The Verge",
         "The Decoder"
       ],
       "publishedAt": "2026-12-22T16:25+08:00",
       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "score": 1.108
+      "score": 1.067
     },
     {
       "id": "cd1d9900fb",
       "title": "US Spy Agencies Share Intel With Top AI Firms",
-      "summary": "美国情报机构正与OpenAI和Anthropic等顶尖AI企业分享情报。此举旨在增强美国AI在与中国竞争中的技术优势。",
+      "summary": "美国情报机构正与OpenAI和Anthropic等顶级AI公司分享情报，以在与中国的竞争中保持领先。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-23T03:56+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
-      "score": 1.091
+      "score": 1.037
     },
     {
       "id": "a9332cfb44",
-      "title": "Mathematicians Challenge OpenAI Math Claims",
-      "summary": "数学界对OpenAI和Anthropic宣称解决重大数学难题的成果提出质疑。数学家们要求这些公司遵循传统公开详细的证明过程。",
+      "title": "Mathematicians Challenge OpenAI to Show Receipts",
+      "summary": "数学家们质疑OpenAI和Anthropic声称解决重大数学难题的成果，要求其遵循惯例公布详细演算过程。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-23T03:43+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "score": 0.999
+      "score": 0.95
     },
     {
       "id": "41bdf14720",
-      "title": "Friend AI Pendant Adds Errands for $999",
-      "summary": "Friend AI吊坠新增了网页浏览和购物等帮跑腿功能，并推出了每月高达999美元的高端订阅模式。这一转变大幅提升了产品的服务定位。",
+      "title": "Friend AI Pendant Adds Errands for $999 a Month",
+      "summary": "AI硬件初创公司Friend推出网页浏览与购物代办功能，并转向每月高达999美元的高端订阅模式。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-23T05:13+08:00",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "score": 0.969
+      "score": 0.92
     }
   ]
 }
