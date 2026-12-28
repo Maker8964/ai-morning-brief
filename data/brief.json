@@ -1,139 +1,139 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T09:45:37+08:00",
+  "generatedAt": "2026-12-28T09:57:04+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
       "id": "308ef73869",
-      "title": "AI Debt Insurance Cost Surges to Record Level",
-      "summary": "人工智能相关债务保险成本飙升至历史新高。这反映出市场对AI行业潜在财务风险的担忧不断加剧。",
+      "title": "AI Debt Insurance Cost Surges",
+      "summary": "人工智能相关债务保险的成本飙升至历史最高水平，反映出市场对行业风险的担忧加剧。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-28T03:28+08:00",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "score": 1.377
+      "score": 1.369
     },
     {
       "id": "3ad82c17e8",
       "title": "AI in 2050: Three Obsessions and a Utopia",
-      "summary": "文章探讨了2050年人工智能的三大执念与乌托邦愿景。这为理解未来技术发展提供了独特的远期视角。",
+      "summary": "展望2050年的AI发展，探讨了人类对其的三大执念与通往乌托邦的潜在路径。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-28T08:19+08:00",
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "score": 1.259
+      "score": 1.285
     },
     {
       "id": "c32f2225fc",
-      "title": "Running Neural Nets in Super Mario Bros",
-      "summary": "研究人员通过任意代码执行在超级马里奥兄弟中运行了神经网络。这项极客实验展示了复古游戏硬件的极限潜力。",
+      "title": "Neural Nets in Super Mario Bros",
+      "summary": "通过任意代码执行技术，开发者成功在经典游戏Super Mario Bros.中运行神经网络。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-28T08:21+08:00",
       "url": "https://echo.ls/smb1-ace/",
-      "score": 1.23
+      "score": 1.276
     },
     {
       "id": "1089b3a476",
-      "title": "Mistral AI Hit by November Cyberattack",
-      "summary": "法国AI初创公司Mistral AI证实其在11月遭遇了一起安全事件，部分沙盒环境受到影响。这凸显出当前AI企业面临的网络安全威胁。",
+      "title": "Mistral AI Hit by Cyberattack",
+      "summary": "法国AI初创公司Mistral AI证实其在11月遭遇网络攻击，部分沙盒环境受到影响。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-28T03:46+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
-      "score": 1.034
+      "score": 1.027
     },
     {
       "id": "0f1ee0be94",
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "summary": "谷歌DeepMind为Gemini推出了专门的密码分析安全防护措施。此举旨在应对AI技术对现有加密方法构成的潜在安全风险。",
+      "title": "Gemini Gets Cryptanalysis Safeguards",
+      "summary": "谷歌DeepMind为Gemini模型推出专门的密码分析安全保护措施，以降低技术滥用风险。",
       "sources": [
         "DeepMind"
       ],
       "publishedAt": "2026-12-27T22:50+08:00",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "score": 0.874
+      "score": 0.869
     },
     {
       "id": "ee7dbe5863",
-      "title": "Google Adds Gemini Cryptography Guardrails",
-      "summary": "谷歌宣布为Gemini增加防护栏，以防止其削弱密码学安全性。这平衡了AI模型的能力开放与系统安全防护。",
+      "title": "Google Adds Encryption Guardrails to Gemini",
+      "summary": "谷歌为Gemini增加新的安全防护栏，旨在防止AI模型被用于削弱密码学安全性。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-28T03:32+08:00",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "score": 0.868
+      "score": 0.862
     },
     {
       "id": "22f3acf175",
-      "title": "Google Deploys Gemini Encryption Safeguards",
-      "summary": "谷歌DeepMind为最新Gemini模型推出加密安全防护，并更新了使用政策。此举旨在防范AI增加的主流加密攻击风险。",
+      "title": "Google DeepMind Protects Against Encryption Breaks",
+      "summary": "Google DeepMind为Gemini模型推出新保护措施，应对AI增加的加密攻击风险。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-12-28T02:35+08:00",
       "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "score": 0.762
+      "score": 0.757
     },
     {
       "id": "b0ae01cd86",
       "title": "SK Hynix Starts HBM4E Output Early",
-      "summary": "SK海力士提前启动HBM4E芯片量产，加剧了下一代AI内存芯片领域的激烈竞争。这标志着AI硬件军备竞赛正进一步升级。",
+      "summary": "SK海力士提前启动HBM4E芯片量产，标志着下一代AI内存芯片的竞争进一步加剧。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-27T17:13+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
-      "score": 0.74
+      "score": 0.736
     },
     {
       "id": "0f10124902",
-      "title": "AI and Humans Disagree on GPT-6.2 Humor",
-      "summary": "研究显示AI模型认为GPT-6.2 Astra幽默但人类不买账。AI在幽默评判上的分歧反映出人机审美的差异。",
+      "title": "AI Prefers GPT-6.2 Astra Cartoons",
+      "summary": "研究显示AI模型更青睐GPT-6.2 Astra生成的幽默笑话，而人类评审则持相反看法。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-12-27T23:09+08:00",
       "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "score": 0.68
+      "score": 0.675
     },
     {
       "id": "04d20d947a",
-      "title": "Poisonless Poisoning Plants AI Backdoors",
-      "summary": "研究人员通过微调训练提示词实现了无毒植入AI模型后门。该技术绕过了传统内容过滤器，对AI模型安全构成新挑战。",
+      "title": "Poisonless Poisoning Backdoors AI Models",
+      "summary": "研究人员通过微调训练提示词实现了无毒植入后门，绕过了常规的内容过滤器检测。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-12-27T22:19+08:00",
       "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "score": 0.662
+      "score": 0.658
     },
     {
       "id": "19df4dd35c",
-      "title": "Claude Generates Personalized Phone Widgets",
-      "summary": "用户利用Anthropic的Claude生成了个性化手机小部件。这让智能手机的使用体验更加贴合个人空间需求。",
+      "title": "Claude Generates Custom Smartphone Widgets",
+      "summary": "用户利用Anthropic的Claude生成个性化手机小组件，使设备体验更加私人化。",
       "sources": [
         "Wired"
       ],
       "publishedAt": "2026-12-27T18:30+08:00",
       "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "score": 0.59
+      "score": 0.587
     },
     {
       "id": "91b43cc492",
-      "title": "North Korean Hackers Use AI and Social Engineering",
-      "summary": "朝鲜黑客利用人工智能与社工手段入侵加密货币交易所员工电脑，此次攻击凸显了数字资产平台日益严峻的安全威胁。",
+      "title": "North Korean Hackers Leverage AI and Social Engineering",
+      "summary": "朝鲜黑客利用人工智能与社工手段入侵加密货币交易所员工电脑。这一安全威胁凸显出加密资产行业面临的高风险与严峻防护挑战。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-27T05:30+08:00",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "score": 0.481
+      "score": 0.479
     }
   ]
 }
