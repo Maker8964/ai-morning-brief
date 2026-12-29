@@ -1,139 +1,139 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T08:27:21+08:00",
+  "generatedAt": "2026-12-29T12:02:49+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
+      "id": "02098b1a61",
+      "title": "Removing Fraud Prevention Test from Claude",
+      "summary": "Anthropic移除了Claude的防欺诈测试，引发了关于代码调整的广泛讨论。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-29T09:18+08:00",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "score": 1.527
+    },
+    {
       "id": "6d30b833ec",
-      "title": "Check if Claude's trojan ran on your device",
-      "summary": "用户可以检查自己的设备上是否运行了Claude的木马程序，以确保系统安全并防范潜在风险。",
+      "title": "Claude Desktop Hidden Device Check",
+      "summary": "用户开始排查Claude Desktop的隐藏设备检查是否在电脑上运行。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-29T04:36+08:00",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 1.649
+      "score": 1.483
     },
     {
       "id": "0ee1ce9f93",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "summary": "Anthropic公司近日遭遇欺诈相关事件，引发外界关注与讨论，具体细节仍在持续调查中。",
+      "title": "Anthropic Wall of Shame for Fraud",
+      "summary": "曝光平台出现了针对Anthropic欺诈行为的耻辱墙讨论，引发行业关注。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-29T04:39+08:00",
       "url": "https://edison-land.github.io/fraude/?lang=en",
-      "score": 1.575
+      "score": 1.427
     },
     {
-      "id": "eebd76522f",
-      "title": "The Mind of a DeepSeek Engineer",
-      "summary": "本文带您深入了解DeepSeek工程师的内心世界与工作思维方式，探讨他们在人工智能领域的创新实践。",
+      "id": "04c06a1901",
+      "title": "Tipsy Chat Reaches 1 Billion Valuation",
+      "summary": "中国AI伴侣应用Tipsy Chat估值翻倍至10亿美元，展现了投资者对创收实用AI产品的强劲需求。",
       "sources": [
-        "HN"
+        "Bloomberg"
       ],
-      "publishedAt": "2026-12-29T03:51+08:00",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 1.497
+      "publishedAt": "2026-12-29T09:26+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+      "score": 1.173
+    },
+    {
+      "id": "a3214d600e",
+      "title": "Korea Stock Rally Turns to AI Cautionary Tale",
+      "summary": "韩国股市经历了一轮独特的AI繁荣与萧条周期，为未来的市场表现敲响了警钟。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-29T07:30+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/korea-s-world-beating-stock-rally-turns-into-ai-cautionary-tale",
+      "score": 1.09
+    },
+    {
+      "id": "f32541bb99",
+      "title": "Japan AI Trade Shifts to Small-Cap Software",
+      "summary": "日本股市投资者转向小型软件和网络安全公司，押注AI普及将提升其盈利能力。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-29T07:11+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms",
+      "score": 1.078
     },
     {
       "id": "c9f18b4d6a",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "到2027年，AI可能不会引发就业灾难，但会压缩初级程序员岗位，并增加网络安全防御等工作需求。",
+      "title": "AI Creates More Security Holes for Workers",
+      "summary": "AI正在挤压初级程序员，但同时也创造了更多网络安全防御和漏洞修补的需求。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-29T06:30+08:00",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "score": 1.018
+      "score": 0.889
     },
     {
-      "id": "9550d0f071",
-      "title": "Market Optimism Overlooks AI Spending Risks: Noviskis",
-      "summary": "Marquette Associates策略师Noviskis警告称，市场普遍低估了人工智能投资带来的融资风险，高昂借贷成本或拖累经济。",
+      "id": "85c63f7564",
+      "title": "Five Lessons for AI Founders in 2027",
+      "summary": "面对OpenAI和Anthropic的持续扩张，风险投资人和高管为AI初创公司创始人总结了五条生存法则。",
       "sources": [
-        "Bloomberg"
+        "TechCrunch"
       ],
-      "publishedAt": "2026-12-28T23:14+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
-      "score": 0.924
+      "publishedAt": "2026-12-29T04:33+08:00",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "score": 0.829
     },
     {
       "id": "1710eb37c6",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "summary": "本文介绍了利用Google Search实现2027年新年目标的六种实用方法，助你轻松坚持计划。",
+      "title": "Six Ways to Stick to Resolutions with Search",
+      "summary": "谷歌搜索推出新功能，展示了六种利用搜索产品帮助用户坚持新年决心的方法。",
       "sources": [
         "Google"
       ],
       "publishedAt": "2026-12-29T00:00+08:00",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "score": 0.875
+      "score": 0.779
     },
     {
       "id": "f6634ed470",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "summary": "特朗普表示不会签署一项限制中国获取先进AI芯片的出口管制法案，但会放任其自动生效成为法律。",
+      "title": "Trump Lets AI Export Control Bill Become Law",
+      "summary": "美国总统特朗普拒绝签署限制中国获取高级AI芯片的法案，但将其放行成为法律。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-28T23:13+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "score": 0.853
-    },
-    {
-      "id": "dd0a9142e8",
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "summary": "全新Senior SWE-bench测试显示，面对模糊提示词时，顶级AI编程模型Claude Fable 5的准确率也仅为34.6%，表明模糊提示严重限制了AI表现。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-29T02:41+08:00",
-      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "score": 0.802
-    },
-    {
-      "id": "ea6dd515f7",
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "summary": "HingeCEO Jackie Jantos表示，该交友软件在行业低迷时逆势增长，得益于对Gen Z谨慎使用AI、强化印度市场安全及保留免费版本的策略。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-29T03:08+08:00",
-      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "score": 0.896
-    },
-    {
-      "id": "4082de5e9b",
-      "title": "Anthropic Faces Greater Scrutiny in 2027",
-      "summary": "在经历创纪录的IPO之后，AI模型制造商Anthropic正逐渐适应作为一家上市公司的公众生活，并在销售与AI安全方面面临更大审查。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-28T20:02+08:00",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
-      "score": 0.834
+      "score": 0.76
     },
     {
       "id": "e6b5d5e5b0",
-      "title": "Ready to hand my inbox over to AI",
-      "summary": "管理电子邮件收音箱繁琐且令人厌烦，作者认为将收件箱全权交给AI处理的时机已经临近。",
+      "title": "Ready to Hand Inbox Over to AI",
+      "summary": "面对繁琐的邮件管理负担，用户正逐渐准备将收件箱的日常处理完全交由AI代理。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-28T21:00+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "score": 0.793
+      "score": 0.712
     },
     {
-      "id": "24fdd34f54",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI生成的文本无处不在，从同人小说到主流报刊和文学奖项，这动摇了人们对文字世界的信任。",
+      "id": "ea6dd515f7",
+      "title": "Hinge Grows Amid Industry Struggle",
+      "summary": "Hinge首席执行官Jackie Jantos表示，该应用通过谨慎使用AI、强化印度市场安全及维护免费版本来吸引Z世代用户，实现逆势增长。",
       "sources": [
-        "The Verge"
+        "TechCrunch"
       ],
-      "publishedAt": "2026-12-28T20:30+08:00",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "score": 0.781
+      "publishedAt": "2026-12-29T03:08+08:00",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "score": 0.79
     }
   ]
 }
