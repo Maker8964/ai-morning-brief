@@ -1,139 +1,139 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T09:57:04+08:00",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T08:27:21+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "308ef73869",
-      "title": "AI Debt Insurance Cost Surges",
-      "summary": "人工智能相关债务保险的成本飙升至历史最高水平，反映出市场对行业风险的担忧加剧。",
+      "id": "6d30b833ec",
+      "title": "Check if Claude's trojan ran on your device",
+      "summary": "用户可以检查自己的设备上是否运行了Claude的木马程序，以确保系统安全并防范潜在风险。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-28T03:28+08:00",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "score": 1.369
+      "publishedAt": "2026-12-29T04:36+08:00",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "score": 1.649
     },
     {
-      "id": "3ad82c17e8",
-      "title": "AI in 2050: Three Obsessions and a Utopia",
-      "summary": "展望2050年的AI发展，探讨了人类对其的三大执念与通往乌托邦的潜在路径。",
+      "id": "0ee1ce9f93",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "summary": "Anthropic公司近日遭遇欺诈相关事件，引发外界关注与讨论，具体细节仍在持续调查中。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-28T08:19+08:00",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "score": 1.285
+      "publishedAt": "2026-12-29T04:39+08:00",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "score": 1.575
     },
     {
-      "id": "c32f2225fc",
-      "title": "Neural Nets in Super Mario Bros",
-      "summary": "通过任意代码执行技术，开发者成功在经典游戏Super Mario Bros.中运行神经网络。",
+      "id": "eebd76522f",
+      "title": "The Mind of a DeepSeek Engineer",
+      "summary": "本文带您深入了解DeepSeek工程师的内心世界与工作思维方式，探讨他们在人工智能领域的创新实践。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-28T08:21+08:00",
-      "url": "https://echo.ls/smb1-ace/",
-      "score": 1.276
+      "publishedAt": "2026-12-29T03:51+08:00",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "score": 1.497
     },
     {
-      "id": "1089b3a476",
-      "title": "Mistral AI Hit by Cyberattack",
-      "summary": "法国AI初创公司Mistral AI证实其在11月遭遇网络攻击，部分沙盒环境受到影响。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-28T03:46+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
-      "score": 1.027
-    },
-    {
-      "id": "0f1ee0be94",
-      "title": "Gemini Gets Cryptanalysis Safeguards",
-      "summary": "谷歌DeepMind为Gemini模型推出专门的密码分析安全保护措施，以降低技术滥用风险。",
-      "sources": [
-        "DeepMind"
-      ],
-      "publishedAt": "2026-12-27T22:50+08:00",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "score": 0.869
-    },
-    {
-      "id": "ee7dbe5863",
-      "title": "Google Adds Encryption Guardrails to Gemini",
-      "summary": "谷歌为Gemini增加新的安全防护栏，旨在防止AI模型被用于削弱密码学安全性。",
+      "id": "c9f18b4d6a",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "到2027年，AI可能不会引发就业灾难，但会压缩初级程序员岗位，并增加网络安全防御等工作需求。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-28T03:32+08:00",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "score": 0.862
+      "publishedAt": "2026-12-29T06:30+08:00",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "score": 1.018
     },
     {
-      "id": "22f3acf175",
-      "title": "Google DeepMind Protects Against Encryption Breaks",
-      "summary": "Google DeepMind为Gemini模型推出新保护措施，应对AI增加的加密攻击风险。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-28T02:35+08:00",
-      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "score": 0.757
-    },
-    {
-      "id": "b0ae01cd86",
-      "title": "SK Hynix Starts HBM4E Output Early",
-      "summary": "SK海力士提前启动HBM4E芯片量产，标志着下一代AI内存芯片的竞争进一步加剧。",
+      "id": "9550d0f071",
+      "title": "Market Optimism Overlooks AI Spending Risks: Noviskis",
+      "summary": "Marquette Associates策略师Noviskis警告称，市场普遍低估了人工智能投资带来的融资风险，高昂借贷成本或拖累经济。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-27T17:13+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
-      "score": 0.736
+      "publishedAt": "2026-12-28T23:14+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+      "score": 0.924
     },
     {
-      "id": "0f10124902",
-      "title": "AI Prefers GPT-6.2 Astra Cartoons",
-      "summary": "研究显示AI模型更青睐GPT-6.2 Astra生成的幽默笑话，而人类评审则持相反看法。",
+      "id": "1710eb37c6",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "本文介绍了利用Google Search实现2027年新年目标的六种实用方法，助你轻松坚持计划。",
+      "sources": [
+        "Google"
+      ],
+      "publishedAt": "2026-12-29T00:00+08:00",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "score": 0.875
+    },
+    {
+      "id": "f6634ed470",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "特朗普表示不会签署一项限制中国获取先进AI芯片的出口管制法案，但会放任其自动生效成为法律。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-28T23:13+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "score": 0.853
+    },
+    {
+      "id": "dd0a9142e8",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "summary": "全新Senior SWE-bench测试显示，面对模糊提示词时，顶级AI编程模型Claude Fable 5的准确率也仅为34.6%，表明模糊提示严重限制了AI表现。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-27T23:09+08:00",
-      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "score": 0.675
+      "publishedAt": "2026-12-29T02:41+08:00",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "score": 0.802
     },
     {
-      "id": "04d20d947a",
-      "title": "Poisonless Poisoning Backdoors AI Models",
-      "summary": "研究人员通过微调训练提示词实现了无毒植入后门，绕过了常规的内容过滤器检测。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-27T22:19+08:00",
-      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "score": 0.658
-    },
-    {
-      "id": "19df4dd35c",
-      "title": "Claude Generates Custom Smartphone Widgets",
-      "summary": "用户利用Anthropic的Claude生成个性化手机小组件，使设备体验更加私人化。",
-      "sources": [
-        "Wired"
-      ],
-      "publishedAt": "2026-12-27T18:30+08:00",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "score": 0.587
-    },
-    {
-      "id": "91b43cc492",
-      "title": "North Korean Hackers Leverage AI and Social Engineering",
-      "summary": "朝鲜黑客利用人工智能与社工手段入侵加密货币交易所员工电脑。这一安全威胁凸显出加密资产行业面临的高风险与严峻防护挑战。",
+      "id": "ea6dd515f7",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "summary": "HingeCEO Jackie Jantos表示，该交友软件在行业低迷时逆势增长，得益于对Gen Z谨慎使用AI、强化印度市场安全及保留免费版本的策略。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-27T05:30+08:00",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "score": 0.479
+      "publishedAt": "2026-12-29T03:08+08:00",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "score": 0.896
+    },
+    {
+      "id": "4082de5e9b",
+      "title": "Anthropic Faces Greater Scrutiny in 2027",
+      "summary": "在经历创纪录的IPO之后，AI模型制造商Anthropic正逐渐适应作为一家上市公司的公众生活，并在销售与AI安全方面面临更大审查。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-28T20:02+08:00",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
+      "score": 0.834
+    },
+    {
+      "id": "e6b5d5e5b0",
+      "title": "Ready to hand my inbox over to AI",
+      "summary": "管理电子邮件收音箱繁琐且令人厌烦，作者认为将收件箱全权交给AI处理的时机已经临近。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-28T21:00+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "score": 0.793
+    },
+    {
+      "id": "24fdd34f54",
+      "title": "The year AI broke our faith in the written world",
+      "summary": "AI生成的文本无处不在，从同人小说到主流报刊和文学奖项，这动摇了人们对文字世界的信任。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-28T20:30+08:00",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "score": 0.781
     }
   ]
 }
