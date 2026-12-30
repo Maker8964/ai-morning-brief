@@ -1,139 +1,140 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T12:02:49+08:00",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T08:27:21+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "02098b1a61",
-      "title": "Removing Fraud Prevention Test from Claude",
-      "summary": "Anthropic移除了Claude的防欺诈测试，引发了关于代码调整的广泛讨论。",
+      "id": "f557374424",
+      "title": "Hacker Steals Google Gemini AI Code",
+      "summary": "黑客入侵Google的云测试环境并窃取了Gemini 4型号的代码。这是AI开发商首次遭到此类网络攻击，引发行业高度警惕。",
+      "sources": [
+        "Bloomberg",
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-29T23:15+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video",
+      "score": 1.48
+    },
+    {
+      "id": "ba1488b8e8",
+      "title": "Marlin-4B Model Outperforms Larger Rivals",
+      "summary": "Marlin-4B模型体积仅2.6GB，运行速度达115T/s，性能击败了Mistral 24B和Gemma 12B。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-29T09:18+08:00",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 1.527
+      "publishedAt": "2026-12-29T23:45+08:00",
+      "url": "https://github.com/simeronAI/marlin",
+      "score": 1.359
     },
     {
-      "id": "6d30b833ec",
-      "title": "Claude Desktop Hidden Device Check",
-      "summary": "用户开始排查Claude Desktop的隐藏设备检查是否在电脑上运行。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-29T04:36+08:00",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 1.483
-    },
-    {
-      "id": "0ee1ce9f93",
-      "title": "Anthropic Wall of Shame for Fraud",
-      "summary": "曝光平台出现了针对Anthropic欺诈行为的耻辱墙讨论，引发行业关注。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-29T04:39+08:00",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "score": 1.427
-    },
-    {
-      "id": "04c06a1901",
-      "title": "Tipsy Chat Reaches 1 Billion Valuation",
-      "summary": "中国AI伴侣应用Tipsy Chat估值翻倍至10亿美元，展现了投资者对创收实用AI产品的强劲需求。",
+      "id": "e5eab5bbd4",
+      "title": "S&P 500 Sends Death Cross Signal on AI Selloff",
+      "summary": "由于网络安全风险及对监管收紧的担忧，标普500指数出现看跌的死亡交叉信号，科技股及芯片股普遍下跌。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-29T09:26+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
-      "score": 1.173
+      "publishedAt": "2026-12-30T05:20+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-29/s-p-500-sends-death-cross-signal-on-ai-selloff-video",
+      "score": 1.15
     },
     {
-      "id": "a3214d600e",
-      "title": "Korea Stock Rally Turns to AI Cautionary Tale",
-      "summary": "韩国股市经历了一轮独特的AI繁荣与萧条周期，为未来的市场表现敲响了警钟。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-29T07:30+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/korea-s-world-beating-stock-rally-turns-into-ai-cautionary-tale",
-      "score": 1.09
-    },
-    {
-      "id": "f32541bb99",
-      "title": "Japan AI Trade Shifts to Small-Cap Software",
-      "summary": "日本股市投资者转向小型软件和网络安全公司，押注AI普及将提升其盈利能力。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-29T07:11+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms",
-      "score": 1.078
-    },
-    {
-      "id": "c9f18b4d6a",
-      "title": "AI Creates More Security Holes for Workers",
-      "summary": "AI正在挤压初级程序员，但同时也创造了更多网络安全防御和漏洞修补的需求。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-29T06:30+08:00",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "score": 0.889
-    },
-    {
-      "id": "85c63f7564",
-      "title": "Five Lessons for AI Founders in 2027",
-      "summary": "面对OpenAI和Anthropic的持续扩张，风险投资人和高管为AI初创公司创始人总结了五条生存法则。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-29T04:33+08:00",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "score": 0.829
-    },
-    {
-      "id": "1710eb37c6",
-      "title": "Six Ways to Stick to Resolutions with Search",
-      "summary": "谷歌搜索推出新功能，展示了六种利用搜索产品帮助用户坚持新年决心的方法。",
-      "sources": [
-        "Google"
-      ],
-      "publishedAt": "2026-12-29T00:00+08:00",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "score": 0.779
-    },
-    {
-      "id": "f6634ed470",
-      "title": "Trump Lets AI Export Control Bill Become Law",
-      "summary": "美国总统特朗普拒绝签署限制中国获取高级AI芯片的法案，但将其放行成为法律。",
+      "id": "5290b11f27",
+      "title": "Meta AI Chief Predicts Post-AI Society",
+      "summary": "Meta的AI负责人亚历山大·王在私下活动中预测，未来AI将超越人类能力，人类将迎来无需工作的后AI社会。",
       "sources": [
         "The Verge"
       ],
-      "publishedAt": "2026-12-28T23:13+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "score": 0.76
+      "publishedAt": "2026-12-30T06:44+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "score": 1.121
     },
     {
-      "id": "e6b5d5e5b0",
-      "title": "Ready to Hand Inbox Over to AI",
-      "summary": "面对繁琐的邮件管理负担，用户正逐渐准备将收件箱的日常处理完全交由AI代理。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-28T21:00+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "score": 0.712
-    },
-    {
-      "id": "ea6dd515f7",
-      "title": "Hinge Grows Amid Industry Struggle",
-      "summary": "Hinge首席执行官Jackie Jantos表示，该应用通过谨慎使用AI、强化印度市场安全及维护免费版本来吸引Z世代用户，实现逆势增长。",
+      "id": "674dbfc108",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "Meta公开宣传其AI发展前景一片大好，但其首席AI官在私下里却对AI描绘了截然不同的前景，引发外界关注。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-29T03:08+08:00",
-      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "score": 0.79
+      "publishedAt": "2026-12-30T08:02+08:00",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "score": 1.082
+    },
+    {
+      "id": "29fab4f810",
+      "title": "Trapman Offers Endless Honeypot Maze for AI Agents",
+      "summary": "Trapman作为一个无尽的蜜罐迷宫，专门用于应对像ARTEX这样的AI攻击代理，引人关注。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-29T19:30+08:00",
+      "url": "https://github.com/colombo-77/trapman",
+      "score": 0.977
+    },
+    {
+      "id": "0075cf97d2",
+      "title": "Tech CEOs to Testify at US House AI Hearing",
+      "summary": "来自OpenAI、Anthropic、Alphabet、Meta和SpaceX的CEO将于2月9日出席美国众议院听证会，就AI技术安全性作证。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-30T00:03+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+      "score": 0.95
+    },
+    {
+      "id": "6d55451e11",
+      "title": "PlayStation Trains AI on Personal Data",
+      "summary": "索尼被曝利用自动收集的PlayStation账户个人数据训练AI系统数月，引发了用户对隐私政策更新的关注。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-29T21:57+08:00",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "score": 0.818
+    },
+    {
+      "id": "ca6b9ce61c",
+      "title": "AI-Assisted Proof of Langlands Program Proposed",
+      "summary": "匿名作者在GitHub上发布了一个由AI辅助的朗兰兹纲领部分证明，包含1800万行代码，引发数学界关注。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-30T03:06+08:00",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "score": 0.814
+    },
+    {
+      "id": "55697b2014",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Nvidia近年来利用巨额资金投资了100多家AI初创公司，本文盘点了其中规模最大的几笔投资，涵盖AI实验室与机器人等领域。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-30T00:05+08:00",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "score": 0.805
+    },
+    {
+      "id": "6f15d55e03",
+      "title": "AI inference cheaper and training pricier by 2027",
+      "summary": "预计到2027年，人工智能的使用成本将便宜，而构建成本更贵，这将重塑行业竞争格局与投资选择。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2026-12-29T23:45+08:00",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "score": 0.796
+    },
+    {
+      "id": "66c9181689",
+      "title": "Claude introduces a new office suite for documents",
+      "summary": "Claude推儯了类似Google Docs的办公套件，访问者可以在聊天机器人旁边直接创建和分享文档。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-29T21:00+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "score": 0.793
     }
   ]
 }
