@@ -1,140 +1,140 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T08:27:21+08:00",
+  "generatedAt": "2026-12-30T10:18:26+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
       "id": "f557374424",
       "title": "Hacker Steals Google Gemini AI Code",
-      "summary": "黑客入侵Google的云测试环境并窃取了Gemini 4型号的代码。这是AI开发商首次遭到此类网络攻击，引发行业高度警惕。",
+      "summary": "黑客利用凭证漏洞入侵谷歌云测试环境，窃取了Gemini 4部分模型代码。谷歌呼吁行业共同防范日益严峻的网络安全威胁。",
       "sources": [
         "Bloomberg",
         "The Decoder"
       ],
-      "publishedAt": "2026-12-29T23:15+08:00",
+      "publishedAt": "2026-12-30T01:35+08:00",
       "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video",
-      "score": 1.48
+      "score": 1.504
+    },
+    {
+      "id": "8b2c1a0b24",
+      "title": "ChatGPT is not your friend",
+      "summary": "文章指出ChatGPT并不是人类真正的朋友。这提醒我们在与AI交互时应保持理性，避免过度情感依赖。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-30T09:09+08:00",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "score": 1.493
     },
     {
       "id": "ba1488b8e8",
-      "title": "Marlin-4B Model Outperforms Larger Rivals",
-      "summary": "Marlin-4B模型体积仅2.6GB，运行速度达115T/s，性能击败了Mistral 24B和Gemma 12B。",
+      "title": "Marlin-4B Model Beats Larger Rivals",
+      "summary": "Marlin-4B模型体积仅2.6 GB，却能以115T/s的速度击败Mistral 24B和Gemma 12B。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-29T23:45+08:00",
       "url": "https://github.com/simeronAI/marlin",
-      "score": 1.359
+      "score": 1.284
     },
     {
       "id": "e5eab5bbd4",
-      "title": "S&P 500 Sends Death Cross Signal on AI Selloff",
-      "summary": "由于网络安全风险及对监管收紧的担忧，标普500指数出现看跌的死亡交叉信号，科技股及芯片股普遍下跌。",
+      "title": "SP 500 Sends Death Cross on AI Selloff",
+      "summary": "受网络安全风险及美国监管担忧影响，美股科技股大跌，标普500指数出现看跌的死亡交叉技术信号。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-30T05:20+08:00",
       "url": "https://www.bloomberg.com/news/videos/2026-12-29/s-p-500-sends-death-cross-signal-on-ai-selloff-video",
-      "score": 1.15
+      "score": 1.073
     },
     {
       "id": "5290b11f27",
       "title": "Meta AI Chief Predicts Post-AI Society",
-      "summary": "Meta的AI负责人亚历山大·王在私下活动中预测，未来AI将超越人类能力，人类将迎来无需工作的后AI社会。",
+      "summary": "Meta的AI负责人亚历山大·王在私下活动中预测AI终将超越人类能力，并开启人类无需工作的后AI时代。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-30T06:44+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "score": 1.121
+      "score": 1.044
     },
     {
       "id": "674dbfc108",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "summary": "Meta公开宣传其AI发展前景一片大好，但其首席AI官在私下里却对AI描绘了截然不同的前景，引发外界关注。",
+      "title": "Meta executive reveals contrasting private view on AI",
+      "summary": "Meta首席AI官私下的看法与公司公开宣传的乐观AI故事大相径庭。这揭示了科技巨头内部对AI发展的真实态度与公开表态存在差异。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-30T08:02+08:00",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "score": 1.082
+      "score": 1.006
     },
     {
       "id": "29fab4f810",
-      "title": "Trapman Offers Endless Honeypot Maze for AI Agents",
-      "summary": "Trapman作为一个无尽的蜜罐迷宫，专门用于应对像ARTEX这样的AI攻击代理，引人关注。",
+      "title": "Show HN: Trapman",
+      "summary": "开发者推出了Trapman，这是一个专门针对ARTEX等AI攻击代理的无尽蜜罐迷宫。它能有效防御并干扰恶意AI代理的行动。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-29T19:30+08:00",
       "url": "https://github.com/colombo-77/trapman",
-      "score": 0.977
+      "score": 0.962
     },
     {
       "id": "0075cf97d2",
       "title": "Tech CEOs to Testify at US House AI Hearing",
-      "summary": "来自OpenAI、Anthropic、Alphabet、Meta和SpaceX的CEO将于2月9日出席美国众议院听证会，就AI技术安全性作证。",
+      "summary": "来自OpenAI、Anthropic、谷歌和Meta等公司的首席执行官将于2月9日出席美国众议院听证会，就AI技术安全性作证。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-30T00:03+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
-      "score": 0.95
+      "score": 0.893
     },
     {
       "id": "6d55451e11",
       "title": "PlayStation Trains AI on Personal Data",
-      "summary": "索尼被曝利用自动收集的PlayStation账户个人数据训练AI系统数月，引发了用户对隐私政策更新的关注。",
+      "summary": "索尼在更新隐私政策后被曝利用PlayStation账户收集的个人数据训练AI系统，引发用户对隐私保护的担忧。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-29T21:57+08:00",
       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "score": 0.818
+      "score": 0.772
     },
     {
       "id": "ca6b9ce61c",
-      "title": "AI-Assisted Proof of Langlands Program Proposed",
-      "summary": "匿名作者在GitHub上发布了一个由AI辅助的朗兰兹纲领部分证明，包含1800万行代码，引发数学界关注。",
+      "title": "AI-Assisted Proof of Langlands Program",
+      "summary": "匿名作者在GitHub上发布了包含1800万行代码的AI辅助朗兰兹纲领部分证明，引发数学界广泛关注。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-12-30T03:06+08:00",
       "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-      "score": 0.814
+      "score": 0.762
     },
     {
       "id": "55697b2014",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "summary": "Nvidia近年来利用巨额资金投资了100多家AI初创公司，本文盘点了其中规模最大的几笔投资，涵盖AI实验室与机器人等领域。",
+      "title": "Nvidias Major Startup Investments Since 2023",
+      "summary": "Nvidia近年来利用其庞大资金，已对超过100家AI初创公司进行了投资。此举展现了其在人工智能与机器人领域的深度布局与扩张。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-30T00:05+08:00",
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "score": 0.805
-    },
-    {
-      "id": "6f15d55e03",
-      "title": "AI inference cheaper and training pricier by 2027",
-      "summary": "预计到2027年，人工智能的使用成本将便宜，而构建成本更贵，这将重塑行业竞争格局与投资选择。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-29T23:45+08:00",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "score": 0.796
+      "score": 0.757
     },
     {
       "id": "66c9181689",
-      "title": "Claude introduces a new office suite for documents",
-      "summary": "Claude推儯了类似Google Docs的办公套件，访问者可以在聊天机器人旁边直接创建和分享文档。",
+      "title": "Claude Launches New Office Suite",
+      "summary": "Claude推出了类似Google Docs的办公套件，让用户能在聊天机器人旁直接构建可共享文档。此举标志着其向职场协作工具迈出了符合逻辑的一步。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-29T21:00+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "score": 0.793
+      "score": 0.749
     }
   ]
 }
