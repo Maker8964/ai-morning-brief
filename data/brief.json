@@ -1,139 +1,139 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T08:27:24+08:00",
+  "generatedAt": "2026-12-31T09:59:58+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "49c312667c",
-      "title": "SpaceX Used Anthropic AI to Train Grok",
-      "summary": "SpaceX曾使用Anthropic的模型秘密训练Grok超一年，被切断权限后转用个人账户继续。此举引发了技术与合规层面的关注。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-31T02:09+08:00",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "score": 1.477
-    },
-    {
       "id": "2621724d6d",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "本文提供了一个直观且视觉化的指南，帮助读者理解大语言模型（LLM）的工作原理。这有助于技术人员更好地掌握AI底层逻辑。",
+      "summary": "本文提供关于大语言模型工作原理的直观视觉指南，帮助读者更深入地理解底层技术逻辑。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-31T00:38+08:00",
       "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 1.449
+      "score": 1.386
     },
     {
       "id": "6396aec831",
-      "title": "Shrooms.md for AI agents",
-      "summary": "这是一个为AI代理设计的趣味娱乐工具项目。它为智能体提供了独特的扩展能力与应用场景。",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "summary": "该项目被称为AI代理的娱乐性药物，展示了独特的代理工具与创意应用。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2026-12-31T00:34+08:00",
       "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 1.38
+      "score": 1.319
     },
     {
       "id": "3b941525f1",
-      "title": "Domyn Bids to Build EU AI Data Center in Italy",
-      "summary": "意大利初创公司Domyn SpA压哨竞标，计划在意大利建造欧盟规划中的AI数据中心之一，引发业界广泛关注。",
+      "title": "Domyn Bids for EU AI Gigafactory in Italy",
+      "summary": "意大利人工智能初创公司 Domyn 提交了建设欧盟 AI 数据中心的最后竞标，此举旨在推动欧洲本土的算力基础设施发展。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-31T06:55+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
-      "score": 1.223
+      "score": 1.152
     },
     {
       "id": "dd9ab62e0d",
-      "title": "Hacker Steals Gemini AI Code",
-      "summary": "黑客入侵云测试环境并窃取了Google Gemini 4代码，引发安全专家担忧，目前FBI已介入调查。",
+      "title": "Google Gemini AI Code Stolen by Hacker",
+      "summary": "黑客入侵云测试环境并窃取了 Google Gemini 4 模型代码，引发了安全专家的高度警惕，FBI 正对该事件展开调查。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-31T04:23+08:00",
       "url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
-      "score": 1.109
+      "score": 1.048
     },
     {
       "id": "6f754f4d6e",
-      "title": "Anthropic Pulls Hidden Tracking Code",
-      "summary": "Anthropic在遭遇用户强烈抵制和间谍软件指控后，关闭了Claude桌面应用中收集用户电脑信息的隐藏追踪工具。",
+      "title": "Anthropic Removes Hidden Tracking Code",
+      "summary": "Anthropic 移除了 Claude 桌面应用中未公开的用户电脑信息收集工具，此前该功能曾引发用户强烈反弹与间谍软件指控。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-31T02:08+08:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
-      "score": 1.022
+      "score": 0.968
     },
     {
       "id": "c4e853704f",
       "title": "FBI investigates Google Gemini AI code breach",
-      "summary": "联邦调查局（FBI）正对谷歌Gemini AI代码遭黑客窃取事件展开调查。这起网络攻击导致两个新发布模型的代码外泄，引发业界高度关注。",
+      "summary": "联邦调查局正对Google遭遇的网络攻击展开调查，黑客此前窃取了Gemini AI模型的代码。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-30T22:28+08:00",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "score": 0.832
+      "score": 0.792
     },
     {
       "id": "9821530a95",
-      "title": "Nvidia Faces Uncertain Future With Neoclouds",
-      "summary": "Nvidia此前大力投资了多家Neoclouds芯片租赁公司，但该行业在2027年将面临动荡与不确定性。",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Nvidia曾大力投资购买其芯片的Neoclouds云服务商，但这些企业在2027年可能面临动荡。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-30T21:00+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "score": 0.793
-    },
-    {
-      "id": "635143997a",
-      "title": "NEJM AI Makes AI Checks Standard",
-      "summary": "医学期刊NEJM AI将把AI辅助审查设为同行评审标准，以应对审稿人短缺问题，其中AI仅用于标记错误而不做决定。",
-      "sources": [
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-31T02:17+08:00",
-      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-      "score": 0.79
+      "score": 0.756
     },
     {
       "id": "d415fc49f8",
-      "title": "How to disable AI pop-ups in Google Docs",
-      "summary": "本文介绍了如何关闭Google Docs中烦人的Gemini写作助手弹窗。这能帮助用户恢复更加清爽的文档编辑体验。",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "本文介绍了如何关闭Google Docs中烦人的Gemini写作助手弹出窗口的具体方法。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2026-12-30T23:27+08:00",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "score": 0.788
+      "score": 0.749
     },
     {
-      "id": "bd41625e2d",
-      "title": "SpaceX used Claude to train Grok",
-      "summary": "报道称SpaceX曾秘密使用Anthropic的Claude模型来训练Grok。在被切断访问后仍通过个人账户继续，最终在Anthropic投诉后叫停。",
+      "id": "635143997a",
+      "title": "NEJM AI Adopts AI Checks in Peer Review",
+      "summary": "医学期刊 NEJM AI 宣布将 AI 辅助编辑检查设为同行评审的标准流程，以应对激增的稿件数量并缓解审稿人短缺压力。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-31T01:35+08:00",
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-      "score": 0.771
+      "publishedAt": "2026-12-31T02:17+08:00",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "score": 0.749
     },
     {
       "id": "040b37c7df",
       "title": "The year AI hacked it all",
-      "summary": "回顾了AI安全事故频发的一年，各种漏洞和安全隐患层出不穷。这凸显了加强AI系统安全防护的紧迫性。",
+      "summary": "回顾了频繁爆发的AI安全灾难，这一年充满了各种网络安全漏洞披露与相关防御挑战。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2026-12-30T20:00+08:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "score": 0.769
+      "score": 0.734
+    },
+    {
+      "id": "bd41625e2d",
+      "title": "SpaceX Trained Grok Using Claude Answers",
+      "summary": "据报道，SpaceX 曾利用 Anthropic 的模型训练 Grok，在被切断访问后转向个人账户，最终在投诉后关闭了相关项目。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-31T01:35+08:00",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "score": 0.731
+    },
+    {
+      "id": "fc07d4e411",
+      "title": "South Korea Allows Hanging Up on AI Agents",
+      "summary": "韩国发布紧急指导方针，允许政府员工在接到 AI 代理来电时自行挂断，以应对迅速激增的自动化呼叫浪潮。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-31T00:38+08:00",
+      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "score": 0.708
     }
   ]
 }
