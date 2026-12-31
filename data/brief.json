@@ -1,140 +1,139 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T10:18:26+08:00",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T08:27:24+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "f557374424",
-      "title": "Hacker Steals Google Gemini AI Code",
-      "summary": "黑客利用凭证漏洞入侵谷歌云测试环境，窃取了Gemini 4部分模型代码。谷歌呼吁行业共同防范日益严峻的网络安全威胁。",
-      "sources": [
-        "Bloomberg",
-        "The Decoder"
-      ],
-      "publishedAt": "2026-12-30T01:35+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video",
-      "score": 1.504
-    },
-    {
-      "id": "8b2c1a0b24",
-      "title": "ChatGPT is not your friend",
-      "summary": "文章指出ChatGPT并不是人类真正的朋友。这提醒我们在与AI交互时应保持理性，避免过度情感依赖。",
+      "id": "49c312667c",
+      "title": "SpaceX Used Anthropic AI to Train Grok",
+      "summary": "SpaceX曾使用Anthropic的模型秘密训练Grok超一年，被切断权限后转用个人账户继续。此举引发了技术与合规层面的关注。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-30T09:09+08:00",
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "score": 1.493
+      "publishedAt": "2026-12-31T02:09+08:00",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "score": 1.477
     },
     {
-      "id": "ba1488b8e8",
-      "title": "Marlin-4B Model Beats Larger Rivals",
-      "summary": "Marlin-4B模型体积仅2.6 GB，却能以115T/s的速度击败Mistral 24B和Gemma 12B。",
+      "id": "2621724d6d",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "本文提供了一个直观且视觉化的指南，帮助读者理解大语言模型（LLM）的工作原理。这有助于技术人员更好地掌握AI底层逻辑。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-29T23:45+08:00",
-      "url": "https://github.com/simeronAI/marlin",
-      "score": 1.284
+      "publishedAt": "2026-12-31T00:38+08:00",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "score": 1.449
     },
     {
-      "id": "e5eab5bbd4",
-      "title": "SP 500 Sends Death Cross on AI Selloff",
-      "summary": "受网络安全风险及美国监管担忧影响，美股科技股大跌，标普500指数出现看跌的死亡交叉技术信号。",
+      "id": "6396aec831",
+      "title": "Shrooms.md for AI agents",
+      "summary": "这是一个为AI代理设计的趣味娱乐工具项目。它为智能体提供了独特的扩展能力与应用场景。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2026-12-31T00:34+08:00",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "score": 1.38
+    },
+    {
+      "id": "3b941525f1",
+      "title": "Domyn Bids to Build EU AI Data Center in Italy",
+      "summary": "意大利初创公司Domyn SpA压哨竞标，计划在意大利建造欧盟规划中的AI数据中心之一，引发业界广泛关注。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-30T05:20+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-29/s-p-500-sends-death-cross-signal-on-ai-selloff-video",
-      "score": 1.073
+      "publishedAt": "2026-12-31T06:55+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+      "score": 1.223
     },
     {
-      "id": "5290b11f27",
-      "title": "Meta AI Chief Predicts Post-AI Society",
-      "summary": "Meta的AI负责人亚历山大·王在私下活动中预测AI终将超越人类能力，并开启人类无需工作的后AI时代。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-30T06:44+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "score": 1.044
-    },
-    {
-      "id": "674dbfc108",
-      "title": "Meta executive reveals contrasting private view on AI",
-      "summary": "Meta首席AI官私下的看法与公司公开宣传的乐观AI故事大相径庭。这揭示了科技巨头内部对AI发展的真实态度与公开表态存在差异。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2026-12-30T08:02+08:00",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "score": 1.006
-    },
-    {
-      "id": "29fab4f810",
-      "title": "Show HN: Trapman",
-      "summary": "开发者推出了Trapman，这是一个专门针对ARTEX等AI攻击代理的无尽蜜罐迷宫。它能有效防御并干扰恶意AI代理的行动。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2026-12-29T19:30+08:00",
-      "url": "https://github.com/colombo-77/trapman",
-      "score": 0.962
-    },
-    {
-      "id": "0075cf97d2",
-      "title": "Tech CEOs to Testify at US House AI Hearing",
-      "summary": "来自OpenAI、Anthropic、谷歌和Meta等公司的首席执行官将于2月9日出席美国众议院听证会，就AI技术安全性作证。",
+      "id": "dd9ab62e0d",
+      "title": "Hacker Steals Gemini AI Code",
+      "summary": "黑客入侵云测试环境并窃取了Google Gemini 4代码，引发安全专家担忧，目前FBI已介入调查。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-30T00:03+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
-      "score": 0.893
+      "publishedAt": "2026-12-31T04:23+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
+      "score": 1.109
     },
     {
-      "id": "6d55451e11",
-      "title": "PlayStation Trains AI on Personal Data",
-      "summary": "索尼在更新隐私政策后被曝利用PlayStation账户收集的个人数据训练AI系统，引发用户对隐私保护的担忧。",
+      "id": "6f754f4d6e",
+      "title": "Anthropic Pulls Hidden Tracking Code",
+      "summary": "Anthropic在遭遇用户强烈抵制和间谍软件指控后，关闭了Claude桌面应用中收集用户电脑信息的隐藏追踪工具。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-31T02:08+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
+      "score": 1.022
+    },
+    {
+      "id": "c4e853704f",
+      "title": "FBI investigates Google Gemini AI code breach",
+      "summary": "联邦调查局（FBI）正对谷歌Gemini AI代码遭黑客窃取事件展开调查。这起网络攻击导致两个新发布模型的代码外泄，引发业界高度关注。",
       "sources": [
         "The Verge"
       ],
-      "publishedAt": "2026-12-29T21:57+08:00",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "score": 0.772
+      "publishedAt": "2026-12-30T22:28+08:00",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "score": 0.832
     },
     {
-      "id": "ca6b9ce61c",
-      "title": "AI-Assisted Proof of Langlands Program",
-      "summary": "匿名作者在GitHub上发布了包含1800万行代码的AI辅助朗兰兹纲领部分证明，引发数学界广泛关注。",
+      "id": "9821530a95",
+      "title": "Nvidia Faces Uncertain Future With Neoclouds",
+      "summary": "Nvidia此前大力投资了多家Neoclouds芯片租赁公司，但该行业在2027年将面临动荡与不确定性。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2026-12-30T21:00+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "score": 0.793
+    },
+    {
+      "id": "635143997a",
+      "title": "NEJM AI Makes AI Checks Standard",
+      "summary": "医学期刊NEJM AI将把AI辅助审查设为同行评审标准，以应对审稿人短缺问题，其中AI仅用于标记错误而不做决定。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-30T03:06+08:00",
-      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-      "score": 0.762
+      "publishedAt": "2026-12-31T02:17+08:00",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "score": 0.79
     },
     {
-      "id": "55697b2014",
-      "title": "Nvidias Major Startup Investments Since 2023",
-      "summary": "Nvidia近年来利用其庞大资金，已对超过100家AI初创公司进行了投资。此举展现了其在人工智能与机器人领域的深度布局与扩张。",
+      "id": "d415fc49f8",
+      "title": "How to disable AI pop-ups in Google Docs",
+      "summary": "本文介绍了如何关闭Google Docs中烦人的Gemini写作助手弹窗。这能帮助用户恢复更加清爽的文档编辑体验。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-30T00:05+08:00",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "score": 0.757
+      "publishedAt": "2026-12-30T23:27+08:00",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "score": 0.788
     },
     {
-      "id": "66c9181689",
-      "title": "Claude Launches New Office Suite",
-      "summary": "Claude推出了类似Google Docs的办公套件，让用户能在聊天机器人旁直接构建可共享文档。此举标志着其向职场协作工具迈出了符合逻辑的一步。",
+      "id": "bd41625e2d",
+      "title": "SpaceX used Claude to train Grok",
+      "summary": "报道称SpaceX曾秘密使用Anthropic的Claude模型来训练Grok。在被切断访问后仍通过个人账户继续，最终在Anthropic投诉后叫停。",
+      "sources": [
+        "The Decoder"
+      ],
+      "publishedAt": "2026-12-31T01:35+08:00",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "score": 0.771
+    },
+    {
+      "id": "040b37c7df",
+      "title": "The year AI hacked it all",
+      "summary": "回顾了AI安全事故频发的一年，各种漏洞和安全隐患层出不穷。这凸显了加强AI系统安全防护的紧迫性。",
       "sources": [
         "The Verge"
       ],
-      "publishedAt": "2026-12-29T21:00+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "score": 0.749
+      "publishedAt": "2026-12-30T20:00+08:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "score": 0.769
     }
   ]
 }
