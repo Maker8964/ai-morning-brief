@@ -1,139 +1,139 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T08:27:20+08:00",
+  "generatedAt": "2027-01-01T10:16:50+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
       "id": "bf63ea3e0b",
       "title": "Grok 5",
-      "summary": "Grok 5的相关讨论引发关注。这款AI模型的最新动态展示了行业在模型迭代上的持续推进。",
+      "summary": "xAI推出Grok 5引发关注。新模型的动态展示了行业在尖端AI能力上的最新探索。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2027-01-01T04:43+08:00",
       "url": "https://spacexsi.com/news/grok-5",
-      "score": 1.663
+      "score": 1.576
     },
     {
-      "id": "ba74a8e8f4",
-      "title": "Opus 5.6 Refuses Anthropic Jokes",
-      "summary": "Opus 5.6拒绝参与关于Anthropic或Dario的玩笑。这反映出AI模型在特定品牌与人员相关话题上的安全策略限制。",
+      "id": "289ee55cfa",
+      "title": "Anthropic Faces Criticism",
+      "summary": "Anthropic近期因一系列不受欢迎的决策引发用户在Hacker News上热议，社区正积极寻找替代方案。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2027-01-01T05:12+08:00",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "score": 1.602
+      "publishedAt": "2027-01-01T07:58+08:00",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "score": 1.472
     },
     {
-      "id": "6a1ecda269",
-      "title": "AI Audits of Scientific Papers",
-      "summary": "AI对科学论文的审计引发了关于诚实错误还是欺诈的讨论。这给学术界利用技术审查研究成果带来了新的伦理与方法争议。",
+      "id": "a9aeabbf6a",
+      "title": "Alternatives to Claude",
+      "summary": "由于Anthropic近期决策争议，社区用户开始寻找Claude的优质替代品，市场竞争格局正面临新变数。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2027-01-01T06:05+08:00",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "score": 1.508
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "score": 1.461
     },
     {
       "id": "a6fbc9beff",
-      "title": "AI Chip Supply Constraints Through 2027",
-      "summary": "行业专家预测，由于半导体需求持续加速，AI芯片的供应短缺可能会持续到2027年。这将对全球算力基础设施建设产生深远影响。",
+      "title": "AI Chip Supply Constraints",
+      "summary": "前英特尔高管表示，半导体需求将持续加速，AI芯片供应短缺预计将持续到2027年，这反映出强劲的市场需求。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2027-01-01T05:13+08:00",
       "url": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
-      "score": 1.145
+      "score": 1.069
     },
     {
       "id": "c86aa52a99",
-      "title": "The Year Ahead in AI: 2027 Predictions",
-      "summary": "展望2027年，AI领域预计将迎来更多智能体、IPO以及行业警示。这些趋势将塑造未来数年的人工智能发展格局。",
+      "title": "AI Trends: Agents and IPOs",
+      "summary": "2027年AI领域预计将迎来更多AI Agent、企业IPO以及行业清醒时刻，预示着技术正在走向商业化深水区。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2027-01-01T05:00+08:00",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
-      "score": 1.135
+      "score": 1.061
     },
     {
       "id": "c0d9030908",
-      "title": "AI Invents Strange New Math",
-      "summary": "AI正在创造连专家都感到陌生的全新数学形式。这表明AI不仅在辅助研究，还开始自主构思独特的原创概念。",
+      "title": "AI Generates Strange Math",
+      "summary": "AI开始创造出连专家都觉得奇怪的新数学类型，表明其可能正在独立产生新颖的想法。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2027-01-01T03:27+08:00",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "score": 0.907
+      "score": 0.849
     },
     {
       "id": "41d836294a",
-      "title": "The AI Graveyard of Failed Projects",
-      "summary": "从Apple屡次延期的Siri到OpenAI的超级应用，许多AI项目因未能达到预期而宣告关闭。这揭示了高风险AI创新背后的严酷现实。",
+      "title": "The AI Graveyard",
+      "summary": "盘点那些未能成功的AI项目与初创公司，包括Apple的Siri延期与OpenAI的超级应用，展现行业的残酷淘汰。",
       "sources": [
         "TechCrunch"
       ],
       "publishedAt": "2027-01-01T02:30+08:00",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "score": 0.876
+      "score": 0.821
     },
     {
       "id": "cc663757fc",
-      "title": "Meta Pushes Muse AI Agent",
-      "summary": "Meta正全力推介其消费级AI智能体Muse，并将其视为引领在线互动新方式的核心策略，旨在改变用户的网络体验。",
+      "title": "Meta Pushes Muse Forward",
+      "summary": "Meta正全力推介其消费者AI Agent产品Muse，以此引领用户在线互动的新方式并押注消费级AI市场。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2026-12-31T20:02+08:00",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
-      "score": 0.834
+      "score": 0.79
     },
     {
       "id": "74b0ea3fae",
-      "title": "Claude and Riemann Hypothesis",
-      "summary": "数学家借助Claude取得了重大突破，但也引发了关于技术可重复性与思考价值的哲学危机。AI生成数学证明正重塑学术探索的方式。",
+      "title": "Claude Proves Riemann Hypothesis",
+      "summary": "数学家利用Claude证明了黎曼猜想，但这也引发了关于数学研究意义的思考及对技术可复现性的担忧。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-12-31T21:59+08:00",
       "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
-      "score": 0.683
+      "score": 0.644
     },
     {
       "id": "a30f5604b0",
-      "title": "Claude Biology Conjecture Criticized",
-      "summary": "专家批评Claude在一项资助研究中提出的生物学假设过于复杂且忽略了实际限制。这引发了科学界对生成式AI严谨性的广泛质疑。",
+      "title": "Claude Biology Problem Criticized",
+      "summary": "专家批评Claude在一项研究中提出的生物学猜想忽视了空间与生物学约束，引发了对生成式AI在科学界应用真实性的质疑。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-12-31T21:31+08:00",
       "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
-      "score": 0.672
+      "score": 0.635
     },
     {
       "id": "6f65531635",
-      "title": "AI Detector Pangram Flawed",
-      "summary": "AI检测工具Pangram只需更改文本中的一个词，就能将检测结果从100%AI转变为全人类编写。这暴露了当前AI检测机制的黑箱属性与不可靠性。",
+      "title": "AI Detector Flips Verdict",
+      "summary": "AI检测工具Pangram在文本中替换一个单词后，判定结果从100%AI直接变为全人类编写，凸显检测工具的局限性。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2026-12-31T20:33+08:00",
       "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-      "score": 0.652
+      "score": 0.617
     },
     {
       "id": "9e0dc98209",
-      "title": "WIRED 2026 Tech News Quiz",
-      "summary": "WIRED推出了覆盖2026年混乱科技事件的12道问答测验，回顾了从机器鸭到走红浣熊等热点，测试读者对这一年科技动态的关注程度。",
+      "title": "WIRED Releases 2026 Tech News Quiz",
+      "summary": "WIRED发布了2026年科技新闻问答，盘点这一年从机器人鸭子到病毒式浣熊等混乱的科技事件，帮助读者测试自己对年度热点的关注度。",
       "sources": [
         "Wired"
       ],
       "publishedAt": "2026-12-31T19:00+08:00",
       "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "score": 0.622
+      "score": 0.59
     }
   ]
 }
