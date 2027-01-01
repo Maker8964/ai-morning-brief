@@ -1,139 +1,139 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T09:59:58+08:00",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T08:27:20+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "2621724d6d",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "本文提供关于大语言模型工作原理的直观视觉指南，帮助读者更深入地理解底层技术逻辑。",
+      "id": "bf63ea3e0b",
+      "title": "Grok 5",
+      "summary": "Grok 5的相关讨论引发关注。这款AI模型的最新动态展示了行业在模型迭代上的持续推进。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-31T00:38+08:00",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 1.386
+      "publishedAt": "2027-01-01T04:43+08:00",
+      "url": "https://spacexsi.com/news/grok-5",
+      "score": 1.663
     },
     {
-      "id": "6396aec831",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "summary": "该项目被称为AI代理的娱乐性药物，展示了独特的代理工具与创意应用。",
+      "id": "ba74a8e8f4",
+      "title": "Opus 5.6 Refuses Anthropic Jokes",
+      "summary": "Opus 5.6拒绝参与关于Anthropic或Dario的玩笑。这反映出AI模型在特定品牌与人员相关话题上的安全策略限制。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2026-12-31T00:34+08:00",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 1.319
+      "publishedAt": "2027-01-01T05:12+08:00",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "score": 1.602
     },
     {
-      "id": "3b941525f1",
-      "title": "Domyn Bids for EU AI Gigafactory in Italy",
-      "summary": "意大利人工智能初创公司 Domyn 提交了建设欧盟 AI 数据中心的最后竞标，此举旨在推动欧洲本土的算力基础设施发展。",
+      "id": "6a1ecda269",
+      "title": "AI Audits of Scientific Papers",
+      "summary": "AI对科学论文的审计引发了关于诚实错误还是欺诈的讨论。这给学术界利用技术审查研究成果带来了新的伦理与方法争议。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2027-01-01T06:05+08:00",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "score": 1.508
+    },
+    {
+      "id": "a6fbc9beff",
+      "title": "AI Chip Supply Constraints Through 2027",
+      "summary": "行业专家预测，由于半导体需求持续加速，AI芯片的供应短缺可能会持续到2027年。这将对全球算力基础设施建设产生深远影响。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-31T06:55+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
-      "score": 1.152
+      "publishedAt": "2027-01-01T05:13+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
+      "score": 1.145
     },
     {
-      "id": "dd9ab62e0d",
-      "title": "Google Gemini AI Code Stolen by Hacker",
-      "summary": "黑客入侵云测试环境并窃取了 Google Gemini 4 模型代码，引发了安全专家的高度警惕，FBI 正对该事件展开调查。",
+      "id": "c86aa52a99",
+      "title": "The Year Ahead in AI: 2027 Predictions",
+      "summary": "展望2027年，AI领域预计将迎来更多智能体、IPO以及行业警示。这些趋势将塑造未来数年的人工智能发展格局。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2026-12-31T04:23+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
-      "score": 1.048
+      "publishedAt": "2027-01-01T05:00+08:00",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
+      "score": 1.135
     },
     {
-      "id": "6f754f4d6e",
-      "title": "Anthropic Removes Hidden Tracking Code",
-      "summary": "Anthropic 移除了 Claude 桌面应用中未公开的用户电脑信息收集工具，此前该功能曾引发用户强烈反弹与间谍软件指控。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-31T02:08+08:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
-      "score": 0.968
-    },
-    {
-      "id": "c4e853704f",
-      "title": "FBI investigates Google Gemini AI code breach",
-      "summary": "联邦调查局正对Google遭遇的网络攻击展开调查，黑客此前窃取了Gemini AI模型的代码。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-30T22:28+08:00",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "score": 0.792
-    },
-    {
-      "id": "9821530a95",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Nvidia曾大力投资购买其芯片的Neoclouds云服务商，但这些企业在2027年可能面临动荡。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-30T21:00+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "score": 0.756
-    },
-    {
-      "id": "d415fc49f8",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "summary": "本文介绍了如何关闭Google Docs中烦人的Gemini写作助手弹出窗口的具体方法。",
+      "id": "c0d9030908",
+      "title": "AI Invents Strange New Math",
+      "summary": "AI正在创造连专家都感到陌生的全新数学形式。这表明AI不仅在辅助研究，还开始自主构思独特的原创概念。",
       "sources": [
         "TechCrunch"
       ],
-      "publishedAt": "2026-12-30T23:27+08:00",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "score": 0.749
+      "publishedAt": "2027-01-01T03:27+08:00",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "score": 0.907
     },
     {
-      "id": "635143997a",
-      "title": "NEJM AI Adopts AI Checks in Peer Review",
-      "summary": "医学期刊 NEJM AI 宣布将 AI 辅助编辑检查设为同行评审的标准流程，以应对激增的稿件数量并缓解审稿人短缺压力。",
+      "id": "41d836294a",
+      "title": "The AI Graveyard of Failed Projects",
+      "summary": "从Apple屡次延期的Siri到OpenAI的超级应用，许多AI项目因未能达到预期而宣告关闭。这揭示了高风险AI创新背后的严酷现实。",
+      "sources": [
+        "TechCrunch"
+      ],
+      "publishedAt": "2027-01-01T02:30+08:00",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "score": 0.876
+    },
+    {
+      "id": "cc663757fc",
+      "title": "Meta Pushes Muse AI Agent",
+      "summary": "Meta正全力推介其消费级AI智能体Muse，并将其视为引领在线互动新方式的核心策略，旨在改变用户的网络体验。",
+      "sources": [
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-31T20:02+08:00",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+      "score": 0.834
+    },
+    {
+      "id": "74b0ea3fae",
+      "title": "Claude and Riemann Hypothesis",
+      "summary": "数学家借助Claude取得了重大突破，但也引发了关于技术可重复性与思考价值的哲学危机。AI生成数学证明正重塑学术探索的方式。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-31T02:17+08:00",
-      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-      "score": 0.749
+      "publishedAt": "2026-12-31T21:59+08:00",
+      "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+      "score": 0.683
     },
     {
-      "id": "040b37c7df",
-      "title": "The year AI hacked it all",
-      "summary": "回顾了频繁爆发的AI安全灾难，这一年充满了各种网络安全漏洞披露与相关防御挑战。",
-      "sources": [
-        "The Verge"
-      ],
-      "publishedAt": "2026-12-30T20:00+08:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "score": 0.734
-    },
-    {
-      "id": "bd41625e2d",
-      "title": "SpaceX Trained Grok Using Claude Answers",
-      "summary": "据报道，SpaceX 曾利用 Anthropic 的模型训练 Grok，在被切断访问后转向个人账户，最终在投诉后关闭了相关项目。",
+      "id": "a30f5604b0",
+      "title": "Claude Biology Conjecture Criticized",
+      "summary": "专家批评Claude在一项资助研究中提出的生物学假设过于复杂且忽略了实际限制。这引发了科学界对生成式AI严谨性的广泛质疑。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-31T01:35+08:00",
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-      "score": 0.731
+      "publishedAt": "2026-12-31T21:31+08:00",
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "score": 0.672
     },
     {
-      "id": "fc07d4e411",
-      "title": "South Korea Allows Hanging Up on AI Agents",
-      "summary": "韩国发布紧急指导方针，允许政府员工在接到 AI 代理来电时自行挂断，以应对迅速激增的自动化呼叫浪潮。",
+      "id": "6f65531635",
+      "title": "AI Detector Pangram Flawed",
+      "summary": "AI检测工具Pangram只需更改文本中的一个词，就能将检测结果从100%AI转变为全人类编写。这暴露了当前AI检测机制的黑箱属性与不可靠性。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-31T00:38+08:00",
-      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-      "score": 0.708
+      "publishedAt": "2026-12-31T20:33+08:00",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "score": 0.652
+    },
+    {
+      "id": "9e0dc98209",
+      "title": "WIRED 2026 Tech News Quiz",
+      "summary": "WIRED推出了覆盖2026年混乱科技事件的12道问答测验，回顾了从机器鸭到走红浣熊等热点，测试读者对这一年科技动态的关注程度。",
+      "sources": [
+        "Wired"
+      ],
+      "publishedAt": "2026-12-31T19:00+08:00",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "score": 0.622
     }
   ]
 }
