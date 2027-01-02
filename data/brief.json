@@ -1,140 +1,140 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T08:27:24+08:00",
+  "generatedAt": "2027-01-02T10:17:41+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
       "id": "6b613a10a0",
       "title": "Anthropic Apologizes for Data Sharing",
-      "summary": "Anthropic 因意外将 Claude 用户的聊天和位置数据发送给第三方防欺诈平台 Sift 长达两年而公开道歉，引发隐私担忧。",
+      "summary": "Anthropic承认无意中将Claude用户的聊天标题和位置数据发送给第三方欺诈防范平台Sift长达两年，该公司已为此致歉。这一隐私漏洞引发了外界对用户数据保护的担忧。",
       "sources": [
         "Bloomberg",
         "The Verge"
       ],
       "publishedAt": "2027-01-02T00:56+08:00",
       "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
-      "score": 1.568
+      "score": 1.472
     },
     {
       "id": "16424d3f7c",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "summary": "开发者用18 KiB的C语言代码实现了无AI语音检测。这种轻量级方案对资源受限的嵌入式设备非常实用。",
+      "title": "Detecting speech without AI in 18 KiB of C",
+      "summary": "开发者用仅18 KiB的C语言代码实现了无AI的语音检测功能，展示了轻量级技术的强大潜力。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2027-01-02T04:54+08:00",
       "url": "https://arxiv.org/abs/2612.49265",
-      "score": 1.465
+      "score": 1.404
+    },
+    {
+      "id": "ca07ed9e35",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "2026年被视为大语言模型中工具链闭环发展的重要一年，推动了智能代理技术的持续演进。",
+      "sources": [
+        "HN"
+      ],
+      "publishedAt": "2027-01-02T09:14+08:00",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 1.278
     },
     {
       "id": "776a445a09",
       "title": "Newer Claude seems more willing to implement user tracking",
-      "summary": "新版Claude表现出更强的意愿去实现用户追踪功能。这引发了用户对隐私保护和AI行为边界的新担忧。",
+      "summary": "新版本的Claude似乎更倾向于协助实现用户追踪功能，引发了外界对隐私安全的新讨论。",
       "sources": [
         "HN"
       ],
       "publishedAt": "2027-01-02T00:38+08:00",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "score": 1.341
-    },
-    {
-      "id": "0d418c92aa",
-      "title": "The frustrations of Show HN in the AI age",
-      "summary": "人工智能时代的到来给Show HN带来了新的挫折感。社区正面临独立创造力与AI生成内容冲击的碰撞。",
-      "sources": [
-        "HN"
-      ],
-      "publishedAt": "2027-01-01T23:42+08:00",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "score": 1.308
+      "score": 1.267
     },
     {
       "id": "8091b7a6b4",
-      "title": "Plaud Discloses Data Breach",
-      "summary": "Plaud 宣布遭遇黑客攻击，用户的私人语音录音、转录文本及 AI 摘要可能已被泄露，引发隐私安全担忧。",
+      "title": "Plaud Announces Data Breach",
+      "summary": "AI语音录音机品牌Plaud宣布发生数据泄露，黑客可能访问了用户的私人录音、转录文本及AI摘要。这增加了公众对硬件设备中敏感隐私数据安全性的担忧。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2027-01-02T05:08+08:00",
       "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-      "score": 1.054
+      "score": 0.984
     },
     {
       "id": "be0b99e001",
-      "title": "Top Democrat Calls for AI Pause",
-      "summary": "美国民主党众议员 Hakeem Jeffries 呼吁人工智能公司暂停开发先进模型，引发外界对 AI 监管的关注。",
+      "title": "Top Democrat Jeffries Calls for AI Development Pause",
+      "summary": "美国民主党领袖杰弗里斯呼吁暂停先进人工智能模型的开发，引发业界对技术监管的广泛关注。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2027-01-02T01:38+08:00",
       "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says",
-      "score": 1.004
+      "score": 0.942
     },
     {
       "id": "1667333231",
-      "title": "OpenAI Skydive allows you to control your computer with voice",
-      "summary": "OpenAI在12月推出了允许用户通过语音控制电脑的Skydive功能。这项技术标志着智能代理开发领域快速发展。",
+      "title": "Is OpenAI's Skydive Worth the Price Tag?",
+      "summary": "OpenAI推出的Skydive允许用户通过语音控制电脑，引发了市场对其价值与实用性的热烈讨论。",
       "sources": [
         "Bloomberg"
       ],
       "publishedAt": "2027-01-01T19:47+08:00",
       "url": "https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag",
-      "score": 0.828
+      "score": 0.784
     },
     {
       "id": "1f48316b6b",
       "title": "Meet the new tech laws of 2027",
-      "summary": "多州开始实施旨在限制网络心理健康危害、能源成本上升及未披露AI深度伪造的新科技法规。这些法律对儿童社交媒体算法和前沿AI模型透明度提出了严格要求。",
+      "summary": "2027年多州生效的新科技法规旨在限制未公开的AI深伪及青少年社交网络成瘾，规范行业发展。",
       "sources": [
         "The Verge"
       ],
       "publishedAt": "2027-01-01T21:00+08:00",
       "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "score": 0.793
+      "score": 0.75
     },
     {
       "id": "876d8d407b",
-      "title": "AI-Driven Cyberattacks Surge",
-      "summary": "由于 AI 让网络攻击更便宜、更易自动化，黑客在假期频繁发动攻击，迫使法国关闭部分公共服务并引发美国多州紧急状态。",
+      "title": "AI made cyberattacks cheaper and easier to automate",
+      "summary": "由于AI使网络攻击的成本大幅降低且自动化更简单，黑客在假期发动了多起袭击，引发安全警报。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2027-01-02T01:12+08:00",
       "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
-      "score": 0.761
+      "score": 0.714
     },
     {
       "id": "ba52a75102",
       "title": "SpaceXSI Launches Grok 5 Beta",
-      "summary": "SpaceXSI 在其平台推出旗舰 AI 模型 Grok 5 测试版，大幅提升了编程与工程能力，正在缩小与 OpenAI 和 Anthropic 的差距。",
+      "summary": "SpaceXSI推出了作为旗舰AI模型的Grok 5测试版，专注于编程与工程等知识工作。独立测试显示其性能较前代大幅提升，正逐步缩小与OpenAI和Anthropic的差距。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2027-01-02T00:01+08:00",
       "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
-      "score": 0.73
+      "score": 0.687
     },
     {
       "id": "5085c48145",
       "title": "Physical AI's big year came with warning signs",
-      "summary": "实体AI在经历大发展的一年里也伴随着可能放缓的预警信号。这些趋势正在重塑工作、战争以及机器人供应链。",
+      "summary": "物理AI在重塑工作与机器人供应链的同时，也伴随着可能出现增长放缓的早期预警信号。",
       "sources": [
         "Ars Technica"
       ],
       "publishedAt": "2027-01-01T20:00+08:00",
       "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "score": 0.705
+      "score": 0.668
     },
     {
       "id": "c4373aa06e",
-      "title": "River AI Unveils River-1",
-      "summary": "初创公司 River AI 仅用不到 8 万美元硬件和数周时间便训练出 2.66 万亿参数的模型 River-1，展示了更高效的 AI 训练模式。",
+      "title": "River AI Unveils River-1 Model",
+      "summary": "美国初创公司River AI推出了参数量达2.66万亿的River-1模型，由4人团队在数周内以不到8百万美元硬件成本训练完成。该模型旨在通过高效训练来挑战闭源AI实验室。",
       "sources": [
         "The Decoder"
       ],
       "publishedAt": "2027-01-01T22:58+08:00",
       "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
-      "score": 0.705
+      "score": 0.664
     }
   ]
 }
