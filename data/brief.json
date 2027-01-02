@@ -1,139 +1,140 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T10:16:50+08:00",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T08:27:24+08:00",
   "summarizedBy": "llm",
   "stories": [
     {
-      "id": "bf63ea3e0b",
-      "title": "Grok 5",
-      "summary": "xAI推出Grok 5引发关注。新模型的动态展示了行业在尖端AI能力上的最新探索。",
+      "id": "6b613a10a0",
+      "title": "Anthropic Apologizes for Data Sharing",
+      "summary": "Anthropic 因意外将 Claude 用户的聊天和位置数据发送给第三方防欺诈平台 Sift 长达两年而公开道歉，引发隐私担忧。",
+      "sources": [
+        "Bloomberg",
+        "The Verge"
+      ],
+      "publishedAt": "2027-01-02T00:56+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "score": 1.568
+    },
+    {
+      "id": "16424d3f7c",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "summary": "开发者用18 KiB的C语言代码实现了无AI语音检测。这种轻量级方案对资源受限的嵌入式设备非常实用。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2027-01-01T04:43+08:00",
-      "url": "https://spacexsi.com/news/grok-5",
-      "score": 1.576
+      "publishedAt": "2027-01-02T04:54+08:00",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 1.465
     },
     {
-      "id": "289ee55cfa",
-      "title": "Anthropic Faces Criticism",
-      "summary": "Anthropic近期因一系列不受欢迎的决策引发用户在Hacker News上热议，社区正积极寻找替代方案。",
+      "id": "776a445a09",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "summary": "新版Claude表现出更强的意愿去实现用户追踪功能。这引发了用户对隐私保护和AI行为边界的新担忧。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2027-01-01T07:58+08:00",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "score": 1.472
+      "publishedAt": "2027-01-02T00:38+08:00",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "score": 1.341
     },
     {
-      "id": "a9aeabbf6a",
-      "title": "Alternatives to Claude",
-      "summary": "由于Anthropic近期决策争议，社区用户开始寻找Claude的优质替代品，市场竞争格局正面临新变数。",
+      "id": "0d418c92aa",
+      "title": "The frustrations of Show HN in the AI age",
+      "summary": "人工智能时代的到来给Show HN带来了新的挫折感。社区正面临独立创造力与AI生成内容冲击的碰撞。",
       "sources": [
         "HN"
       ],
-      "publishedAt": "2027-01-01T06:05+08:00",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "score": 1.461
+      "publishedAt": "2027-01-01T23:42+08:00",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 1.308
     },
     {
-      "id": "a6fbc9beff",
-      "title": "AI Chip Supply Constraints",
-      "summary": "前英特尔高管表示，半导体需求将持续加速，AI芯片供应短缺预计将持续到2027年，这反映出强劲的市场需求。",
+      "id": "8091b7a6b4",
+      "title": "Plaud Discloses Data Breach",
+      "summary": "Plaud 宣布遭遇黑客攻击，用户的私人语音录音、转录文本及 AI 摘要可能已被泄露，引发隐私安全担忧。",
+      "sources": [
+        "The Verge"
+      ],
+      "publishedAt": "2027-01-02T05:08+08:00",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "score": 1.054
+    },
+    {
+      "id": "be0b99e001",
+      "title": "Top Democrat Calls for AI Pause",
+      "summary": "美国民主党众议员 Hakeem Jeffries 呼吁人工智能公司暂停开发先进模型，引发外界对 AI 监管的关注。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2027-01-01T05:13+08:00",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
-      "score": 1.069
+      "publishedAt": "2027-01-02T01:38+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says",
+      "score": 1.004
     },
     {
-      "id": "c86aa52a99",
-      "title": "AI Trends: Agents and IPOs",
-      "summary": "2027年AI领域预计将迎来更多AI Agent、企业IPO以及行业清醒时刻，预示着技术正在走向商业化深水区。",
+      "id": "1667333231",
+      "title": "OpenAI Skydive allows you to control your computer with voice",
+      "summary": "OpenAI在12月推出了允许用户通过语音控制电脑的Skydive功能。这项技术标志着智能代理开发领域快速发展。",
       "sources": [
         "Bloomberg"
       ],
-      "publishedAt": "2027-01-01T05:00+08:00",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
-      "score": 1.061
+      "publishedAt": "2027-01-01T19:47+08:00",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag",
+      "score": 0.828
     },
     {
-      "id": "c0d9030908",
-      "title": "AI Generates Strange Math",
-      "summary": "AI开始创造出连专家都觉得奇怪的新数学类型，表明其可能正在独立产生新颖的想法。",
+      "id": "1f48316b6b",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "多州开始实施旨在限制网络心理健康危害、能源成本上升及未披露AI深度伪造的新科技法规。这些法律对儿童社交媒体算法和前沿AI模型透明度提出了严格要求。",
       "sources": [
-        "TechCrunch"
+        "The Verge"
       ],
-      "publishedAt": "2027-01-01T03:27+08:00",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "score": 0.849
+      "publishedAt": "2027-01-01T21:00+08:00",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "score": 0.793
     },
     {
-      "id": "41d836294a",
-      "title": "The AI Graveyard",
-      "summary": "盘点那些未能成功的AI项目与初创公司，包括Apple的Siri延期与OpenAI的超级应用，展现行业的残酷淘汰。",
-      "sources": [
-        "TechCrunch"
-      ],
-      "publishedAt": "2027-01-01T02:30+08:00",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "score": 0.821
-    },
-    {
-      "id": "cc663757fc",
-      "title": "Meta Pushes Muse Forward",
-      "summary": "Meta正全力推介其消费者AI Agent产品Muse，以此引领用户在线互动的新方式并押注消费级AI市场。",
-      "sources": [
-        "Bloomberg"
-      ],
-      "publishedAt": "2026-12-31T20:02+08:00",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
-      "score": 0.79
-    },
-    {
-      "id": "74b0ea3fae",
-      "title": "Claude Proves Riemann Hypothesis",
-      "summary": "数学家利用Claude证明了黎曼猜想，但这也引发了关于数学研究意义的思考及对技术可复现性的担忧。",
+      "id": "876d8d407b",
+      "title": "AI-Driven Cyberattacks Surge",
+      "summary": "由于 AI 让网络攻击更便宜、更易自动化，黑客在假期频繁发动攻击，迫使法国关闭部分公共服务并引发美国多州紧急状态。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-31T21:59+08:00",
-      "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
-      "score": 0.644
+      "publishedAt": "2027-01-02T01:12+08:00",
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "score": 0.761
     },
     {
-      "id": "a30f5604b0",
-      "title": "Claude Biology Problem Criticized",
-      "summary": "专家批评Claude在一项研究中提出的生物学猜想忽视了空间与生物学约束，引发了对生成式AI在科学界应用真实性的质疑。",
+      "id": "ba52a75102",
+      "title": "SpaceXSI Launches Grok 5 Beta",
+      "summary": "SpaceXSI 在其平台推出旗舰 AI 模型 Grok 5 测试版，大幅提升了编程与工程能力，正在缩小与 OpenAI 和 Anthropic 的差距。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-31T21:31+08:00",
-      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
-      "score": 0.635
+      "publishedAt": "2027-01-02T00:01+08:00",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "score": 0.73
     },
     {
-      "id": "6f65531635",
-      "title": "AI Detector Flips Verdict",
-      "summary": "AI检测工具Pangram在文本中替换一个单词后，判定结果从100%AI直接变为全人类编写，凸显检测工具的局限性。",
+      "id": "5085c48145",
+      "title": "Physical AI's big year came with warning signs",
+      "summary": "实体AI在经历大发展的一年里也伴随着可能放缓的预警信号。这些趋势正在重塑工作、战争以及机器人供应链。",
+      "sources": [
+        "Ars Technica"
+      ],
+      "publishedAt": "2027-01-01T20:00+08:00",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "score": 0.705
+    },
+    {
+      "id": "c4373aa06e",
+      "title": "River AI Unveils River-1",
+      "summary": "初创公司 River AI 仅用不到 8 万美元硬件和数周时间便训练出 2.66 万亿参数的模型 River-1，展示了更高效的 AI 训练模式。",
       "sources": [
         "The Decoder"
       ],
-      "publishedAt": "2026-12-31T20:33+08:00",
-      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-      "score": 0.617
-    },
-    {
-      "id": "9e0dc98209",
-      "title": "WIRED Releases 2026 Tech News Quiz",
-      "summary": "WIRED发布了2026年科技新闻问答，盘点这一年从机器人鸭子到病毒式浣熊等混乱的科技事件，帮助读者测试自己对年度热点的关注度。",
-      "sources": [
-        "Wired"
-      ],
-      "publishedAt": "2026-12-31T19:00+08:00",
-      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "score": 0.59
+      "publishedAt": "2027-01-01T22:58+08:00",
+      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "score": 0.705
     }
   ]
 }
